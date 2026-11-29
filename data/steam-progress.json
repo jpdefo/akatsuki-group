@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-28T14:38:41.163955+00:00",
+  "updatedAt": "2026-11-29T14:39:40.003280+00:00",
   "progress": [
     {
       "username": "BojanNS987",
@@ -6660,16 +6660,16 @@
       "appId": 1771300,
       "title": "Kingdom Come: Deliverance II",
       "progressUrl": "https://steamcommunity.com/profiles/76561198106145311/stats/1771300/achievements/",
-      "playtimeHours": 23.58,
+      "playtimeHours": 27.08,
       "visible": true,
-      "earnedAchievements": 4,
+      "earnedAchievements": 6,
       "totalAchievements": 83,
-      "achievementPercent": 5,
+      "achievementPercent": 7,
       "playtimeSource": "steam-web-api",
       "playtimeVisible": true,
       "gamesVisible": true,
       "error": null,
-      "achievementsPlaytimeHours": 23.58
+      "achievementsPlaytimeHours": 27.08
     },
     {
       "username": "burntreynolds444",
@@ -7816,12 +7816,12 @@
       "earnedAchievements": 32,
       "totalAchievements": 34,
       "achievementPercent": 94,
-      "playtimeHours": 166.75,
+      "playtimeHours": 167.5,
       "error": null,
       "playtimeSource": "steam-web-api",
       "playtimeVisible": true,
       "gamesVisible": true,
-      "achievementsPlaytimeHours": 166.75,
+      "achievementsPlaytimeHours": 167.5,
       "popThresholdMetAt": "2026-06-26T07:11:08.797952+00:00"
     },
     {
@@ -9651,15 +9651,15 @@
       "title": "RoboCop: Rogue City - Unfinished Business",
       "progressUrl": "https://steamcommunity.com/profiles/76561197994366772/stats/3527760/achievements/",
       "visible": true,
-      "earnedAchievements": 10,
+      "earnedAchievements": 11,
       "totalAchievements": 25,
-      "achievementPercent": 40,
-      "playtimeHours": 4.43,
+      "achievementPercent": 44,
+      "playtimeHours": 5.18,
       "error": null,
       "playtimeSource": "steam-web-api",
       "playtimeVisible": true,
       "gamesVisible": true,
-      "achievementsPlaytimeHours": 4.43,
+      "achievementsPlaytimeHours": 5.18,
       "popThresholdMetAt": "2026-06-30T07:11:37.904388+00:00"
     },
     {
@@ -21113,16 +21113,16 @@
       "appId": 2909400,
       "title": "FINAL FANTASY VII REBIRTH",
       "progressUrl": "https://steamcommunity.com/profiles/76561198065466175/stats/2909400/achievements/",
-      "playtimeHours": 0.78,
+      "playtimeHours": 7.32,
       "visible": true,
-      "earnedAchievements": 0,
+      "earnedAchievements": 16,
       "totalAchievements": 61,
-      "achievementPercent": 0,
+      "achievementPercent": 26,
       "playtimeSource": "steam-web-api",
       "playtimeVisible": true,
       "gamesVisible": true,
       "error": null,
-      "achievementsPlaytimeHours": 0.78
+      "achievementsPlaytimeHours": 7.32
     },
     {
       "username": "Koalala",
@@ -21227,6 +21227,22 @@
       "gamesVisible": true,
       "achievementsPlaytimeHours": 25.98,
       "popThresholdMetAt": "2026-06-26T07:11:08.799495+00:00"
+    },
+    {
+      "username": "Koalala",
+      "steamProfile": "https://steamcommunity.com/profiles/76561198065466175",
+      "appId": 3558670,
+      "title": "Tomb Raider: Legacy of Atlantis",
+      "progressUrl": "https://steamcommunity.com/profiles/76561198065466175/stats/3558670/achievements/",
+      "playtimeHours": 0.0,
+      "visible": false,
+      "earnedAchievements": 0,
+      "totalAchievements": 0,
+      "achievementPercent": 0,
+      "playtimeSource": "steam-web-api",
+      "playtimeVisible": true,
+      "gamesVisible": true,
+      "error": "HTTP Error 403: Forbidden"
     },
     {
       "username": "Koalala",
@@ -27499,7 +27515,7 @@
       "appId": 4570720,
       "title": "DragonSword : Awakening",
       "progressUrl": "https://steamcommunity.com/profiles/76561198092676316/stats/4570720/achievements/",
-      "playtimeHours": 25.47,
+      "playtimeHours": 29.8,
       "visible": true,
       "earnedAchievements": 12,
       "totalAchievements": 60,
@@ -27508,7 +27524,7 @@
       "playtimeVisible": true,
       "gamesVisible": true,
       "error": null,
-      "achievementsPlaytimeHours": 25.47
+      "achievementsPlaytimeHours": 29.8
     },
     {
       "username": "Millsshogun",
@@ -28411,16 +28427,16 @@
       "appId": 3681010,
       "title": "Nioh 3",
       "progressUrl": "https://steamcommunity.com/profiles/76561198075996214/stats/3681010/achievements/",
-      "playtimeHours": 34.18,
+      "playtimeHours": 37.07,
       "visible": true,
-      "earnedAchievements": 26,
+      "earnedAchievements": 28,
       "totalAchievements": 76,
-      "achievementPercent": 34,
+      "achievementPercent": 37,
       "playtimeSource": "steam-web-api",
       "playtimeVisible": true,
       "gamesVisible": true,
       "error": null,
-      "achievementsPlaytimeHours": 34.18,
+      "achievementsPlaytimeHours": 37.07,
       "popThresholdMetAt": "2026-11-23T16:38:58.921572+00:00"
     },
     {
@@ -35924,7 +35940,7 @@
       "earnedAchievements": 0,
       "totalAchievements": 0,
       "achievementPercent": 0,
-      "playtimeHours": 187.07,
+      "playtimeHours": 187.98,
       "error": "HTTP Error 500: Internal Server Error",
       "playtimeSource": "steam-web-api",
       "playtimeVisible": true,
@@ -36076,16 +36092,16 @@
       "appId": 4115450,
       "title": "Phantom Blade Zero",
       "progressUrl": "https://steamcommunity.com/profiles/76561198039764534/stats/4115450/achievements/",
-      "playtimeHours": 4.62,
+      "playtimeHours": 11.5,
       "visible": true,
-      "earnedAchievements": 7,
+      "earnedAchievements": 12,
       "totalAchievements": 66,
-      "achievementPercent": 11,
+      "achievementPercent": 18,
       "playtimeSource": "steam-web-api",
       "playtimeVisible": true,
       "gamesVisible": true,
       "error": null,
-      "achievementsPlaytimeHours": 4.62
+      "achievementsPlaytimeHours": 11.5
     },
     {
       "username": "WNDRLST",
@@ -36362,7 +36378,7 @@
       "appId": 2414270,
       "title": "Sunderfolk",
       "progressUrl": "https://steamcommunity.com/profiles/76561198125763485/stats/2414270/achievements/",
-      "playtimeHours": 0.0,
+      "playtimeHours": 0.27,
       "visible": true,
       "earnedAchievements": 0,
       "totalAchievements": 14,
@@ -36371,7 +36387,7 @@
       "playtimeVisible": true,
       "gamesVisible": true,
       "error": null,
-      "achievementsPlaytimeHours": 0.0
+      "achievementsPlaytimeHours": 0.27
     },
     {
       "username": "WNDRLST",
@@ -40593,16 +40609,16 @@
       "appId": 2401970,
       "title": "Ace Attorney Investigations Collection",
       "progressUrl": "https://steamcommunity.com/profiles/76561198121640255/stats/2401970/achievements/",
-      "playtimeHours": 0.0,
+      "playtimeHours": 7.1,
       "visible": true,
-      "earnedAchievements": 0,
+      "earnedAchievements": 3,
       "totalAchievements": 30,
-      "achievementPercent": 0,
+      "achievementPercent": 10,
       "playtimeSource": "steam-web-api",
       "playtimeVisible": true,
       "gamesVisible": true,
       "error": null,
-      "achievementsPlaytimeHours": 0.0
+      "achievementsPlaytimeHours": 7.1
     },
     {
       "username": "Youdontknow",
@@ -71425,24 +71441,24 @@
   "activeOnly": true,
   "refreshedMonth": null,
   "refreshedScope": "all",
-  "libraryUpdatedAt": "2026-11-28T14:37:41.410448+00:00",
+  "libraryUpdatedAt": "2026-11-29T14:38:32.208563+00:00",
   "libraryStats": {
-    "durationSeconds": 6.41,
+    "durationSeconds": 10.02,
     "targetProfiles": 23,
     "refreshedProfiles": 23,
     "errorProfiles": 0,
     "missingApiProfiles": 0,
     "totalProfiles": 23,
-    "totalPlaytimeRows": 14638
+    "totalPlaytimeRows": 14639
   },
   "stats": {
-    "durationSeconds": 66.17,
-    "targetWins": 2417,
-    "uniqueProgressTargets": 2412,
-    "libraryPlaytimeHits": 2403,
-    "cachedReuses": 2357,
-    "achievementSuccesses": 10,
-    "achievementErrors": 45,
+    "durationSeconds": 77.83,
+    "targetWins": 2418,
+    "uniqueProgressTargets": 2413,
+    "libraryPlaytimeHits": 2404,
+    "cachedReuses": 2354,
+    "achievementSuccesses": 13,
+    "achievementErrors": 46,
     "cachedFallbacks": 45,
     "hltbTitlesRequested": 1301,
     "hltbResultsAvailable": 4058
