@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-11-30T18:29:48.560Z",
+  "savedAt": "2026-11-30T20:30:34.719Z",
   "overrides": {
     "games": {
       "app:534380": {
@@ -371,6 +371,9 @@
         "giveawayKindOverride": "extra"
       },
       "sg-fL1IT": {
+        "giveawayKindOverride": "extra"
+      },
+      "sg-ii04e": {
         "giveawayKindOverride": "extra"
       }
     },
