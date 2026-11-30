@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T08:29:36.299035+00:00",
+  "updatedAt": "2026-11-30T17:33:50.780870+00:00",
   "progress": [
     {
       "username": "BojanNS987",
@@ -2747,7 +2747,7 @@
       "appId": 2668510,
       "title": "Red Dead Redemption",
       "progressUrl": "https://steamcommunity.com/profiles/76561198295302795/stats/2668510/achievements/",
-      "playtimeHours": 7.22,
+      "playtimeHours": 7.23,
       "visible": true,
       "earnedAchievements": 3,
       "totalAchievements": 51,
@@ -2756,7 +2756,7 @@
       "playtimeVisible": true,
       "gamesVisible": true,
       "error": null,
-      "achievementsPlaytimeHours": 7.22
+      "achievementsPlaytimeHours": 7.23
     },
     {
       "username": "BojanNS987",
@@ -2994,7 +2994,7 @@
       "appId": 3017860,
       "title": "DOOM: The Dark Ages",
       "progressUrl": "https://steamcommunity.com/profiles/76561198295302795/stats/3017860/achievements/",
-      "playtimeHours": 3.43,
+      "playtimeHours": 3.57,
       "visible": true,
       "earnedAchievements": 6,
       "totalAchievements": 38,
@@ -3003,7 +3003,8 @@
       "playtimeVisible": true,
       "gamesVisible": true,
       "error": null,
-      "achievementsPlaytimeHours": 3.43
+      "achievementsPlaytimeHours": 3.57,
+      "popThresholdMetAt": "2026-11-30T17:33:50.779819+00:00"
     },
     {
       "username": "BojanNS987",
@@ -6448,16 +6449,16 @@
       "appId": 1598780,
       "title": "Silly Polly Beast",
       "progressUrl": "https://steamcommunity.com/profiles/76561198106145311/stats/1598780/achievements/",
-      "playtimeHours": 0.02,
+      "playtimeHours": 3.2,
       "visible": true,
-      "earnedAchievements": 0,
+      "earnedAchievements": 1,
       "totalAchievements": 32,
-      "achievementPercent": 0,
+      "achievementPercent": 3,
       "playtimeSource": "steam-web-api",
       "playtimeVisible": true,
       "gamesVisible": true,
       "error": null,
-      "achievementsPlaytimeHours": 0.02
+      "achievementsPlaytimeHours": 3.2
     },
     {
       "username": "burntreynolds444",
@@ -7816,12 +7817,12 @@
       "earnedAchievements": 32,
       "totalAchievements": 34,
       "achievementPercent": 94,
-      "playtimeHours": 167.87,
+      "playtimeHours": 168.08,
       "error": null,
       "playtimeSource": "steam-web-api",
       "playtimeVisible": true,
       "gamesVisible": true,
-      "achievementsPlaytimeHours": 167.87,
+      "achievementsPlaytimeHours": 168.08,
       "popThresholdMetAt": "2026-06-26T07:11:08.797952+00:00"
     },
     {
@@ -27516,16 +27517,16 @@
       "appId": 4570720,
       "title": "DragonSword : Awakening",
       "progressUrl": "https://steamcommunity.com/profiles/76561198092676316/stats/4570720/achievements/",
-      "playtimeHours": 32.33,
+      "playtimeHours": 39.8,
       "visible": true,
-      "earnedAchievements": 13,
+      "earnedAchievements": 16,
       "totalAchievements": 60,
-      "achievementPercent": 22,
+      "achievementPercent": 27,
       "playtimeSource": "steam-web-api",
       "playtimeVisible": true,
       "gamesVisible": true,
       "error": null,
-      "achievementsPlaytimeHours": 32.33
+      "achievementsPlaytimeHours": 39.8
     },
     {
       "username": "Millsshogun",
@@ -35941,7 +35942,7 @@
       "earnedAchievements": 0,
       "totalAchievements": 0,
       "achievementPercent": 0,
-      "playtimeHours": 187.98,
+      "playtimeHours": 188.43,
       "error": "HTTP Error 500: Internal Server Error",
       "playtimeSource": "steam-web-api",
       "playtimeVisible": true,
@@ -36093,16 +36094,16 @@
       "appId": 4115450,
       "title": "Phantom Blade Zero",
       "progressUrl": "https://steamcommunity.com/profiles/76561198039764534/stats/4115450/achievements/",
-      "playtimeHours": 15.98,
+      "playtimeHours": 17.77,
       "visible": true,
-      "earnedAchievements": 14,
+      "earnedAchievements": 16,
       "totalAchievements": 66,
-      "achievementPercent": 21,
+      "achievementPercent": 24,
       "playtimeSource": "steam-web-api",
       "playtimeVisible": true,
       "gamesVisible": true,
       "error": null,
-      "achievementsPlaytimeHours": 15.98
+      "achievementsPlaytimeHours": 17.77
     },
     {
       "username": "WNDRLST",
@@ -36379,7 +36380,7 @@
       "appId": 2414270,
       "title": "Sunderfolk",
       "progressUrl": "https://steamcommunity.com/profiles/76561198125763485/stats/2414270/achievements/",
-      "playtimeHours": 1.27,
+      "playtimeHours": 4.82,
       "visible": true,
       "earnedAchievements": 3,
       "totalAchievements": 14,
@@ -36388,7 +36389,7 @@
       "playtimeVisible": true,
       "gamesVisible": true,
       "error": null,
-      "achievementsPlaytimeHours": 1.27
+      "achievementsPlaytimeHours": 4.82
     },
     {
       "username": "WNDRLST",
@@ -40610,7 +40611,7 @@
       "appId": 2401970,
       "title": "Ace Attorney Investigations Collection",
       "progressUrl": "https://steamcommunity.com/profiles/76561198121640255/stats/2401970/achievements/",
-      "playtimeHours": 12.17,
+      "playtimeHours": 14.52,
       "visible": true,
       "earnedAchievements": 4,
       "totalAchievements": 30,
@@ -40619,7 +40620,7 @@
       "playtimeVisible": true,
       "gamesVisible": true,
       "error": null,
-      "achievementsPlaytimeHours": 12.17,
+      "achievementsPlaytimeHours": 14.52,
       "popThresholdMetAt": "2026-11-30T08:21:05.823718+00:00"
     },
     {
@@ -71443,23 +71444,23 @@
   "activeOnly": true,
   "refreshedMonth": null,
   "refreshedScope": "all",
-  "libraryUpdatedAt": "2026-11-30T08:28:33.103535+00:00",
+  "libraryUpdatedAt": "2026-11-30T17:32:48.969615+00:00",
   "libraryStats": {
-    "durationSeconds": 8.91,
+    "durationSeconds": 7.36,
     "targetProfiles": 23,
     "refreshedProfiles": 23,
     "errorProfiles": 0,
     "missingApiProfiles": 0,
     "totalProfiles": 23,
-    "totalPlaytimeRows": 14639
+    "totalPlaytimeRows": 14643
   },
   "stats": {
-    "durationSeconds": 72.11,
+    "durationSeconds": 69.18,
     "targetWins": 2418,
     "uniqueProgressTargets": 2413,
     "libraryPlaytimeHits": 2404,
-    "cachedReuses": 2361,
-    "achievementSuccesses": 6,
+    "cachedReuses": 2355,
+    "achievementSuccesses": 12,
     "achievementErrors": 46,
     "cachedFallbacks": 46,
     "hltbTitlesRequested": 1301,
