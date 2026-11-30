@@ -1,7 +1,7 @@
 {
   "source": "akatsuki-steamgifts-sync",
   "collectorVersion": "1.13.3",
-  "syncedAt": "2026-11-29T09:55:19.012Z",
+  "syncedAt": "2026-11-30T20:24:12.994Z",
   "group": {
     "url": "https://www.steamgifts.com/group/7Ypot/akatsukigamessteamgifts",
     "name": "AKATSUKI GAMES S.GIFTS"
@@ -4485,7 +4485,7 @@
     {
       "code": "LgQJ6",
       "url": "https://www.steamgifts.com/giveaway/LgQJ6/final-fantasy-tactics-the-ivalice-chronicles",
-      "title": "FINAL FANTASY TACTICS - The Ivalice Chronicles",
+      "title": "FINAL FANTASY TACTICS - The Ivalice C...",
       "creatorUsername": "Youdontknow",
       "creatorProfileUrl": "https://www.steamgifts.com/user/Youdontknow",
       "appId": 1004640,
@@ -4742,7 +4742,7 @@
     {
       "code": "3Klb9",
       "url": "https://www.steamgifts.com/giveaway/3Klb9/the-elder-scrolls-iv-oblivion-remastered",
-      "title": "The Elder Scrolls IV: Oblivion Remastered",
+      "title": "The Elder Scrolls IV: Oblivion Remast...",
       "creatorUsername": "leniu",
       "creatorProfileUrl": "https://www.steamgifts.com/user/leniu",
       "appId": 2623190,
@@ -5372,7 +5372,7 @@
     {
       "code": "aQMBR",
       "url": "https://www.steamgifts.com/giveaway/aQMBR/robocop-rogue-city-unfinished-business",
-      "title": "RoboCop: Rogue City - Unfinished Business",
+      "title": "RoboCop: Rogue City - Unfinished Busi...",
       "creatorUsername": "Koalala",
       "creatorProfileUrl": "https://www.steamgifts.com/user/Koalala",
       "appId": 3527760,
@@ -5781,7 +5781,7 @@
     {
       "code": "44g1j",
       "url": "https://www.steamgifts.com/giveaway/44g1j/raidou-remastered-the-mystery-of-the-soulless-army",
-      "title": "RAIDOU Remastered: The Mystery of the Soulless Army",
+      "title": "RAIDOU Remastered: The Mystery of the...",
       "creatorUsername": "Youdontknow",
       "creatorProfileUrl": "https://www.steamgifts.com/user/Youdontknow",
       "appId": 2288350,
@@ -149692,7 +149692,7 @@
     {
       "code": "utQfp",
       "url": "https://www.steamgifts.com/giveaway/utQfp/lego-star-wars-the-skywalker-saga-galactic-edition",
-      "title": "LEGO® Star Wars™: The Skywalker Saga",
+      "title": "LEGO Star Wars: The Skywalker Saga Ga...",
       "creatorUsername": "Ernesttico",
       "creatorProfileUrl": "https://www.steamgifts.com/user/Ernesttico",
       "appId": 920210,
@@ -151757,7 +151757,7 @@
     {
       "code": "ZvvXe",
       "url": "https://www.steamgifts.com/giveaway/ZvvXe/dying-light-2-stay-human-reloaded-edition",
-      "title": "Dying Light 2 Stay Human: Reloaded Edition",
+      "title": "Dying Light 2 Stay Human: Reloaded Ed...",
       "creatorUsername": "Ernesttico",
       "creatorProfileUrl": "https://www.steamgifts.com/user/Ernesttico",
       "appId": 534380,
@@ -152201,7 +152201,7 @@
     {
       "code": "1AXLL",
       "url": "https://www.steamgifts.com/giveaway/1AXLL/the-elder-scrolls-iv-oblivion-remastered",
-      "title": "The Elder Scrolls IV: Oblivion Remastered",
+      "title": "The Elder Scrolls IV: Oblivion Remast...",
       "creatorUsername": "chOOkity",
       "creatorProfileUrl": "https://www.steamgifts.com/user/chOOkity",
       "appId": 2623190,
@@ -153029,9 +153029,15 @@
       "entriesCount": 3,
       "startDate": "2026-11-01T10:04:28.000Z",
       "endDate": "2026-11-30T18:00:00.000Z",
-      "winners": [],
-      "resultStatus": "open",
-      "resultLabel": "Open",
+      "winners": [
+        {
+          "username": "Ernesttico",
+          "profileUrl": "https://www.steamgifts.com/user/Ernesttico",
+          "status": "Won"
+        }
+      ],
+      "resultStatus": "won",
+      "resultLabel": "Ernesttico",
       "regionRestricted": false,
       "giveawayKind": "cycle",
       "giveawayMonthOverride": "2026-11",
@@ -153056,9 +153062,15 @@
       "entriesCount": 1,
       "startDate": "2026-11-01T10:04:27.000Z",
       "endDate": "2026-11-30T18:00:00.000Z",
-      "winners": [],
-      "resultStatus": "open",
-      "resultLabel": "Open",
+      "winners": [
+        {
+          "username": "Wintermute101",
+          "profileUrl": "https://www.steamgifts.com/user/Wintermute101",
+          "status": "Won"
+        }
+      ],
+      "resultStatus": "won",
+      "resultLabel": "Wintermute101",
       "regionRestricted": false,
       "giveawayKind": "cycle",
       "giveawayMonthOverride": "2026-11",
@@ -153078,13 +153090,13 @@
       "points": 50,
       "headerImageUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/4260840/header.jpg",
       "capsuleImageUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/4260840/capsule_616x353.jpg",
-      "capsuleSmallUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4260840/9019bf1a7bd4bdc130d607dc7d9859b79d7cac28/capsule_184x69.jpg",
+      "capsuleSmallUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/4260840/capsule_184x69.jpg",
       "entriesCount": 5,
       "startDate": "2026-11-01T14:05:29.000Z",
       "endDate": "2026-11-30T18:00:00.000Z",
       "winners": [],
-      "resultStatus": "open",
-      "resultLabel": "Open",
+      "resultStatus": "awaiting_feedback",
+      "resultLabel": "Awaiting feedback",
       "regionRestricted": false,
       "giveawayKind": "cycle",
       "giveawayMonthOverride": "2026-11",
@@ -153108,9 +153120,15 @@
       "entriesCount": 4,
       "startDate": "2026-11-01T13:53:17.000Z",
       "endDate": "2026-11-30T18:00:00.000Z",
-      "winners": [],
-      "resultStatus": "open",
-      "resultLabel": "Open",
+      "winners": [
+        {
+          "username": "chOOkity",
+          "profileUrl": "https://www.steamgifts.com/user/chOOkity",
+          "status": "Won"
+        }
+      ],
+      "resultStatus": "won",
+      "resultLabel": "chOOkity",
       "regionRestricted": false,
       "giveawayKind": "cycle",
       "giveawayMonthOverride": "2026-11",
@@ -153130,13 +153148,13 @@
       "points": 50,
       "headerImageUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/3259780/header.jpg",
       "capsuleImageUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/3259780/capsule_616x353.jpg",
-      "capsuleSmallUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3259780/6861c59eb09396b7370536d494c1c1f33f684f14/capsule_184x69.jpg",
+      "capsuleSmallUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/3259780/capsule_184x69.jpg",
       "entriesCount": 4,
       "startDate": "2026-11-01T18:15:20.000Z",
       "endDate": "2026-11-30T18:00:00.000Z",
       "winners": [],
-      "resultStatus": "open",
-      "resultLabel": "Open",
+      "resultStatus": "awaiting_feedback",
+      "resultLabel": "Awaiting feedback",
       "regionRestricted": false,
       "giveawayKind": "",
       "giveawayMonthOverride": "2026-11",
@@ -153160,9 +153178,15 @@
       "entriesCount": 5,
       "startDate": "2026-11-01T18:14:45.000Z",
       "endDate": "2026-11-30T18:00:00.000Z",
-      "winners": [],
-      "resultStatus": "open",
-      "resultLabel": "Open",
+      "winners": [
+        {
+          "username": "Horseflesh",
+          "profileUrl": "https://www.steamgifts.com/user/Horseflesh",
+          "status": "Won"
+        }
+      ],
+      "resultStatus": "won",
+      "resultLabel": "Horseflesh",
       "regionRestricted": false,
       "giveawayKind": "cycle",
       "giveawayMonthOverride": "2026-11",
@@ -153183,12 +153207,18 @@
       "headerImageUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/1663850/header.jpg",
       "capsuleImageUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/1663850/capsule_616x353.jpg",
       "capsuleSmallUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1663850/dc8b06f173ef6404a646accdb0f5efe3824668ff/capsule_184x69.jpg",
-      "entriesCount": 4,
+      "entriesCount": 5,
       "startDate": "2026-11-01T16:11:54.000Z",
       "endDate": "2026-11-30T18:00:00.000Z",
-      "winners": [],
-      "resultStatus": "open",
-      "resultLabel": "Open",
+      "winners": [
+        {
+          "username": "burntreynolds444",
+          "profileUrl": "https://www.steamgifts.com/user/burntreynolds444",
+          "status": "Won"
+        }
+      ],
+      "resultStatus": "won",
+      "resultLabel": "burntreynolds444",
       "regionRestricted": false,
       "giveawayKind": "",
       "giveawayMonthOverride": "2026-11",
@@ -153213,9 +153243,15 @@
       "entriesCount": 2,
       "startDate": "2026-11-01T16:07:40.000Z",
       "endDate": "2026-11-30T18:00:00.000Z",
-      "winners": [],
-      "resultStatus": "open",
-      "resultLabel": "Open",
+      "winners": [
+        {
+          "username": "Horseflesh",
+          "profileUrl": "https://www.steamgifts.com/user/Horseflesh",
+          "status": "Won"
+        }
+      ],
+      "resultStatus": "won",
+      "resultLabel": "Horseflesh",
       "regionRestricted": false,
       "giveawayKind": "cycle",
       "giveawayMonthOverride": "2026-11",
@@ -153239,9 +153275,15 @@
       "entriesCount": 4,
       "startDate": "2026-11-06T11:25:40.000Z",
       "endDate": "2026-11-30T18:00:00.000Z",
-      "winners": [],
-      "resultStatus": "open",
-      "resultLabel": "Open",
+      "winners": [
+        {
+          "username": "BojanNS987",
+          "profileUrl": "https://www.steamgifts.com/user/BojanNS987",
+          "status": "Won"
+        }
+      ],
+      "resultStatus": "won",
+      "resultLabel": "BojanNS987",
       "regionRestricted": false,
       "giveawayKind": "cycle",
       "giveawayMonthOverride": "2026-11",
@@ -153253,7 +153295,7 @@
     {
       "code": "cgQHW",
       "url": "https://www.steamgifts.com/giveaway/cgQHW/probably-stolen-cyberpunk-shopkeeper-sim",
-      "title": "Probably Stolen - Cyberpunk Shopkeeper Sim",
+      "title": "Probably Stolen - Cyberpunk Shopkeepe...",
       "creatorUsername": "Ernesttico",
       "creatorProfileUrl": "https://www.steamgifts.com/user/Ernesttico",
       "appId": 4348910,
@@ -153265,9 +153307,15 @@
       "entriesCount": 3,
       "startDate": "2026-11-13T21:32:34.000Z",
       "endDate": "2026-11-30T18:00:00.000Z",
-      "winners": [],
-      "resultStatus": "open",
-      "resultLabel": "Open",
+      "winners": [
+        {
+          "username": "chOOkity",
+          "profileUrl": "https://www.steamgifts.com/user/chOOkity",
+          "status": "Won"
+        }
+      ],
+      "resultStatus": "won",
+      "resultLabel": "chOOkity",
       "regionRestricted": false,
       "giveawayKind": "cycle",
       "giveawayMonthOverride": "2026-11",
@@ -153323,6 +153371,38 @@
       "entriesCount": 5,
       "startDate": "2026-11-27T12:40:43.000Z",
       "endDate": "2026-11-30T11:00:00.000Z",
+      "winners": [
+        {
+          "username": "Horseflesh",
+          "profileUrl": "https://www.steamgifts.com/user/Horseflesh",
+          "status": "Won"
+        }
+      ],
+      "resultStatus": "won",
+      "resultLabel": "Horseflesh",
+      "regionRestricted": false,
+      "giveawayKind": "",
+      "giveawayMonthOverride": "2026-11",
+      "penaltyForCode": "",
+      "giveawayKindChecked": true,
+      "entriesFinalized": false,
+      "entriesSnapshotAt": ""
+    },
+    {
+      "code": "ii04e",
+      "url": "https://www.steamgifts.com/giveaway/ii04e/clive-barkers-hellraiser-revival",
+      "title": "Clive Barker's Hellraiser: Revival",
+      "creatorUsername": "Horseflesh",
+      "creatorProfileUrl": "https://www.steamgifts.com/user/Horseflesh",
+      "appId": 1551980,
+      "steamAppUrl": "https://store.steampowered.com/app/1551980?utm_source=SteamGifts",
+      "points": 40,
+      "headerImageUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/1551980/header.jpg",
+      "capsuleImageUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/1551980/capsule_616x353.jpg",
+      "capsuleSmallUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/1551980/capsule_184x69.jpg",
+      "entriesCount": 3,
+      "startDate": "2026-11-30T11:20:23.000Z",
+      "endDate": "2026-12-03T12:09:00.000Z",
       "winners": [],
       "resultStatus": "open",
       "resultLabel": "Open",
@@ -189769,6 +189849,78 @@
       "winDate": "2026-10-30T17:00:00.000Z"
     },
     {
+      "giveawayCode": "FhJXF",
+      "title": "007 First Light",
+      "appId": 3768760,
+      "winnerUsername": "Ernesttico",
+      "creatorUsername": "leniu",
+      "entriesCount": 3,
+      "winDate": "2026-11-30T18:00:00.000Z"
+    },
+    {
+      "giveawayCode": "nYcEZ",
+      "title": "Tiny Bookshop",
+      "appId": 2133760,
+      "winnerUsername": "Wintermute101",
+      "creatorUsername": "leniu",
+      "entriesCount": 1,
+      "winDate": "2026-11-30T18:00:00.000Z"
+    },
+    {
+      "giveawayCode": "NdBxO",
+      "title": "Valor Mortis",
+      "appId": 2828710,
+      "winnerUsername": "chOOkity",
+      "creatorUsername": "burntreynolds444",
+      "entriesCount": 4,
+      "winDate": "2026-11-30T18:00:00.000Z"
+    },
+    {
+      "giveawayCode": "1dDo4",
+      "title": "Phantom Blade Zero",
+      "appId": 4115450,
+      "winnerUsername": "Horseflesh",
+      "creatorUsername": "BojanNS987",
+      "entriesCount": 5,
+      "winDate": "2026-11-30T18:00:00.000Z"
+    },
+    {
+      "giveawayCode": "sNzTS",
+      "title": "REPLACED",
+      "appId": 1663850,
+      "winnerUsername": "burntreynolds444",
+      "creatorUsername": "Wintermute101",
+      "entriesCount": 5,
+      "winDate": "2026-11-30T18:00:00.000Z"
+    },
+    {
+      "giveawayCode": "nzK2b",
+      "title": "Nivalis Nights",
+      "appId": 1488490,
+      "winnerUsername": "Horseflesh",
+      "creatorUsername": "Wintermute101",
+      "entriesCount": 2,
+      "winDate": "2026-11-30T18:00:00.000Z"
+    },
+    {
+      "giveawayCode": "hegzc",
+      "title": "SILENT HILL: Townfall",
+      "appId": 1636440,
+      "winnerUsername": "BojanNS987",
+      "creatorUsername": "chOOkity",
+      "entriesCount": 4,
+      "winDate": "2026-11-30T18:00:00.000Z"
+    },
+    {
+      "giveawayCode": "cgQHW",
+      "title": "Probably Stolen - Cyberpunk Shopkeepe...",
+      "appId": 4348910,
+      "winnerUsername": "chOOkity",
+      "creatorUsername": "Ernesttico",
+      "entriesCount": 3,
+      "winDate": "2026-11-30T18:00:00.000Z"
+    },
+    {
       "giveawayCode": "pyKvv",
       "title": "Tomb Raider: Legacy of Atlantis",
       "appId": 3558670,
@@ -189776,6 +189928,15 @@
       "creatorUsername": "BojanNS987",
       "entriesCount": 5,
       "winDate": "2026-11-27T08:58:00.000Z"
+    },
+    {
+      "giveawayCode": "fL1IT",
+      "title": "METRO 2039",
+      "appId": 2590240,
+      "winnerUsername": "Horseflesh",
+      "creatorUsername": "burntreynolds444",
+      "entriesCount": 5,
+      "winDate": "2026-11-30T11:00:00.000Z"
     }
   ]
 }
