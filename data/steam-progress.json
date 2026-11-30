@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T08:21:05.823771+00:00",
+  "updatedAt": "2026-11-30T08:29:36.299035+00:00",
   "progress": [
     {
       "username": "BojanNS987",
@@ -21113,7 +21113,7 @@
       "appId": 2909400,
       "title": "FINAL FANTASY VII REBIRTH",
       "progressUrl": "https://steamcommunity.com/profiles/76561198065466175/stats/2909400/achievements/",
-      "playtimeHours": 10.97,
+      "playtimeHours": 12.55,
       "visible": true,
       "earnedAchievements": 21,
       "totalAchievements": 61,
@@ -21122,7 +21122,8 @@
       "playtimeVisible": true,
       "gamesVisible": true,
       "error": null,
-      "achievementsPlaytimeHours": 10.97
+      "achievementsPlaytimeHours": 12.55,
+      "popThresholdMetAt": "2026-11-30T08:29:36.298655+00:00"
     },
     {
       "username": "Koalala",
@@ -36378,7 +36379,7 @@
       "appId": 2414270,
       "title": "Sunderfolk",
       "progressUrl": "https://steamcommunity.com/profiles/76561198125763485/stats/2414270/achievements/",
-      "playtimeHours": 0.77,
+      "playtimeHours": 1.27,
       "visible": true,
       "earnedAchievements": 3,
       "totalAchievements": 14,
@@ -36387,7 +36388,7 @@
       "playtimeVisible": true,
       "gamesVisible": true,
       "error": null,
-      "achievementsPlaytimeHours": 0.77
+      "achievementsPlaytimeHours": 1.27
     },
     {
       "username": "WNDRLST",
@@ -71442,9 +71443,9 @@
   "activeOnly": true,
   "refreshedMonth": null,
   "refreshedScope": "all",
-  "libraryUpdatedAt": "2026-11-30T08:20:01.910099+00:00",
+  "libraryUpdatedAt": "2026-11-30T08:28:33.103535+00:00",
   "libraryStats": {
-    "durationSeconds": 9.37,
+    "durationSeconds": 8.91,
     "targetProfiles": 23,
     "refreshedProfiles": 23,
     "errorProfiles": 0,
@@ -71453,12 +71454,12 @@
     "totalPlaytimeRows": 14639
   },
   "stats": {
-    "durationSeconds": 73.29,
+    "durationSeconds": 72.11,
     "targetWins": 2418,
     "uniqueProgressTargets": 2413,
     "libraryPlaytimeHits": 2404,
-    "cachedReuses": 2355,
-    "achievementSuccesses": 12,
+    "cachedReuses": 2361,
+    "achievementSuccesses": 6,
     "achievementErrors": 46,
     "cachedFallbacks": 46,
     "hltbTitlesRequested": 1301,
