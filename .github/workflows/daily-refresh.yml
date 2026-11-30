@@ -2,8 +2,9 @@ name: Daily data refresh
 
 on:
   schedule:
-    # 06:00 UTC every day. Adjust the time if you want a different hour.
-    - cron: "0 6 * * *"
+    # 6 times a day (every 4 hours at :15 UTC: 00:15, 04:15, 08:15, 12:15, 16:15, 20:15).
+    # Off-minute :15 avoids GitHub Actions top-of-the-hour cron queue delays.
+    - cron: "15 */4 * * *"
   workflow_dispatch:
 
 permissions:

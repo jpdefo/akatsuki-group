@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Akatsuki Play Activity</title>
+    <link rel="icon" type="image/png" href="akatsuki.png" />
+    <link rel="stylesheet" href="styles.css?v=20261130-play-activity" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <header class="hero">
+        <div class="hero-identity">
+          <img class="hero-logo" src="akatsuki.png" alt="Akatsuki" />
+          <div>
+            <h1>Akatsuki Play Activity</h1>
+            <p class="hero-copy">Playtime history and session progression across won games</p>
+          </div>
+        </div>
+        <div class="hero-actions page-nav" data-page-nav></div>
+      </header>
+
+      <main>
+        <section class="card sync-card">
+          <div class="sync-bar">
+            <h2 class="sync-bar-title">Automatic sync</h2>
+            <div id="sync-status" class="sync-status"></div>
+          </div>
+        </section>
+
+        <section class="card">
+          <div class="section-heading">
+            <div>
+              <h2>Play activity</h2>
+              <p class="section-copy">
+                Track how each won game is progressing over time, including playtime, achievement timestamps, and 4-hour play sessions.
+              </p>
+              <p class="section-copy">
+                Pick a <strong>Member</strong> to view their chronological daily play feed, or filter by <strong>Year</strong> and <strong>Month</strong> to browse wins from a specific cycle month.
+              </p>
+            </div>
+            <div class="section-summary">
+              <div id="activity-tracking-pill" class="pill"></div>
+              <p id="activity-period-summary" class="section-copy"></p>
+              <div id="activity-summary-cards" class="summary-grid"></div>
+            </div>
+            <div class="section-filters">
+              <label class="inline-filter">
+                Game
+                <input id="activity-search" type="search" placeholder="Search game…" autocomplete="off" />
+              </label>
+              <label class="inline-filter">
+                Member
+                <select id="activity-member-filter"></select>
+              </label>
+              <label class="inline-filter">
+                Year
+                <select id="activity-year-filter"></select>
+              </label>
+              <label class="inline-filter">
+                Month
+                <select id="activity-month-filter"></select>
+              </label>
+              <label class="inline-filter">
+                Show
+                <select id="activity-view-filter">
+                  <option value="all" selected>All wins</option>
+                  <option value="played">Played (> 0h)</option>
+                  <option value="recent">Played recently (14d)</option>
+                  <option value="sessions">With recorded sessions</option>
+                </select>
+              </label>
+              <label class="inline-filter">
+                Sort
+                <select id="activity-sort">
+                  <option value="winner" selected>Winner (A-Z)</option>
+                  <option value="recent">Recent activity</option>
+                  <option value="after-last-ach">Hours after last achievement</option>
+                  <option value="session-hours">Most session hours</option>
+                  <option value="hours-desc">Total hours (most first)</option>
+                  <option value="date-desc">Win date (newest first)</option>
+                </select>
+              </label>
+            </div>
+          </div>
+
+          <div id="activity-member-daily"></div>
+
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>Winner</th>
+                  <th>Game won</th>
+                  <th>Progress <span class="th-note">hours &amp; achievements</span></th>
+                  <th>Clocks <span class="th-note">unlocks &amp; last played</span></th>
+                  <th>Daily &amp; session log <span class="th-note">day-by-day progression</span></th>
+                </tr>
+              </thead>
+              <tbody id="activity-table"></tbody>
+            </table>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <template id="empty-state-template">
+      <div class="empty-state">
+        <strong>No data yet.</strong>
+        <span>Run a SteamGifts sync to populate the dashboard.</span>
+      </div>
+    </template>
+
+    <script type="module" src="app.js"></script>
+  </body>
+</html>

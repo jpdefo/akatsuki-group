@@ -2308,6 +2308,171 @@ td small,
   }
 }
 
+.activity-progress-cell {
+  min-width: 190px;
+}
+
+.activity-progress-cell .pop-meter + .pop-meter {
+  margin-top: 8px;
+}
+
+.activity-clocks-cell {
+  min-width: 205px;
+  font-size: 0.86rem;
+}
+
+.activity-clock-line {
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 2px 0;
+}
+
+.activity-clock-line span {
+  color: var(--muted);
+}
+
+.activity-clock-note {
+  margin-top: 4px;
+  font-size: 0.8rem;
+  color: var(--muted);
+}
+
+.activity-sessions-cell {
+  min-width: 300px;
+}
+
+.activity-session-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.activity-session-pill {
+  padding: 8px 10px;
+  border-radius: 8px;
+  border: 1px solid var(--border);
+  background: rgba(255, 255, 255, 0.02);
+  font-size: 0.86rem;
+}
+
+.activity-session-pill.has-ach {
+  border-color: rgba(56, 189, 248, 0.3);
+  background: rgba(56, 189, 248, 0.05);
+}
+
+.activity-session-main {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px 10px;
+}
+
+.activity-session-clock {
+  font-variant-numeric: tabular-nums;
+  color: var(--muted);
+}
+
+.activity-day-badge {
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+  min-width: 112px;
+  color: var(--text);
+}
+
+.activity-ach-chip {
+  font-size: 0.8rem;
+  padding: 2px 7px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.06);
+  color: var(--muted);
+}
+
+.activity-ach-chip.has-ach {
+  background: rgba(34, 197, 94, 0.16);
+  color: #86efac;
+}
+
+.activity-session-sub {
+  margin-top: 4px;
+  font-size: 0.8rem;
+  color: var(--muted);
+}
+
+.activity-raw-chunks,
+.activity-older-sessions {
+  margin-top: 6px;
+  font-size: 0.8rem;
+}
+
+.activity-raw-chunks > summary,
+.activity-older-sessions > summary {
+  cursor: pointer;
+  color: var(--accent);
+}
+
+.activity-raw-list {
+  margin-top: 4px;
+  padding-left: 8px;
+  border-left: 2px solid var(--border);
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  color: var(--muted);
+}
+
+.activity-daily-feed {
+  margin: 14px 0 18px;
+  padding: 14px 16px;
+  border-radius: 12px;
+  border: 1px solid var(--border);
+  background: rgba(255, 255, 255, 0.02);
+}
+
+.activity-daily-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 10px;
+}
+
+.activity-daily-days {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 10px;
+}
+
+.activity-daily-card {
+  padding: 10px 12px;
+  border-radius: 8px;
+  border: 1px solid var(--border);
+  background: rgba(0, 0, 0, 0.15);
+}
+
+.activity-daily-day-head {
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 6px;
+  font-size: 0.88rem;
+}
+
+.activity-daily-entries {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-size: 0.84rem;
+}
+
+.activity-daily-entry {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px 8px;
+}
+
 /* --- Active users scoreboard ------------------------------------------------
    One row per member; the bar is their mix of effort bands normalized to 100%,
    so the page compares how people play rather than how much they have won. */

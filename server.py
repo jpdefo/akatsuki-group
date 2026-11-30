@@ -28,6 +28,7 @@ ENV_PATH = BASE_DIR / ".env"
 SYNC_PATH = DATA_DIR / "steamgifts-sync.json"
 PROGRESS_PATH = DATA_DIR / "steam-progress.json"
 LIBRARY_PATH = DATA_DIR / "steam-library.json"
+ACTIVITY_PATH = DATA_DIR / "steam-activity.json"
 HLTB_CACHE_PATH = DATA_DIR / "hltb-cache.json"
 MEDIA_CACHE_PATH = DATA_DIR / "steam-media-cache.json"
 PACKAGE_CACHE_PATH = DATA_DIR / "steam-package-cache.json"
@@ -44,6 +45,7 @@ STEAM_API_BASE = "https://api.steampowered.com"
 HLTB_BASE = "https://howlongtobeat.com"
 SNAPSHOT_CONTRACT_VERSION = 1
 STATIC_FILE_NAMES = [
+    "activity.html",
     "admin.html",
     "cycles.html",
     "index.html",
@@ -64,6 +66,7 @@ PUBLIC_PAGE_FILES = [
     "cycles.html",
     "monthly-progress.html",
     "penalties.html",
+    "activity.html",
     "summer-event.html",
     "summer-event-entries.html",
     "giveaways.html",
@@ -76,12 +79,16 @@ PUBLIC_API_FILES = [
     "steamgifts-sync.json",
     "steam-progress.json",
     "steam-library.json",
+    "steam-activity.json",
     "dashboard.json",
     "members.json",
     "giveaways.json",
     "overrides.json",
     "snapshot.json",
 ]
+ACTIVITY_RETENTION_DAYS = 180
+ACTIVITY_MAX_EVENTS = 10000
+UNLOCK_BACKFILL_LIMIT = 100
 
 
 def utc_now() -> str:
@@ -179,6 +186,112 @@ def empty_media_cache() -> dict:
 
 def empty_price_cache() -> dict:
     return {"updatedAt": None, "items": {}}
+
+
+def empty_activity_payload() -> dict:
+    return {
+        "version": 2,
+        "startedAt": None,
+        "updatedAt": None,
+        "lastRunAt": None,
+        "games": {},
+    }
+
+
+def normalize_activity_payload(payload=None) -> dict:
+    """Ensure activity payload is in v2 per-game ledger format (upgrading v1 events if present)."""
+    if not isinstance(payload, dict):
+        return empty_activity_payload()
+    games_raw = payload.get("games")
+    games: dict[str, dict] = {}
+    if isinstance(games_raw, dict):
+        for game_key, record in games_raw.items():
+            if not isinstance(record, dict):
+                continue
+            entries = [e for e in (record.get("entries") or []) if isinstance(e, dict) and e.get("at")]
+            entries.sort(key=lambda e: str(e.get("at") or ""))
+            games[str(game_key)] = {
+                "username": str(record.get("username") or ""),
+                "steamProfile": str(record.get("steamProfile") or str(game_key).split("|", 1)[0]),
+                "appId": parse_int(record.get("appId"), 0),
+                "title": str(record.get("title") or ""),
+                "baselineHours": round(float(record.get("baselineHours") or 0.0), 2),
+                "baselineAchievements": parse_int(record.get("baselineAchievements"), 0),
+                "entries": entries,
+            }
+    # Upgrade legacy v1 flat events if any existed
+    if isinstance(payload.get("events"), list):
+        for ev in payload["events"]:
+            if not isinstance(ev, dict):
+                continue
+            sp = str(ev.get("steamProfile") or "").strip()
+            aid = parse_int(ev.get("appId"), 0)
+            at = str(ev.get("at") or "").strip()
+            if not sp or not aid or not at:
+                continue
+            gkey = f"{sp}|{aid}"
+            rec = games.setdefault(
+                gkey,
+                {
+                    "username": str(ev.get("username") or ""),
+                    "steamProfile": sp,
+                    "appId": aid,
+                    "title": str(ev.get("title") or ""),
+                    "baselineHours": round(float(ev.get("playtimeBefore") or 0.0), 2),
+                    "baselineAchievements": parse_int(ev.get("achievementsBefore"), 0),
+                    "entries": [],
+                },
+            )
+            if any(existing_e.get("at") == at for existing_e in rec["entries"]):
+                continue
+            entry = {
+                "at": at,
+                "prevAt": ev.get("prevAt"),
+                "h": [round(float(ev.get("playtimeBefore") or 0.0), 2), round(float(ev.get("playtimeAfter") or 0.0), 2)],
+                "a": [parse_int(ev.get("achievementsBefore"), 0), parse_int(ev.get("achievementsAfter"), 0)],
+                "t": parse_int(ev.get("totalAchievements"), 0),
+            }
+            if ev.get("lastPlayedAt"):
+                entry["stop"] = ev["lastPlayedAt"]
+            if ev.get("windowFirstUnlockAt"):
+                entry["u1"] = ev["windowFirstUnlockAt"]
+            if ev.get("windowLastUnlockAt"):
+                entry["u2"] = ev["windowLastUnlockAt"]
+            rec["entries"].append(entry)
+            rec["entries"].sort(key=lambda e: str(e.get("at") or ""))
+    return {
+        "version": 2,
+        "startedAt": payload.get("startedAt"),
+        "updatedAt": payload.get("updatedAt"),
+        "lastRunAt": payload.get("lastRunAt"),
+        "games": games,
+    }
+
+
+def unix_ts_to_iso(value) -> str | None:
+    ts = parse_int(value, 0)
+    if not ts or ts <= 0:
+        return None
+    try:
+        return datetime.fromtimestamp(ts, tz=timezone.utc).isoformat()
+    except (OverflowError, OSError, ValueError):
+        return None
+
+
+def compute_unlock_burst_count(unlock_times: list[int], window_seconds: int = 60) -> int:
+    """Return the largest number of achievements unlocked within any sliding window."""
+    valid = sorted(ts for ts in unlock_times if isinstance(ts, int) and ts > 0)
+    if len(valid) < 2:
+        return 0
+    best = 1
+    left = 0
+    for right, ts in enumerate(valid):
+        while ts - valid[left] > window_seconds:
+            left += 1
+        span = right - left + 1
+        if span > best:
+            best = span
+    return best if best >= 2 else 0
 
 
 def empty_overrides_payload() -> dict:
@@ -290,6 +403,7 @@ def validate_static_site(output_dir: Path) -> None:
     sync_export = read_mapping(api_dir / "steamgifts-sync.json", "steamgifts-sync.json")
     progress_payload = read_mapping(api_dir / "steam-progress.json", "steam-progress.json")
     library_payload = read_mapping(api_dir / "steam-library.json", "steam-library.json")
+    activity_payload = read_mapping(api_dir / "steam-activity.json", "steam-activity.json")
     dashboard_payload = read_mapping(api_dir / "dashboard.json", "dashboard.json")
     members_payload = read_mapping(api_dir / "members.json", "members.json")
     giveaways_payload = read_mapping(api_dir / "giveaways.json", "giveaways.json")
@@ -302,6 +416,8 @@ def validate_static_site(output_dir: Path) -> None:
     expect_list(progress_payload, "progress", "steam-progress.json")
     expect_list(library_payload, "profiles", "steam-library.json")
     expect_list(library_payload, "playtimes", "steam-library.json")
+    if activity_payload is not None and not isinstance(activity_payload.get("games"), dict):
+        errors.append("Expected steam-activity.json.games to be an object.")
     expect_list(dashboard_payload, "recentGiveaways", "dashboard.json")
     expect_list(members_payload, "active", "members.json")
     expect_list(members_payload, "inactive", "members.json")
@@ -1316,16 +1432,35 @@ def fetch_player_achievements(steam_id: str, app_id: int | str, api_key: str) ->
     payload = fetch_json(f"{STEAM_API_BASE}/ISteamUserStats/GetPlayerAchievements/v1/?{query}")
     stats = payload.get("playerstats", {}) if isinstance(payload, dict) else {}
     if not stats.get("success"):
-        return {"visible": True, "earnedAchievements": 0, "totalAchievements": 0, "achievementPercent": 0}
+        return {
+            "visible": True,
+            "earnedAchievements": 0,
+            "totalAchievements": 0,
+            "achievementPercent": 0,
+            "firstAchievementUnlockAt": None,
+            "lastAchievementUnlockAt": None,
+            "unlockBurstCount": 0,
+            "unlockTimes": [],
+        }
     achievements = stats.get("achievements") or []
     total = len(achievements)
-    earned = sum(1 for achievement in achievements if achievement.get("achieved"))
+    earned_list = [achievement for achievement in achievements if achievement.get("achieved")]
+    earned = len(earned_list)
+    unlock_times = [parse_int(a.get("unlocktime"), 0) for a in earned_list]
+    valid_unlocks = sorted(ts for ts in unlock_times if ts > 0)
+    first_unlock_at = unix_ts_to_iso(valid_unlocks[0]) if valid_unlocks else None
+    last_unlock_at = unix_ts_to_iso(valid_unlocks[-1]) if valid_unlocks else None
+    burst_count = compute_unlock_burst_count(valid_unlocks)
     percent = round(earned / total * 100) if total else 0
     return {
         "visible": True,
         "earnedAchievements": earned,
         "totalAchievements": total,
         "achievementPercent": percent,
+        "firstAchievementUnlockAt": first_unlock_at,
+        "lastAchievementUnlockAt": last_unlock_at,
+        "unlockBurstCount": burst_count,
+        "unlockTimes": valid_unlocks,
     }
 
 
@@ -1748,6 +1883,7 @@ def fetch_owned_games_snapshot(steam_id: str, api_key: str) -> dict:
             "appId": parse_int(game.get("appid")),
             "playtimeMinutes": parse_int(game.get("playtime_forever")),
             "playtimeHours": round(float(game.get("playtime_forever", 0)) / 60, 2),
+            "lastPlayedAt": unix_ts_to_iso(game.get("rtime_last_played")),
         }
         for game in games
         if game.get("appid")
@@ -1868,6 +2004,7 @@ def refresh_steam_library(
                     "appId": app_id,
                     "playtimeMinutes": parse_int(item.get("playtimeMinutes")),
                     "playtimeHours": item.get("playtimeHours"),
+                    "lastPlayedAt": item.get("lastPlayedAt"),
                     "source": "steam-web-api",
                 }
 
@@ -2371,6 +2508,300 @@ def latch_pop_threshold(progress_items, hltb_items) -> int:
     return latched
 
 
+def iso_to_unix_ts(value) -> int | None:
+    if not value:
+        return None
+    try:
+        dt = datetime.fromisoformat(str(value).replace("Z", "+00:00"))
+        return int(dt.timestamp())
+    except (ValueError, OSError, OverflowError):
+        return None
+
+
+def upsert_activity_entry(game_record: dict, entry: dict) -> bool:
+    """Insert or enrich an activity entry keyed by `at` timestamp. Returns True if added/modified."""
+    entries = game_record.setdefault("entries", [])
+    target_at = str(entry.get("at") or "")
+    for idx, existing in enumerate(entries):
+        if str(existing.get("at") or "") == target_at:
+            merged = {**existing, **{k: v for k, v in entry.items() if v is not None}}
+            if merged != existing:
+                entries[idx] = merged
+                return True
+            return False
+    entries.append(entry)
+    entries.sort(key=lambda e: str(e.get("at") or ""))
+    return True
+
+
+def record_steam_activity(
+    previous_by_key: dict[tuple[str, int], dict],
+    updated_items: list[dict],
+    run_at: str,
+    unlock_times_by_key: dict[tuple[str, int], list[int]] | None = None,
+) -> dict:
+    """Append playtime / achievement deltas into the permanent v2 per-game ledger."""
+    existing = normalize_activity_payload(load_json(ACTIVITY_PATH, empty_activity_payload()))
+    games = existing["games"]
+    prev_run_at = existing.get("lastRunAt")
+    prev_run_ts = iso_to_unix_ts(prev_run_at)
+    started_at = existing.get("startedAt") or run_at
+
+    recorded = 0
+    for item in updated_items:
+        steam_profile = str(item.get("steamProfile") or "").strip()
+        app_id = parse_int(item.get("appId"), None)
+        if not steam_profile or not app_id:
+            continue
+        new_hours = item.get("playtimeHours")
+        new_ach = parse_int(item.get("earnedAchievements"), 0)
+        gkey = f"{steam_profile}|{app_id}"
+        prev = previous_by_key.get((steam_profile, app_id))
+
+        # Record baseline if we already know this game has prior hours before its first delta
+        if gkey not in games and new_hours is not None and not prev and float(new_hours) > 0:
+            games[gkey] = {
+                "username": str(item.get("username") or ""),
+                "steamProfile": steam_profile,
+                "appId": app_id,
+                "title": str(item.get("title") or ""),
+                "baselineHours": round(float(new_hours), 2),
+                "baselineAchievements": new_ach,
+                "entries": [],
+            }
+            continue
+
+        if not prev:
+            continue
+        old_hours = prev.get("playtimeHours")
+        if old_hours is None or new_hours is None:
+            continue
+        delta_hours = round(float(new_hours) - float(old_hours), 2)
+        old_ach = parse_int(prev.get("earnedAchievements"), 0)
+        delta_ach = new_ach - old_ach
+        if delta_hours < 0.02 and delta_ach <= 0:
+            continue
+
+        rec = games.setdefault(
+            gkey,
+            {
+                "username": str(item.get("username") or ""),
+                "steamProfile": steam_profile,
+                "appId": app_id,
+                "title": str(item.get("title") or ""),
+                "baselineHours": round(float(old_hours), 2),
+                "baselineAchievements": old_ach,
+                "entries": [],
+            },
+        )
+        if item.get("username"):
+            rec["username"] = str(item["username"])
+        if item.get("title"):
+            rec["title"] = str(item["title"])
+
+        window_first_unlock = None
+        window_last_unlock = None
+        if delta_ach > 0 and unlock_times_by_key:
+            raw_unlocks = sorted(unlock_times_by_key.get((steam_profile, app_id)) or [])
+            prev_last_unlock_ts = iso_to_unix_ts(prev.get("lastAchievementUnlockAt"))
+            cutoff_ts = prev_last_unlock_ts or prev_run_ts
+            window_ts = [ts for ts in raw_unlocks if cutoff_ts and ts > cutoff_ts]
+            if not window_ts and raw_unlocks:
+                window_ts = raw_unlocks[-delta_ach:]
+            if window_ts:
+                window_first_unlock = unix_ts_to_iso(window_ts[0])
+                window_last_unlock = unix_ts_to_iso(window_ts[-1])
+
+        entry = {
+            "at": run_at,
+            "prevAt": prev_run_at,
+            "h": [round(float(old_hours), 2), round(float(new_hours), 2)],
+            "a": [old_ach, new_ach],
+            "t": parse_int(item.get("totalAchievements"), 0),
+        }
+        if item.get("lastPlayedAt"):
+            entry["stop"] = item["lastPlayedAt"]
+        if window_first_unlock:
+            entry["u1"] = window_first_unlock
+        if window_last_unlock:
+            entry["u2"] = window_last_unlock
+
+        if upsert_activity_entry(rec, entry):
+            recorded += 1
+
+    sorted_games = dict(sorted(games.items(), key=lambda kv: (kv[1].get("username", "").lower(), kv[1].get("appId", 0))))
+    total_entries = sum(len(g.get("entries") or []) for g in sorted_games.values())
+    payload = {
+        "version": 2,
+        "startedAt": started_at,
+        "updatedAt": run_at if recorded or not existing.get("updatedAt") else existing.get("updatedAt"),
+        "lastRunAt": run_at,
+        "games": sorted_games,
+    }
+    save_json(ACTIVITY_PATH, payload)
+    return {"recorded": recorded, "total": total_entries}
+
+
+def backfill_activity_from_git() -> dict:
+    """Reconstruct historical playtime & achievement deltas from git commits of data/steam-progress.json."""
+    existing = normalize_activity_payload(load_json(ACTIVITY_PATH, empty_activity_payload()))
+    games = existing["games"]
+
+    log_proc = subprocess.run(
+        ["git", "log", "--reverse", "--format=%H|%aI", "--", "data/steam-progress.json"],
+        cwd=str(BASE_DIR),
+        capture_output=True,
+        text=True,
+        check=True,
+    )
+    commit_lines = [line.strip() for line in log_proc.stdout.splitlines() if "|" in line]
+    if not commit_lines:
+        return {"commits": 0, "entriesAdded": 0, "gamesTracked": len(games)}
+
+    # Stream all historical blobs through a single git cat-file --batch process for speed
+    batch_input = "".join(f"{line.split('|', 1)[0]}:data/steam-progress.json\n" for line in commit_lines)
+    cat_proc = subprocess.run(
+        ["git", "cat-file", "--batch"],
+        cwd=str(BASE_DIR),
+        input=batch_input.encode("utf-8"),
+        capture_output=True,
+        check=True,
+    )
+    raw_bytes = cat_proc.stdout
+    offset = 0
+    prev_obs: dict[tuple[str, int], tuple[float, int]] = {}
+    prev_commit_at: str | None = None
+    first_at: str | None = None
+    last_at: str | None = None
+    entries_added = 0
+    commits_parsed = 0
+
+    for line in commit_lines:
+        _, commit_iso = line.split("|", 1)
+        nl_idx = raw_bytes.find(b"\n", offset)
+        if nl_idx == -1:
+            break
+        header = raw_bytes[offset:nl_idx].decode("utf-8", errors="replace")
+        offset = nl_idx + 1
+        parts = header.split()
+        if len(parts) < 3 or parts[1] == "missing":
+            continue
+        size = int(parts[2])
+        blob = raw_bytes[offset : offset + size]
+        offset += size + 1  # trailing newline after blob
+
+        try:
+            snap = json.loads(blob.decode("utf-8"))
+        except (UnicodeDecodeError, json.JSONDecodeError):
+            continue
+        if not isinstance(snap, dict):
+            continue
+
+        commits_parsed += 1
+        snap_at = str(snap.get("updatedAt") or commit_iso)
+        if not first_at or snap_at < first_at:
+            first_at = snap_at
+        if not last_at or snap_at > last_at:
+            last_at = snap_at
+
+        for p in snap.get("progress") or []:
+            if not isinstance(p, dict):
+                continue
+            sp = str(p.get("steamProfile") or "").strip()
+            aid = parse_int(p.get("appId"), 0)
+            hrs_raw = p.get("playtimeHours")
+            if not sp or not aid or hrs_raw is None:
+                continue
+            hrs = round(float(hrs_raw), 2)
+            ach = parse_int(p.get("earnedAchievements"), 0)
+            tot = parse_int(p.get("totalAchievements"), 0)
+            key = (sp, aid)
+            gkey = f"{sp}|{aid}"
+
+            if key not in prev_obs:
+                prev_obs[key] = (hrs, ach)
+                if gkey not in games and hrs > 0:
+                    games[gkey] = {
+                        "username": str(p.get("username") or ""),
+                        "steamProfile": sp,
+                        "appId": aid,
+                        "title": str(p.get("title") or ""),
+                        "baselineHours": hrs,
+                        "baselineAchievements": ach,
+                        "entries": [],
+                    }
+                continue
+
+            old_hrs, old_ach = prev_obs[key]
+            delta_h = round(hrs - old_hrs, 2)
+            delta_a = ach - old_ach
+            # Only advance prev_obs when non-decreasing (ignores temporary API 0/error glitches)
+            if hrs < old_hrs and ach <= old_ach:
+                continue
+            prev_obs[key] = (hrs, ach)
+
+            if delta_h < 0.02 and delta_a <= 0:
+                continue
+
+            rec = games.setdefault(
+                gkey,
+                {
+                    "username": str(p.get("username") or ""),
+                    "steamProfile": sp,
+                    "appId": aid,
+                    "title": str(p.get("title") or ""),
+                    "baselineHours": old_hrs,
+                    "baselineAchievements": old_ach,
+                    "entries": [],
+                },
+            )
+            if p.get("username"):
+                rec["username"] = str(p["username"])
+            if p.get("title"):
+                rec["title"] = str(p["title"])
+
+            entry = {
+                "at": snap_at,
+                "prevAt": prev_commit_at,
+                "h": [old_hrs, hrs],
+                "a": [old_ach, ach],
+                "t": tot,
+            }
+            if p.get("lastPlayedAt"):
+                entry["stop"] = p["lastPlayedAt"]
+            if upsert_activity_entry(rec, entry):
+                entries_added += 1
+
+        prev_commit_at = snap_at
+
+    # Drop baseline-only records that have 0 entries to keep the ledger focused on actual tracked changes,
+    # except keep baselineHours on games that DO have entries!
+    active_games = {
+        k: v
+        for k, v in sorted(games.items(), key=lambda kv: (kv[1].get("username", "").lower(), kv[1].get("appId", 0)))
+        if v.get("entries")
+    }
+    started_at = min(filter(None, [existing.get("startedAt"), first_at]), default=first_at)
+    last_run_at = max(filter(None, [existing.get("lastRunAt"), last_at]), default=last_at)
+    payload = {
+        "version": 2,
+        "startedAt": started_at,
+        "updatedAt": last_run_at,
+        "lastRunAt": last_run_at,
+        "games": active_games,
+    }
+    save_json(ACTIVITY_PATH, payload)
+    total_entries = sum(len(g.get("entries") or []) for g in active_games.values())
+    return {
+        "commits": commits_parsed,
+        "entriesAdded": entries_added,
+        "totalEntries": total_entries,
+        "gamesTracked": len(active_games),
+        "startedAt": started_at,
+        "lastRunAt": last_run_at,
+    }
+
+
 def refresh_steam_progress(
     sync_payload: dict,
     target_month: str | None = None,
@@ -2403,8 +2834,11 @@ def refresh_steam_progress(
     )
     existing_progress_payload = load_json(PROGRESS_PATH, empty_progress_payload())
     progress_cache = build_progress_cache(existing_progress_payload)
+    previous_progress_snapshot = {key: dict(val) for key, val in progress_cache.items()}
     steam_api_key = get_steam_api_key()
     steam_id_cache: dict[str, str] = {}
+    unlock_times_by_key: dict[tuple[str, int], list[int]] = {}
+    unlock_backfills = 0
     # Multi-game collections (KINGDOM HEARTS INTEGRUM etc.) key their progress on
     # the sub id but play out across the contained games: achievements and
     # playtime are fetched per component app and summed into the one entry, and
@@ -2460,6 +2894,8 @@ def refresh_steam_progress(
         api_playtime = round(sum(component_playtimes), 2) if component_playtimes else None
         if api_playtime is not None:
             library_playtime_hits += 1
+        component_last_played = [item.get("lastPlayedAt") for item in library_items if item.get("lastPlayedAt")]
+        api_last_played = max(component_last_played) if component_last_played else None
 
         # Point the profile link at a real app page (the sub id has none).
         progress_url = build_achievement_url(steam_profile, component_ids[0])
@@ -2472,6 +2908,8 @@ def refresh_steam_progress(
             progress_url=progress_url,
             api_playtime=api_playtime,
         )
+        if api_last_played:
+            item["lastPlayedAt"] = api_last_played
         item["playtimeSource"] = next((li.get("source") for li in library_items if li.get("source")), "")
         item["playtimeVisible"] = library_profile.get("playtimeVisible")
         item["gamesVisible"] = library_profile.get("gamesVisible")
@@ -2484,18 +2922,40 @@ def refresh_steam_progress(
         # per-game API call unless playtime increased since the last achievement
         # check. Group members must keep playtime public, so api_playtime is
         # always available; if it is momentarily missing we re-fetch (no timer).
+        # Also gradually backfill lastAchievementUnlockAt for already-cached games
+        # that have earned achievements (capped per run so refreshes stay fast).
         last_achievement_playtime = cached_item.get("achievementsPlaytimeHours") if cached_item else None
         playtime_unchanged = (
             api_playtime is not None
             and last_achievement_playtime is not None
             and api_playtime <= last_achievement_playtime
         )
-        if cached_item and cached_item.get("error") is None and playtime_unchanged:
+        last_played_changed = bool(
+            api_last_played and cached_item and api_last_played != cached_item.get("lastPlayedAt")
+        )
+        last_played_ts = iso_to_unix_ts(api_last_played) if api_last_played else None
+        played_last_24h = bool(last_played_ts and (time.time() - last_played_ts) <= 86400)
+        needs_unlock_backfill = (
+            bool(cached_item)
+            and "lastAchievementUnlockAt" not in cached_item
+            and parse_int(cached_item.get("earnedAchievements"), 0) > 0
+            and unlock_backfills < UNLOCK_BACKFILL_LIMIT
+        )
+        if (
+            cached_item
+            and cached_item.get("error") is None
+            and playtime_unchanged
+            and not last_played_changed
+            and not played_last_24h
+            and not needs_unlock_backfill
+        ):
             item["error"] = cached_item.get("error")
             item["achievementsPlaytimeHours"] = last_achievement_playtime
             progress_cache[(steam_profile, int(app_id))] = item
             cached_reuses += 1
             continue
+        if needs_unlock_backfill and playtime_unchanged:
+            unlock_backfills += 1
 
         try:
             steam_id = extract_steam_id_from_profile(steam_profile, steam_api_key, steam_id_cache)
@@ -2504,17 +2964,32 @@ def refresh_steam_progress(
             earned = 0
             total = 0
             visible = False
+            component_first_unlocks = []
+            component_last_unlocks = []
+            component_unlock_times: list[int] = []
+            max_burst = 0
             for component in component_ids:
                 result = fetch_player_achievements(steam_id, component, steam_api_key)
                 visible = visible or bool(result.get("visible"))
                 earned += parse_int(result.get("earnedAchievements"))
                 total += parse_int(result.get("totalAchievements"))
+                if result.get("firstAchievementUnlockAt"):
+                    component_first_unlocks.append(result["firstAchievementUnlockAt"])
+                if result.get("lastAchievementUnlockAt"):
+                    component_last_unlocks.append(result["lastAchievementUnlockAt"])
+                if result.get("unlockTimes"):
+                    component_unlock_times.extend(result["unlockTimes"])
+                max_burst = max(max_burst, parse_int(result.get("unlockBurstCount"), 0))
+            unlock_times_by_key[(steam_profile, int(app_id))] = sorted(component_unlock_times)
             item.update(
                 {
                     "visible": visible,
                     "earnedAchievements": earned,
                     "totalAchievements": total,
                     "achievementPercent": round(earned / total * 100) if total else 0,
+                    "firstAchievementUnlockAt": min(component_first_unlocks) if component_first_unlocks else None,
+                    "lastAchievementUnlockAt": max(component_last_unlocks) if component_last_unlocks else None,
+                    "unlockBurstCount": max_burst,
                 }
             )
             if api_playtime is not None:
@@ -2563,8 +3038,16 @@ def refresh_steam_progress(
 
     latch_pop_threshold(progress_cache.values(), hltb_items)
 
+    run_at = utc_now()
+    activity_stats = record_steam_activity(
+        previous_progress_snapshot,
+        list(progress_cache.values()),
+        run_at,
+        unlock_times_by_key=unlock_times_by_key,
+    )
+
     payload = {
-        "updatedAt": utc_now(),
+        "updatedAt": run_at,
         "progress": sorted(
             progress_cache.values(),
             key=lambda item: (str(item.get("username") or "").lower(), int(item.get("appId") or 0)),
@@ -2585,6 +3068,8 @@ def refresh_steam_progress(
             "achievementSuccesses": achievement_successes,
             "achievementErrors": achievement_errors,
             "cachedFallbacks": cached_fallbacks,
+            "unlockBackfills": unlock_backfills,
+            "activityEventsRecorded": activity_stats.get("recorded", 0),
             "hltbTitlesRequested": len(remote_titles),
             "hltbResultsAvailable": len(hltb_items),
         },
@@ -2619,6 +3104,9 @@ class Handler(SimpleHTTPRequestHandler):
                 return
             if parsed.path == "/api/steam-library":
                 self.write_json(load_json(LIBRARY_PATH, empty_library_payload()))
+                return
+            if parsed.path == "/api/steam-activity":
+                self.write_json(normalize_activity_payload(load_json(ACTIVITY_PATH, empty_activity_payload())))
                 return
             if parsed.path == "/api/steam-media":
                 raw_app_ids = ",".join(query.get("appIds", []))
@@ -2750,11 +3238,23 @@ def main() -> None:
     parser.add_argument("--full-refresh", action="store_true", help="(now the default; accepted for compatibility) Steam refresh always covers all months")
     parser.add_argument("--include-inactive", action="store_true", help="Also refresh inactive (left-the-group) members; pair with --full-refresh for a one-time all-members run")
     parser.add_argument("--check-steam-key", action="store_true", help="Verify STEAM_WEB_API_KEY against Steam and exit non-zero if it is missing or revoked")
+    parser.add_argument("--backfill-activity-from-git", action="store_true", help="Backfill data/steam-activity.json from historical git commits of data/steam-progress.json")
     args = parser.parse_args()
 
     ensure_data_dir()
     performed_task = False
     sync_payload: dict | None = None
+
+    if args.backfill_activity_from_git:
+        stats = backfill_activity_from_git()
+        print(
+            "Backfilled Steam activity from git:"
+            f" {stats['commits']} commit(s),"
+            f" {stats['gamesTracked']} game(s),"
+            f" {stats['totalEntries']} total entry/entries"
+            f" ({stats['entriesAdded']} added/updated)."
+        )
+        performed_task = True
 
     if args.check_steam_key:
         verify_steam_api_key(get_steam_api_key())
@@ -2867,6 +3367,10 @@ PROGRESS_EXPORT_FIELDS = (
     "progressUrl",
     "progressUrls",
     "popThresholdMetAt",
+    "lastPlayedAt",
+    "firstAchievementUnlockAt",
+    "lastAchievementUnlockAt",
+    "unlockBurstCount",
 )
 HLTB_EXPORT_FIELDS = ("appId", "title", "hltbHours", "url")
 
@@ -2900,6 +3404,7 @@ def export_static_site(output_dir: Path) -> None:
     sync_payload = enrich_sync_payload_with_store_prices(load_json(SYNC_PATH, {}))
     progress_payload = load_json(PROGRESS_PATH, empty_progress_payload())
     library_payload = load_json(LIBRARY_PATH, empty_library_payload())
+    activity_payload = normalize_activity_payload(load_json(ACTIVITY_PATH, empty_activity_payload()))
     overrides_payload = normalize_overrides_payload(load_json(OVERRIDES_PATH, empty_overrides_payload()))
     media_cache = load_json(MEDIA_CACHE_PATH, empty_media_cache())
     media_lookup = build_media_lookup(media_cache)
@@ -2939,6 +3444,7 @@ def export_static_site(output_dir: Path) -> None:
     save_json(api_dir / "steamgifts-sync.json", sync_export, compact=True)
     save_json(api_dir / "steam-progress.json", build_progress_export_payload(progress_payload), compact=True)
     save_json(api_dir / "steam-library.json", library_payload, compact=True)
+    save_json(api_dir / "steam-activity.json", activity_payload, compact=True)
     save_json(api_dir / "dashboard.json", dashboard_payload, compact=True)
     save_json(api_dir / "members.json", members_payload, compact=True)
     save_json(api_dir / "giveaways.json", giveaways_payload, compact=True)
