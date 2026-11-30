@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-11-20T10:33:45.110Z",
+  "savedAt": "2026-11-30T18:29:48.560Z",
   "overrides": {
     "games": {
       "app:534380": {
@@ -366,6 +366,12 @@
       },
       "sg-CZ9sE": {
         "summerBasePointsOverride": 80
+      },
+      "sg-pyKvv": {
+        "giveawayKindOverride": "extra"
+      },
+      "sg-fL1IT": {
+        "giveawayKindOverride": "extra"
       }
     },
     "cycleMembers": {
