@@ -2308,81 +2308,248 @@ td small,
   }
 }
 
-.activity-progress-cell {
-  min-width: 190px;
-}
-
-.activity-progress-cell .pop-meter + .pop-meter {
-  margin-top: 8px;
-}
-
-.activity-clocks-cell {
-  min-width: 205px;
-  font-size: 0.86rem;
-}
-
-.activity-clock-line {
+.activity-heading-compact {
   display: flex;
   justify-content: space-between;
+  align-items: flex-start;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 14px;
+}
+
+.activity-heading-pills {
+  display: flex;
+  flex-wrap: wrap;
   gap: 8px;
-  padding: 2px 0;
+  align-items: center;
 }
 
-.activity-clock-line span {
+.activity-summary-grid {
+  margin-bottom: 14px;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+}
+
+.activity-completed-card strong {
+  color: #fcd34d;
+}
+
+.activity-completed-card.is-active {
+  border-color: rgba(252, 211, 77, 0.55);
+  background: rgba(252, 211, 77, 0.1);
+}
+
+.activity-controls-row {
+  margin-bottom: 14px;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.activity-focus-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  padding: 10px 14px;
+  margin-bottom: 14px;
+  border-radius: 10px;
+  border: 1px solid rgba(110, 168, 254, 0.35);
+  background: rgba(110, 168, 254, 0.08);
+  font-size: 0.9rem;
+}
+
+.activity-focus-bar.is-gold {
+  border-color: rgba(252, 211, 77, 0.45);
+  background: rgba(252, 211, 77, 0.08);
+}
+
+.activity-focus-actions {
+  display: flex;
+  gap: 8px;
+}
+
+.activity-mini-btn {
+  padding: 5px 10px;
+  font-size: 0.82rem;
+}
+
+.activity-members-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.activity-member-card {
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 12px 16px;
+  background: rgba(255, 255, 255, 0.018);
+}
+
+.activity-member-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px 14px;
+  padding-bottom: 10px;
+  margin-bottom: 10px;
+  border-bottom: 1px solid var(--border);
+}
+
+.activity-member-ident {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.activity-member-name {
+  font-size: 1.02rem;
+}
+
+.activity-member-stats {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}
+
+.activity-stat-pill {
+  font-size: 0.82rem;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+  padding: 3px 9px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.06);
   color: var(--muted);
 }
 
-.activity-clock-note {
-  margin-top: 4px;
-  font-size: 0.8rem;
-  color: var(--muted);
+.activity-stat-pill.primary {
+  background: rgba(110, 168, 254, 0.16);
+  color: var(--text);
 }
 
-.activity-sessions-cell {
-  min-width: 300px;
+.activity-stat-pill.has-ach {
+  background: rgba(34, 197, 94, 0.16);
+  color: #86efac;
 }
 
-.activity-session-stack {
+.activity-stat-pill.is-complete {
+  background: rgba(252, 211, 77, 0.18);
+  border: 1px solid rgba(252, 211, 77, 0.4);
+  color: #fde68a;
+}
+
+.activity-stat-pill.is-pop-met {
+  background: rgba(34, 197, 94, 0.12);
+  color: #86efac;
+}
+
+.activity-member-games {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.activity-game-row {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 8px 10px;
+  border-radius: 9px;
+  background: rgba(0, 0, 0, 0.16);
+  border: 1px solid rgba(255, 255, 255, 0.04);
+}
+
+.activity-game-row.is-complete {
+  border-color: rgba(252, 211, 77, 0.38);
+  background: linear-gradient(90deg, rgba(252, 211, 77, 0.08), rgba(0, 0, 0, 0.16) 55%);
+}
+
+.activity-completion-badge {
+  font-size: 0.74rem;
+  font-weight: 700;
+  padding: 2px 8px;
+  border-radius: 999px;
+  letter-spacing: 0.01em;
+}
+
+.activity-completion-badge.is-complete {
+  background: rgba(252, 211, 77, 0.2);
+  border: 1px solid rgba(252, 211, 77, 0.48);
+  color: #fde68a;
+}
+
+.activity-completion-badge.is-pop-met {
+  background: rgba(34, 197, 94, 0.14);
+  border: 1px solid rgba(34, 197, 94, 0.3);
+  color: #86efac;
+  font-weight: 600;
+}
+
+.activity-game-thumb {
+  width: 84px;
+  min-width: 84px;
+  height: 39px;
+  border-radius: 6px;
+  object-fit: cover;
+  margin-top: 2px;
+}
+
+.activity-game-body {
+  flex: 1;
+  min-width: 0;
   display: flex;
   flex-direction: column;
   gap: 6px;
 }
 
-.activity-session-pill {
-  padding: 8px 10px;
-  border-radius: 8px;
-  border: 1px solid var(--border);
-  background: rgba(255, 255, 255, 0.02);
-  font-size: 0.86rem;
+.activity-game-line1 {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 4px 12px;
 }
 
-.activity-session-pill.has-ach {
-  border-color: rgba(56, 189, 248, 0.3);
-  background: rgba(56, 189, 248, 0.05);
-}
-
-.activity-session-main {
+.activity-game-title-wrap {
   display: flex;
   flex-wrap: wrap;
-  align-items: center;
+  align-items: baseline;
   gap: 6px 10px;
+  min-width: 0;
 }
 
-.activity-session-clock {
-  font-variant-numeric: tabular-nums;
+.activity-game-title {
+  font-weight: 600;
+}
+
+.activity-game-meta {
+  font-size: 0.78rem;
   color: var(--muted);
 }
 
-.activity-day-badge {
-  font-weight: 600;
+.activity-game-totals {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px 8px;
   font-variant-numeric: tabular-nums;
-  min-width: 112px;
-  color: var(--text);
+}
+
+.activity-hours-badge {
+  font-size: 0.86rem;
+  font-weight: 600;
+}
+
+.activity-hours-badge small {
+  font-weight: 400;
+  color: var(--muted);
 }
 
 .activity-ach-chip {
-  font-size: 0.8rem;
-  padding: 2px 7px;
+  font-size: 0.78rem;
+  padding: 2px 8px;
   border-radius: 999px;
   background: rgba(255, 255, 255, 0.06);
   color: var(--muted);
@@ -2393,84 +2560,203 @@ td small,
   color: #86efac;
 }
 
-.activity-session-sub {
-  margin-top: 4px;
+.activity-ach-chip.is-complete {
+  background: rgba(252, 211, 77, 0.2);
+  color: #fde68a;
+  font-weight: 600;
+}
+
+.activity-focused-clocks {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px 14px;
+  padding: 5px 9px;
+  border-radius: 7px;
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(255, 255, 255, 0.05);
   font-size: 0.8rem;
+  font-variant-numeric: tabular-nums;
+}
+
+.activity-fclock-group {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 14px;
+}
+
+.activity-fclock-label {
   color: var(--muted);
 }
 
-.activity-raw-chunks,
-.activity-older-sessions {
-  margin-top: 6px;
-  font-size: 0.8rem;
+.activity-fclock-item small {
+  color: var(--muted);
 }
 
-.activity-raw-chunks > summary,
-.activity-older-sessions > summary {
+.activity-diff-pill {
+  font-size: 0.76rem;
+  font-weight: 600;
+  padding: 2px 8px;
+  border-radius: 999px;
+}
+
+.activity-diff-pill.is-gap {
+  background: rgba(245, 158, 11, 0.16);
+  border: 1px solid rgba(245, 158, 11, 0.35);
+  color: #fcd34d;
+}
+
+.activity-diff-pill.is-neutral,
+.activity-diff-pill.is-ok {
+  background: rgba(255, 255, 255, 0.06);
+  color: var(--muted);
+}
+
+.activity-diff-pill.is-complete {
+  background: rgba(252, 211, 77, 0.18);
+  color: #fde68a;
+}
+
+.activity-game-line2 {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px 10px;
+}
+
+.activity-sparkstrip {
+  display: inline-flex;
+  align-items: stretch;
+  width: 96px;
+  min-width: 72px;
+  height: 10px;
+  border-radius: 999px;
+  overflow: hidden;
+  gap: 2px;
+  background: rgba(255, 255, 255, 0.04);
+  padding: 1px;
+}
+
+.activity-spark-seg {
+  min-width: 4px;
+  border-radius: 2px;
+  background: rgba(148, 163, 184, 0.45);
+}
+
+.activity-spark-seg.has-ach {
+  background: #38bdf8;
+}
+
+.activity-spark-seg.is-complete-day {
+  background: #fbbf24;
+}
+
+.activity-day-chips {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 5px;
+}
+
+.activity-day-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 0.78rem;
+  font-variant-numeric: tabular-nums;
+  padding: 2px 7px;
+  border-radius: 6px;
+  border: 1px solid rgba(255, 255, 255, 0.07);
+  background: rgba(255, 255, 255, 0.03);
+  color: var(--muted);
+  text-decoration: none;
+}
+
+.activity-day-chip strong {
+  color: var(--text);
+  font-weight: 600;
+}
+
+.activity-day-chip.has-ach {
+  border-color: rgba(56, 189, 248, 0.28);
+  background: rgba(56, 189, 248, 0.08);
+  color: #bae6fd;
+}
+
+.activity-day-chip.is-complete-day {
+  border-color: rgba(252, 211, 77, 0.5);
+  background: rgba(252, 211, 77, 0.15);
+  color: #fde68a;
+}
+
+.activity-inline-details {
+  display: inline-block;
+  font-size: 0.78rem;
+}
+
+.activity-inline-details > summary {
   cursor: pointer;
   color: var(--accent);
+  padding: 2px 4px;
 }
 
-.activity-raw-list {
-  margin-top: 4px;
-  padding-left: 8px;
-  border-left: 2px solid var(--border);
+.activity-expanded-days {
+  margin-top: 6px;
+  padding: 6px 10px;
+  border-radius: 6px;
+  border-left: 2px solid var(--accent);
+  background: rgba(0, 0, 0, 0.25);
   display: flex;
   flex-direction: column;
   gap: 3px;
   color: var(--muted);
 }
 
-.activity-daily-feed {
-  margin: 14px 0 18px;
-  padding: 14px 16px;
-  border-radius: 12px;
-  border: 1px solid var(--border);
-  background: rgba(255, 255, 255, 0.02);
-}
-
-.activity-daily-header {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  flex-wrap: wrap;
-  gap: 8px;
-  margin-bottom: 10px;
-}
-
-.activity-daily-days {
-  display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
-  gap: 10px;
-}
-
-.activity-daily-card {
-  padding: 10px 12px;
-  border-radius: 8px;
-  border: 1px solid var(--border);
-  background: rgba(0, 0, 0, 0.15);
-}
-
-.activity-daily-day-head {
-  display: flex;
-  justify-content: space-between;
-  gap: 8px;
-  margin-bottom: 6px;
-  font-size: 0.88rem;
-}
-
-.activity-daily-entries {
+.activity-byday-list {
   display: flex;
   flex-direction: column;
   gap: 6px;
-  font-size: 0.84rem;
 }
 
-.activity-daily-entry {
+.activity-byday-row {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
-  gap: 6px 8px;
+  justify-content: space-between;
+  gap: 6px 12px;
+  padding: 6px 10px;
+  border-radius: 8px;
+  background: rgba(0, 0, 0, 0.16);
+  font-size: 0.84rem;
+}
+
+.activity-byday-date {
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+  min-width: 210px;
+}
+
+.activity-byday-games {
+  flex: 1;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.activity-byday-chip:hover {
+  border-color: var(--accent);
+}
+
+.activity-idle-footer {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+  padding: 10px 12px;
+  border-radius: 10px;
+  border: 1px dashed var(--border);
 }
 
 /* --- Active users scoreboard ------------------------------------------------

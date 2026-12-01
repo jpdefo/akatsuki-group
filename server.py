@@ -88,7 +88,7 @@ PUBLIC_API_FILES = [
 ]
 ACTIVITY_RETENTION_DAYS = 180
 ACTIVITY_MAX_EVENTS = 10000
-UNLOCK_BACKFILL_LIMIT = 100
+UNLOCK_BACKFILL_LIMIT = 250
 
 
 def utc_now() -> str:
@@ -2910,6 +2910,13 @@ def refresh_steam_progress(
         )
         if api_last_played:
             item["lastPlayedAt"] = api_last_played
+        if (
+            api_playtime is not None
+            and cached_item
+            and cached_item.get("playtimeHours") is not None
+            and float(api_playtime) > float(cached_item.get("playtimeHours") or 0) + 0.01
+        ):
+            item["lastPlaytimeChangeAt"] = utc_now()
         item["playtimeSource"] = next((li.get("source") for li in library_items if li.get("source")), "")
         item["playtimeVisible"] = library_profile.get("playtimeVisible")
         item["gamesVisible"] = library_profile.get("gamesVisible")
@@ -3368,6 +3375,7 @@ PROGRESS_EXPORT_FIELDS = (
     "progressUrls",
     "popThresholdMetAt",
     "lastPlayedAt",
+    "lastPlaytimeChangeAt",
     "firstAchievementUnlockAt",
     "lastAchievementUnlockAt",
     "unlockBurstCount",

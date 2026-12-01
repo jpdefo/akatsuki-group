@@ -176,8 +176,10 @@ const runtime = {
   activityMember: "all",
   activityYear: "all",
   activityMonth: "all",
-  activityView: "all",
-  activitySort: "winner",
+  activityGroupMode: "game",
+  activityOnlyCompleted: false,
+  activityShowIdleMembers: false,
+  activitySort: "member",
 };
 const GAME_OVERRIDE_FIELDS = ["hltbHoursOverride", "hltbUrlOverride", "achievementTargetOverride"];
 const WIN_OVERRIDE_FIELDS = ["requiredAchievementsOverride", "monthOverride", "completionOverride"];
@@ -225,14 +227,14 @@ const elements = {
   activityTrackingPill: document.querySelector("#activity-tracking-pill"),
   activityPeriodSummary: document.querySelector("#activity-period-summary"),
   activitySummaryCards: document.querySelector("#activity-summary-cards"),
+  activityGroupMode: document.querySelector("#activity-group-mode"),
   activitySearch: document.querySelector("#activity-search"),
   activityMemberFilter: document.querySelector("#activity-member-filter"),
   activityYearFilter: document.querySelector("#activity-year-filter"),
   activityMonthFilter: document.querySelector("#activity-month-filter"),
-  activityViewFilter: document.querySelector("#activity-view-filter"),
   activitySort: document.querySelector("#activity-sort"),
-  activityMemberDaily: document.querySelector("#activity-member-daily"),
-  activityTable: document.querySelector("#activity-table"),
+  activityFocusBanner: document.querySelector("#activity-focus-banner"),
+  activityMembers: document.querySelector("#activity-members"),
   cycleFilter: document.querySelector("#cycle-filter"),
   cycleSummary: document.querySelector("#cycle-summary"),
   cycleBestGifterWarning: document.querySelector("#cycle-best-gifter-warning"),
@@ -345,7 +347,7 @@ async function loadFullData() {
       fetchApiJson("./api/overrides"),
       fetchApiJson("./api/steam-progress"),
     ];
-    if (elements.activityTable) {
+    if (elements.activityMembers) {
       requests.push(fetchApiJson("./api/steam-activity"));
     }
     const [syncResult, dashboardResult, overridesResult, progressResult, activityResult] = await Promise.allSettled(requests);
@@ -545,11 +547,6 @@ function bindEvents() {
   });
   elements.activityMemberFilter?.addEventListener("change", () => {
     runtime.activityMember = elements.activityMemberFilter.value || "all";
-    const viewingMember = runtime.activityMember !== "all";
-    runtime.activitySort = viewingMember ? "date-desc" : "winner";
-    if (elements.activitySort) {
-      elements.activitySort.value = runtime.activitySort;
-    }
     renderActivityPage();
   });
   elements.activityYearFilter?.addEventListener("change", () => {
@@ -562,12 +559,8 @@ function bindEvents() {
     runtime.activityMonth = elements.activityMonthFilter.value || "all";
     renderActivityPage();
   });
-  elements.activityViewFilter?.addEventListener("change", () => {
-    runtime.activityView = elements.activityViewFilter.value || "all";
-    renderActivityPage();
-  });
   elements.activitySort?.addEventListener("change", () => {
-    runtime.activitySort = elements.activitySort.value || "winner";
+    runtime.activitySort = elements.activitySort.value || "member";
     renderActivityPage();
   });
 
@@ -613,12 +606,32 @@ function bindEvents() {
       return;
     }
 
-    const activityViewButton = event.target.closest("[data-activity-view]");
-    if (activityViewButton) {
-      runtime.activityView = activityViewButton.dataset.activityView || "all";
-      if (elements.activityViewFilter) {
-        elements.activityViewFilter.value = runtime.activityView;
-      }
+    const activityGroupButton = event.target.closest("[data-activity-group]");
+    if (activityGroupButton) {
+      runtime.activityGroupMode = activityGroupButton.dataset.activityGroup || "game";
+      renderActivityPage();
+      return;
+    }
+
+    const focusMemberButton = event.target.closest("[data-focus-member]");
+    if (focusMemberButton) {
+      runtime.activityMember = focusMemberButton.dataset.focusMember || "all";
+      renderActivityPage();
+      return;
+    }
+
+    const activityAllMonthsButton = event.target.closest("[data-activity-all-months]");
+    if (activityAllMonthsButton) {
+      activityDateFilterEdited = true;
+      runtime.activityYear = "all";
+      runtime.activityMonth = "all";
+      renderActivityPage();
+      return;
+    }
+
+    const completedFilterBtn = event.target.closest("[data-activity-completed-filter]");
+    if (completedFilterBtn) {
+      runtime.activityOnlyCompleted = !runtime.activityOnlyCompleted;
       renderActivityPage();
       return;
     }
@@ -8431,8 +8444,11 @@ function formatDurationGap(hours) {
 }
 
 function formatClockShort(isoString) {
-  const parsed = parseDate(isoString);
-  if (!parsed) {
+  if (!isoString) {
+    return "—";
+  }
+  const parsed = new Date(isoString);
+  if (Number.isNaN(parsed.getTime())) {
     return "—";
   }
   return parsed.toLocaleTimeString("en-GB", { hour: "2-digit", minute: "2-digit" });
@@ -8716,20 +8732,26 @@ function buildGameSessionsAndDays(gameEntries) {
   };
 }
 
-function populateActivityDateFilters(months) {
-  const years = Array.from(new Set(months.map((m) => m.slice(0, 4)))).sort().reverse();
-  const defaultMonthKey = getDefaultProgressMonth(months, { useGraceMonth: true });
+function formatPlayDelta(hours) {
+  const numeric = Number(hours || 0);
+  if (!Number.isFinite(numeric) || numeric <= 0) {
+    return "0m";
+  }
+  if (numeric < 0.1) {
+    return `${Math.max(1, Math.round(numeric * 60))}m`;
+  }
+  return `${numeric.toFixed(1)}h`;
+}
+
+function populateActivityPlayMonthFilters(playMonths) {
+  const sortedMonths = Array.from(new Set(playMonths.filter(Boolean))).sort().reverse();
+  const years = Array.from(new Set(sortedMonths.map((m) => m.slice(0, 4)))).sort().reverse();
+  const defaultMonthKey = sortedMonths[0] || monthKey(todayISO()) || "";
   const defaultYear = defaultMonthKey.slice(0, 4) || years[0] || "all";
   const defaultMonthNumber = defaultMonthKey.slice(5, 7) || "all";
 
-  // When inspecting a specific Member or searching a Game title, automatically widen
-  // to All years / All months (unless the user explicitly picked a Year/Month filter).
-  const hasSpecificTarget = runtime.activityMember !== "all" || Boolean((runtime.activitySearch || "").trim());
-  const autoYear = hasSpecificTarget ? "all" : defaultYear;
-  const autoMonth = hasSpecificTarget ? "all" : defaultMonthNumber;
-
-  const rawYear = activityDateFilterEdited ? runtime.activityYear : autoYear;
-  const selectedYear = rawYear === "all" || years.includes(rawYear) ? rawYear : autoYear;
+  const rawYear = activityDateFilterEdited ? runtime.activityYear : defaultYear;
+  const selectedYear = rawYear === "all" || years.includes(rawYear) ? rawYear : defaultYear;
   runtime.activityYear = selectedYear;
 
   if (elements.activityYearFilter) {
@@ -8741,19 +8763,19 @@ function populateActivityDateFilters(months) {
 
   const monthNumbers = Array.from(
     new Set(
-      months
+      sortedMonths
         .filter((m) => selectedYear === "all" || m.startsWith(`${selectedYear}-`))
         .map((m) => m.slice(5, 7)),
     ),
   ).sort();
-  const rawMonth = activityDateFilterEdited ? runtime.activityMonth : autoMonth;
+  const rawMonth = activityDateFilterEdited ? runtime.activityMonth : defaultMonthNumber;
   const selectedMonth =
     rawMonth === "all"
       ? "all"
       : monthNumbers.includes(rawMonth)
         ? rawMonth
-        : monthNumbers.includes(autoMonth) && (selectedYear === "all" || selectedYear === defaultYear)
-          ? autoMonth
+        : monthNumbers.includes(defaultMonthNumber) && (selectedYear === "all" || selectedYear === defaultYear)
+          ? defaultMonthNumber
           : "all";
   runtime.activityMonth = selectedMonth;
 
@@ -8770,90 +8792,279 @@ function populateActivityDateFilters(months) {
   return { selectedYear, selectedMonth };
 }
 
-function buildMemberDailyFeedMarkup(memberName, memberRows) {
-  const allDayItems = [];
-  for (const row of memberRows) {
-    for (const day of row.days) {
-      allDayItems.push({
-        title: row.game?.title || "Unknown game",
-        progressUrl: row.progressUrl,
-        day,
-      });
-    }
+function buildActivityThumbMarkup(appId, game, title) {
+  const numericAppId = Number(appId || 0);
+  const fallback = numericAppId ? getSteamMediaUrls(numericAppId) : {};
+  return buildImageMarkup({
+    className: "game-thumb activity-game-thumb",
+    alt: `${title || "Game"} cover`,
+    appId: numericAppId,
+    sources: [
+      game?.capsuleSmallUrl,
+      game?.headerImageUrl,
+      game?.capsuleImageUrl,
+      fallback.capsuleSmallUrl,
+      fallback.headerImageUrl,
+      fallback.capsuleImageUrl,
+    ],
+    placeholder: "Steam",
+  });
+}
+
+function buildDaySparkstripMarkup(periodDays, totalAch) {
+  if (!periodDays.length) {
+    return "";
   }
-  if (!allDayItems.length) {
+  const segments = periodDays
+    .map((day) => {
+      const hitCompleteOnDay =
+        totalAch > 0 && day.achievementsAfter >= totalAch && day.achievementsBefore < totalAch;
+      const tone = hitCompleteOnDay ? "is-complete-day" : day.deltaAchievements > 0 ? "has-ach" : "no-ach";
+      const weight = Math.max(0.8, Math.min(8, Math.sqrt(Math.max(0.05, day.deltaHours)) * 2));
+      const exactSession = day.sessions.find((s) => s.hasExactClocks);
+      const clockTip = exactSession?.estimatedStartAt
+        ? ` · ~${formatClockShort(exactSession.estimatedStartAt)} → ${formatClockShort(exactSession.stoppedAt)}${exactSession.lastUnlockAt ? ` (last ach ${formatClockShort(exactSession.lastUnlockAt)})` : ""}`
+        : "";
+      const completeTip = hitCompleteOnDay ? " · ★ 100% Completed!" : "";
+      const tip = `${formatDayFull(day.sampleIso)}: +${formatPlayDelta(day.deltaHours)} (${formatHours(day.playtimeBefore)} → ${formatHours(day.playtimeAfter)}) · ${day.deltaAchievements > 0 ? `+${day.deltaAchievements}` : "0"} ach (${day.achievementsBefore} → ${day.achievementsAfter})${clockTip}${completeTip}`;
+      return `<span class="activity-spark-seg ${tone}" style="flex-grow: ${weight.toFixed(2)}" title="${escapeHtml(tip)}"></span>`;
+    })
+    .join("");
+  return `<div class="activity-sparkstrip" aria-label="Daily play progression">${segments}</div>`;
+}
+
+function buildFocusedClockBarMarkup(gameItem) {
+  const {
+    firstUnlockAt,
+    lastUnlockAt,
+    effectiveLastPlayedAt,
+    lastPlayedIsExact,
+    fullyCompleted,
+    totalAch,
+    currentEarnedAch,
+    periodAfterHours,
+    clockGapAfterUnlockHours,
+    hoursLoggedAfterLastAch,
+  } = gameItem;
+
+  const firstUnlockMarkup = firstUnlockAt
+    ? `<span class="activity-fclock-item"><span class="activity-fclock-label">1st ach:</span> <strong>${escapeHtml(formatDateTime(firstUnlockAt))}</strong></span>`
+    : "";
+  const lastUnlockMarkup = lastUnlockAt
+    ? `<span class="activity-fclock-item"><span class="activity-fclock-label">Last ach:</span> <strong>${escapeHtml(formatDateTime(lastUnlockAt))}</strong></span>`
+    : totalAch > 0
+      ? `<span class="activity-fclock-item"><span class="activity-fclock-label">Last ach:</span> <span>${currentEarnedAch > 0 ? "Pending sync" : "0 unlocked"}</span></span>`
+      : "";
+  const lastPlayedSuffix = effectiveLastPlayedAt && !lastPlayedIsExact ? " (snapshot)" : "";
+  const lastPlayedMarkup = effectiveLastPlayedAt
+    ? `<span class="activity-fclock-item"><span class="activity-fclock-label">Last played:</span> <strong>${escapeHtml(formatDateTime(effectiveLastPlayedAt))}</strong><small>${escapeHtml(lastPlayedSuffix)}</small></span>`
+    : "";
+
+  let diffBadge = "";
+  if (fullyCompleted) {
+    diffBadge = `<span class="activity-diff-pill is-complete">★ All ${totalAch || currentEarnedAch} achievements earned</span>`;
+  } else if (lastUnlockAt && effectiveLastPlayedAt) {
+    if (clockGapAfterUnlockHours >= 0.5) {
+      const hoursExtra =
+        hoursLoggedAfterLastAch >= 0.1 ? ` · +${formatPlayDelta(hoursLoggedAfterLastAch)} played after` : "";
+      const warnClass = clockGapAfterUnlockHours >= 4 || hoursLoggedAfterLastAch >= 2 ? "is-gap" : "is-neutral";
+      diffBadge = `<span class="activity-diff-pill ${warnClass}">Δ ${escapeHtml(formatDurationGap(clockGapAfterUnlockHours))} between last ach &amp; last played${escapeHtml(hoursExtra)}</span>`;
+    } else {
+      diffBadge = `<span class="activity-diff-pill is-ok">Stopped right around last ach</span>`;
+    }
+  } else if (totalAch > 0 && currentEarnedAch === 0 && periodAfterHours >= 0.5) {
+    diffBadge = `<span class="activity-diff-pill is-gap">0 achievements in ${escapeHtml(formatHours(periodAfterHours))} played</span>`;
+  }
+
+  if (!firstUnlockMarkup && !lastUnlockMarkup && !lastPlayedMarkup && !diffBadge) {
     return "";
   }
 
-  const byDay = new Map();
-  for (const item of allDayItems) {
-    const key = item.day.dayKey || "unknown";
-    if (!byDay.has(key)) {
-      byDay.set(key, []);
-    }
-    byDay.get(key).push(item);
-  }
-  const sortedDays = Array.from(byDay.entries()).sort((a, b) => b[0].localeCompare(a[0]));
-  const visibleDays = sortedDays.slice(0, 18);
-  const olderDays = sortedDays.slice(18);
-
-  const renderDayCard = ([, dayEntries]) => {
-    const totalDayHours = Math.round(dayEntries.reduce((sum, e) => sum + e.day.deltaHours, 0) * 100) / 100;
-    const totalDayAch = dayEntries.reduce((sum, e) => sum + Math.max(0, e.day.deltaAchievements), 0);
-    const sampleIso = dayEntries[0].day.sampleIso;
-    return `
-      <div class="activity-daily-card">
-        <div class="activity-daily-day-head">
-          <strong>${escapeHtml(formatDayFull(sampleIso))}</strong>
-          <span class="meta-line">+${escapeHtml(formatHours(totalDayHours))} · ${totalDayAch > 0 ? `+${totalDayAch}` : "0"} ach</span>
-        </div>
-        <div class="activity-daily-entries">
-          ${dayEntries
-            .map(({ title, progressUrl, day }) => {
-              const exactSession = day.sessions.find((s) => s.hasExactClocks);
-              const clockPrefix = exactSession
-                ? `${formatSessionTimeRange(exactSession.estimatedStartAt, exactSession.stoppedAt, exactSession.isStillOpen)} · `
-                : "";
-              return `
-                <div class="activity-daily-entry">
-                  <a class="linked-title" href="${escapeHtml(progressUrl)}" target="_blank" rel="noopener noreferrer">${escapeHtml(title)}</a>
-                  <span class="pill">${escapeHtml(clockPrefix)}+${escapeHtml(formatHours(day.deltaHours))} (${escapeHtml(formatHours(day.playtimeBefore))} → ${escapeHtml(formatHours(day.playtimeAfter))}) · ${day.deltaAchievements > 0 ? `+${day.deltaAchievements}` : "0"} ach</span>
-                </div>
-              `;
-            })
-            .join("")}
-        </div>
+  return `
+    <div class="activity-focused-clocks">
+      <div class="activity-fclock-group">
+        ${firstUnlockMarkup}
+        ${lastUnlockMarkup}
+        ${lastPlayedMarkup}
       </div>
-    `;
+      ${diffBadge}
+    </div>
+  `;
+}
+
+function renderMemberGameRow(gameItem, isFocusedMember) {
+  const {
+    appId,
+    game,
+    title,
+    progressUrl,
+    winMonth,
+    periodDays,
+    periodDeltaHours,
+    periodBeforeHours,
+    periodAfterHours,
+    periodDeltaAch,
+    periodBeforeAch,
+    periodAfterAch,
+    totalAch,
+    fullyCompleted,
+    completedInPeriod,
+    popMet,
+    effectiveLastPlayedAt,
+  } = gameItem;
+
+  const achTone = fullyCompleted ? "is-complete" : periodDeltaAch > 0 ? "has-ach" : "no-ach";
+  const achTotalSuffix = totalAch > 0 ? ` / ${totalAch}` : "";
+  const achText =
+    totalAch > 0
+      ? `${periodDeltaAch > 0 ? `+${periodDeltaAch}` : "0"} ach (${periodBeforeAch} → ${periodAfterAch}${achTotalSuffix})`
+      : "No achievements";
+
+  let statusBadge = "";
+  if (fullyCompleted) {
+    statusBadge = `<span class="activity-completion-badge is-complete" title="100% of achievements unlocked">${completedInPeriod ? "★ 100% Completed!" : "★ 100% Complete"}</span>`;
+  } else if (popMet) {
+    statusBadge = `<span class="activity-completion-badge is-pop-met" title="PoP threshold (25% HLTB + 10% achievements) met">✓ PoP met</span>`;
+  }
+
+  const metaBits = [];
+  if (winMonth) {
+    metaBits.push(`Won ${formatMonthKey(winMonth)}`);
+  }
+  if (!isFocusedMember && effectiveLastPlayedAt) {
+    metaBits.push(`Last played ${formatDayShort(effectiveLastPlayedAt)}`);
+  }
+
+  const renderCompactDayChip = (day) => {
+    const hitCompleteOnDay =
+      totalAch > 0 && day.achievementsAfter >= totalAch && day.achievementsBefore < totalAch;
+    const tone = hitCompleteOnDay ? "is-complete-day" : day.deltaAchievements > 0 ? "has-ach" : "no-ach";
+    const achShort = hitCompleteOnDay
+      ? ` · +${day.deltaAchievements}a ★ 100%`
+      : day.deltaAchievements > 0
+        ? ` · +${day.deltaAchievements}a`
+        : "";
+    const exactSession = day.sessions.find((s) => s.hasExactClocks);
+    const clockShort =
+      exactSession?.estimatedStartAt
+        ? ` (~${formatClockShort(exactSession.estimatedStartAt)}→${formatClockShort(exactSession.stoppedAt)})`
+        : "";
+    const tip = `${formatDayFull(day.sampleIso)}: +${formatPlayDelta(day.deltaHours)} (${formatHours(day.playtimeBefore)} → ${formatHours(day.playtimeAfter)}) · ${day.deltaAchievements > 0 ? `+${day.deltaAchievements}` : "0"} ach (${day.achievementsBefore} → ${day.achievementsAfter})`;
+    return `<span class="activity-day-chip ${tone}" title="${escapeHtml(tip)}"><strong>${escapeHtml(formatDayShort(day.sampleIso))}</strong> +${escapeHtml(formatPlayDelta(day.deltaHours))}${escapeHtml(achShort)}${escapeHtml(clockShort)}</span>`;
   };
 
+  const inlineLimit = 6;
+  const recentDays = periodDays.length <= inlineLimit ? periodDays : periodDays.slice(-inlineLimit);
+  const earlierDays = periodDays.length <= inlineLimit ? [] : periodDays.slice(0, -inlineLimit);
+
+  // Build expandable session breakdown if any day has multiple snapshots or detailed 4h clocks
+  const detailedDays = periodDays.filter((d) => d.entries.length > 1 || d.sessions.some((s) => s.hasExactClocks));
+  const detailsToggle =
+    earlierDays.length || detailedDays.length
+      ? `
+        <details class="activity-inline-details">
+          <summary>${
+            earlierDays.length
+              ? `+${earlierDays.length} earlier day${earlierDays.length === 1 ? "" : "s"} / log`
+              : "Session log"
+          }</summary>
+          <div class="activity-expanded-days">
+            ${periodDays
+              .map((d) => {
+                const exact = d.sessions.find((s) => s.hasExactClocks);
+                const rangeStr = exact?.estimatedStartAt
+                  ? ` · ~${formatClockShort(exact.estimatedStartAt)} → ${formatClockShort(exact.stoppedAt)}${exact.lastUnlockAt ? ` · last ach ${formatClockShort(exact.lastUnlockAt)}` : ""}`
+                  : "";
+                const subSnaps =
+                  d.entries.length > 1
+                    ? ` [${d.entries.map((e) => `${formatClockShort(e.lastPlayedAt || e.at)} +${formatPlayDelta(e.deltaHours)}`).join(", ")}]`
+                    : "";
+                return `<div><strong>Day ${d.dayIndex} · ${escapeHtml(formatDayShort(d.sampleIso))}:</strong> +${escapeHtml(formatPlayDelta(d.deltaHours))} (${escapeHtml(formatHours(d.playtimeBefore))} → ${escapeHtml(formatHours(d.playtimeAfter))}) · ${d.deltaAchievements > 0 ? `+${d.deltaAchievements}` : "0"} ach (${d.achievementsBefore} → ${d.achievementsAfter})${escapeHtml(rangeStr)}${escapeHtml(subSnaps)}</div>`;
+              })
+              .join("")}
+          </div>
+        </details>
+      `
+      : "";
+
   return `
-    <div class="activity-daily-feed">
-      <div class="activity-daily-header">
-        <strong>${escapeHtml(memberName)} — Play calendar (${sortedDays.length} active day${sortedDays.length === 1 ? "" : "s"})</strong>
-        <span class="meta-line">${allDayItems.length} game-day log${allDayItems.length === 1 ? "" : "s"} since May 2026</span>
+    <div class="activity-game-row${fullyCompleted ? " is-complete" : ""}">
+      ${buildActivityThumbMarkup(appId, game, title)}
+      <div class="activity-game-body">
+        <div class="activity-game-line1">
+          <div class="activity-game-title-wrap">
+            <a class="linked-title activity-game-title" href="${escapeHtml(progressUrl)}" target="_blank" rel="noopener noreferrer">${escapeHtml(title)}</a>
+            ${statusBadge}
+            ${metaBits.length ? `<span class="activity-game-meta">${escapeHtml(metaBits.join(" · "))}</span>` : ""}
+          </div>
+          <div class="activity-game-totals">
+            <span class="activity-hours-badge">+${escapeHtml(formatPlayDelta(periodDeltaHours))} <small>(${escapeHtml(formatHours(periodBeforeHours))} → ${escapeHtml(formatHours(periodAfterHours))})</small></span>
+            <span class="activity-ach-chip ${achTone}">${escapeHtml(achText)}</span>
+          </div>
+        </div>
+        ${isFocusedMember ? buildFocusedClockBarMarkup(gameItem) : ""}
+        <div class="activity-game-line2">
+          ${buildDaySparkstripMarkup(periodDays, totalAch)}
+          <div class="activity-day-chips">
+            ${recentDays.map(renderCompactDayChip).join("")}
+            ${detailsToggle}
+          </div>
+        </div>
       </div>
-      <div class="activity-daily-days">
-        ${visibleDays.map(renderDayCard).join("")}
-      </div>
-      ${
-        olderDays.length
-          ? `
-            <details class="activity-older-sessions">
-              <summary>Show ${olderDays.length} earlier active day${olderDays.length === 1 ? "" : "s"}</summary>
-              <div class="activity-daily-days" style="margin-top: 10px;">
-                ${olderDays.map(renderDayCard).join("")}
-              </div>
-            </details>
-          `
-          : ""
+    </div>
+  `;
+}
+
+function renderMemberByDayRows(gameItems) {
+  const byDay = new Map();
+  for (const gItem of gameItems) {
+    for (const day of gItem.periodDays) {
+      if (!byDay.has(day.dayKey)) {
+        byDay.set(day.dayKey, { sampleIso: day.sampleIso, plays: [] });
       }
+      byDay.get(day.dayKey).plays.push({ gameItem: gItem, day });
+    }
+  }
+  const sortedDays = Array.from(byDay.entries()).sort((a, b) => b[0].localeCompare(a[0]));
+  return `
+    <div class="activity-byday-list">
+      ${sortedDays
+        .map(([, bucket]) => {
+          const dayHours = Math.round(bucket.plays.reduce((s, p) => s + p.day.deltaHours, 0) * 100) / 100;
+          const dayAch = bucket.plays.reduce((s, p) => s + Math.max(0, p.day.deltaAchievements), 0);
+          return `
+            <div class="activity-byday-row">
+              <div class="activity-byday-date">
+                <strong>${escapeHtml(formatDayFull(bucket.sampleIso))}</strong>
+                <span class="meta-line">+${escapeHtml(formatPlayDelta(dayHours))} · ${dayAch > 0 ? `+${dayAch}` : "0"} ach</span>
+              </div>
+              <div class="activity-byday-games">
+                ${bucket.plays
+                  .map(({ gameItem, day }) => {
+                    const tone = day.deltaAchievements > 0 ? "has-ach" : "no-ach";
+                    const exact = day.sessions.find((s) => s.hasExactClocks);
+                    const clockNote = exact?.estimatedStartAt
+                      ? ` · ~${formatClockShort(exact.estimatedStartAt)}→${formatClockShort(exact.stoppedAt)}`
+                      : "";
+                    return `
+                      <a class="activity-day-chip ${tone} activity-byday-chip" href="${escapeHtml(gameItem.progressUrl)}" target="_blank" rel="noopener noreferrer">
+                        <strong>${escapeHtml(gameItem.title)}</strong>
+                        <span>+${escapeHtml(formatPlayDelta(day.deltaHours))} (${escapeHtml(formatHours(day.playtimeBefore))}→${escapeHtml(formatHours(day.playtimeAfter))}) · ${day.deltaAchievements > 0 ? `+${day.deltaAchievements}` : "0"}a${escapeHtml(clockNote)}</span>
+                      </a>
+                    `;
+                  })
+                  .join("")}
+              </div>
+            </div>
+          `;
+        })
+        .join("")}
     </div>
   `;
 }
 
 function renderActivityPage() {
-  if (!elements.activityTable) {
+  if (!elements.activityMembers) {
     return;
   }
 
@@ -8861,25 +9072,90 @@ function renderActivityPage() {
   if (elements.activityTrackingPill) {
     const startedAt = steamActivityPayload?.startedAt;
     elements.activityTrackingPill.textContent = startedAt
-      ? `History since ${formatDate(startedAt)} · ${totalEntries} logs`
+      ? `Since ${formatDate(startedAt)} · ${totalEntries} logs`
       : "4h session snapshots active";
   }
 
-  // Populate Member filter matching PoP (before date filter so member selection is validated first)
+  // Sync By game / By day segmented buttons
+  if (elements.activityGroupMode) {
+    for (const btn of elements.activityGroupMode.querySelectorAll("[data-activity-group]")) {
+      const active = (runtime.activityGroupMode || "game") === btn.dataset.activityGroup;
+      btn.classList.toggle("is-active", active);
+      btn.setAttribute("aria-pressed", String(active));
+    }
+  }
+
+  // Pre-build sessions & days for every ledger game and collect all play months
+  const parsedLedgerByProfile = new Map();
+  const allPlayMonths = [];
+  for (const [gameKey, rec] of ledgerByGameKey.entries()) {
+    const sepIdx = gameKey.lastIndexOf("|");
+    if (sepIdx <= 0) {
+      continue;
+    }
+    const steamProfile = gameKey.slice(0, sepIdx);
+    const appId = Number(gameKey.slice(sepIdx + 1) || 0);
+    if (!steamProfile || !appId) {
+      continue;
+    }
+    const { sessions, days } = buildGameSessionsAndDays(rec.entries || []);
+    if (!days.length) {
+      continue;
+    }
+    for (const d of days) {
+      if (d.dayKey && d.dayKey.length >= 7) {
+        allPlayMonths.push(d.dayKey.slice(0, 7));
+      }
+    }
+    if (!parsedLedgerByProfile.has(steamProfile)) {
+      parsedLedgerByProfile.set(steamProfile, []);
+    }
+    parsedLedgerByProfile.get(steamProfile).push({
+      gameKey,
+      steamProfile,
+      appId,
+      sessions,
+      days,
+      baselineHours: rec.baselineHours,
+      baselineAchievements: rec.baselineAchievements,
+    });
+  }
+
+  const { selectedYear, selectedMonth } = populateActivityPlayMonthFilters(allPlayMonths);
+
+  // Lookup maps from state.games and state.wins so every appId gets cover image + win month + title
+  const gameByAppId = new Map();
+  for (const g of state.games || []) {
+    const aid = Number(g.appId || 0) || parseSteamAppId(g.steamAppUrl || "");
+    if (aid && !gameByAppId.has(aid)) {
+      gameByAppId.set(aid, g);
+    }
+  }
+  const winByMemberAndApp = new Map();
+  for (const w of state.wins || []) {
+    const g = findById("games", w.gameId);
+    const aid = Number(g?.appId || 0) || parseSteamAppId(g?.steamAppUrl || "");
+    if (w.memberId && aid && !winByMemberAndApp.has(`${w.memberId}|${aid}`)) {
+      winByMemberAndApp.set(`${w.memberId}|${aid}`, w);
+    }
+  }
+
+  // Member dropdown
   const activeMembers = (state.members || [])
     .filter((m) => m.isActiveMember)
     .slice()
     .sort((a, b) => a.name.localeCompare(b.name, undefined, { sensitivity: "base" }));
-  const inactiveWithWins = (state.members || [])
-    .filter((m) => !m.isActiveMember && state.wins.some((w) => w.memberId === m.id))
+  const inactiveWithLogs = (state.members || [])
+    .filter((m) => !m.isActiveMember && m.steamProfile && parsedLedgerByProfile.has(m.steamProfile))
     .slice()
     .sort((a, b) => a.name.localeCompare(b.name, undefined, { sensitivity: "base" }));
+
   if (elements.activityMemberFilter) {
-    const validIds = new Set([...activeMembers, ...inactiveWithWins].map((m) => m.id));
+    const validIds = new Set([...activeMembers, ...inactiveWithLogs].map((m) => m.id));
     if (runtime.activityMember !== "all" && !validIds.has(runtime.activityMember)) {
       runtime.activityMember = "all";
     }
-    const renderOptions = (list) =>
+    const renderOpts = (list) =>
       list
         .map(
           (m) =>
@@ -8888,375 +9164,384 @@ function renderActivityPage() {
         .join("");
     elements.activityMemberFilter.innerHTML = [
       `<option value="all"${runtime.activityMember === "all" ? " selected" : ""}>All active members (${activeMembers.length})</option>`,
-      renderOptions(activeMembers),
-      inactiveWithWins.length ? `<optgroup label="Inactive members">${renderOptions(inactiveWithWins)}</optgroup>` : "",
+      renderOpts(activeMembers),
+      inactiveWithLogs.length ? `<optgroup label="Inactive members">${renderOpts(inactiveWithLogs)}</optgroup>` : "",
     ].join("");
   }
 
-  const months = getAvailableMonths({ includeFuturePlayMonths: true });
-  const { selectedYear, selectedMonth } = populateActivityDateFilters(months);
-
-  if (elements.activityViewFilter) {
-    elements.activityViewFilter.value = runtime.activityView || "all";
-  }
   if (elements.activitySort) {
-    elements.activitySort.value = runtime.activitySort || "winner";
+    elements.activitySort.value = runtime.activitySort || "member";
   }
 
-  // Build rows from wins (same foundation and row set as PoP)
-  const nowMs = Date.now();
-  const recentCutoffMs = nowMs - 14 * 24 * 3600000;
+  const candidateMembers =
+    runtime.activityMember === "all"
+      ? activeMembers
+      : [...activeMembers, ...inactiveWithLogs].filter((m) => m.id === runtime.activityMember);
+
   const query = (runtime.activitySearch || "").trim().toLowerCase();
 
-  const scopeRows = [];
-  for (const win of state.wins || []) {
-    const member = findById("members", win.memberId);
-    const game = findById("games", win.gameId);
-    if (!member || !game) {
-      continue;
-    }
-    if (runtime.activityMember !== "all" && member.id !== runtime.activityMember) {
-      continue;
-    }
-    const effectiveMonth = getWinPlayMonth(win) || "";
-    if (selectedYear !== "all" && !effectiveMonth.startsWith(`${selectedYear}-`)) {
-      continue;
-    }
-    if (selectedMonth !== "all" && effectiveMonth.slice(5, 7) !== selectedMonth) {
-      continue;
-    }
-    if (query) {
-      const hay = `${game.title || ""} ${member.name || ""}`.toLowerCase();
-      if (!hay.includes(query)) {
+  // Build Member cards for the selected Play-Month
+  const isFocusedMember = runtime.activityMember !== "all";
+  const memberBuckets = [];
+  const idleMembers = [];
+  let totalPeriodHours = 0;
+  let totalPeriodAch = 0;
+  let totalCompletedGames = 0;
+  let totalPopMetGames = 0;
+  const distinctGamesPlayed = new Set();
+
+  for (const member of candidateMembers) {
+    const profileGames = (member.steamProfile && parsedLedgerByProfile.get(member.steamProfile)) || [];
+    const memberNameMatchesQuery = Boolean(query && (member.name || "").toLowerCase().includes(query));
+    const matchedGames = [];
+    const activeDayKeys = new Set();
+    let memberHours = 0;
+    let memberAch = 0;
+    let memberDryHours = 0;
+    let memberCompleted = 0;
+    let memberPopMet = 0;
+    let latestMs = 0;
+
+    for (const pg of profileGames) {
+      const periodDays = pg.days.filter((d) => {
+        if (selectedYear !== "all" && !d.dayKey.startsWith(`${selectedYear}-`)) {
+          return false;
+        }
+        if (selectedMonth !== "all" && d.dayKey.slice(5, 7) !== selectedMonth) {
+          return false;
+        }
+        return d.deltaHours >= 0.01 || d.deltaAchievements > 0;
+      });
+      if (!periodDays.length) {
         continue;
       }
-    }
 
-    const effort = getPopEffort(win);
-    const appId = Number(game.appId || 0) || parseSteamAppId(game.steamAppUrl || "");
-    const progressKey = member.steamProfile && appId ? `${member.steamProfile}|${appId}` : "";
-    const storedProgress = progressKey ? steamProgressByKey.get(progressKey) : null;
-    const ledgerRecord = progressKey ? ledgerByGameKey.get(progressKey) : null;
-    const gameEntries = ledgerRecord?.entries || [];
-    const baselineHours = Number(ledgerRecord?.baselineHours || 0);
-    const baselineAchievements = Number(ledgerRecord?.baselineAchievements || 0);
-    const { sessions, days } = buildGameSessionsAndDays(gameEntries);
-
-    const currentHours = Number(effort.currentHours || 0);
-    const earnedAch = Number(effort.earnedAchievements || 0);
-    const totalAch = Number(getGameAchievementsTotal(game) || storedProgress?.totalAchievements || 0);
-    const hasRemainingAch = totalAch > 0 && earnedAch < totalAch;
-
-    const firstUnlockAt = storedProgress?.firstAchievementUnlockAt || null;
-    const lastUnlockAt = storedProgress?.lastAchievementUnlockAt || (sessions.find((s) => s.lastUnlockAt)?.lastUnlockAt ?? null);
-    const lastPlayedAt = storedProgress?.lastPlayedAt || (sessions.find((s) => s.hasExactClocks)?.stoppedAt ?? null);
-    const progressUrl =
-      storedProgress?.progressUrl ||
-      (member.steamProfile && appId ? getSteamAchievementsUrl(member.steamProfile, appId) : game.steamAppUrl || "#");
-
-    const latestDaySample = days.length ? days[days.length - 1].sampleIso : "";
-    const latestActivityIso = lastPlayedAt || sessions[0]?.at || latestDaySample || "";
-    const latestActivityMs = latestActivityIso ? Date.parse(latestActivityIso) || 0 : 0;
-
-    // Hours played without new achievements (from days/sessions, or total hours if 0 ach earned)
-    let trailingDryHours = 0;
-    for (let i = days.length - 1; i >= 0; i--) {
-      if (days[i].deltaAchievements === 0) {
-        trailingDryHours += days[i].deltaHours;
-      } else {
-        break;
+      const gameObj = gameByAppId.get(pg.appId) || null;
+      const winObj = winByMemberAndApp.get(`${member.id}|${pg.appId}`) || null;
+      const rawRec = ledgerByGameKey.get(pg.gameKey);
+      const title = gameObj?.title || rawRec?.title || `App ${pg.appId}`;
+      if (query && !memberNameMatchesQuery && !title.toLowerCase().includes(query)) {
+        continue;
       }
-    }
-    const maxSessionAfterAch = sessions.reduce((best, s) => Math.max(best, s.afterLastAchHours), 0);
-    const maxDayHours = days.reduce((best, d) => Math.max(best, d.deltaHours), 0);
-    const maxSessionHours = Math.max(maxDayHours, sessions.reduce((best, s) => Math.max(best, s.deltaHours), 0));
-    const zeroAchHours = hasRemainingAch && earnedAch === 0 ? currentHours : 0;
 
-    let clockGapAfterUnlockHours = 0;
-    if (hasRemainingAch && earnedAch > 0 && lastPlayedAt && lastUnlockAt) {
-      const playedMs = Date.parse(lastPlayedAt);
-      const unlockMs = Date.parse(lastUnlockAt);
-      if (Number.isFinite(playedMs) && Number.isFinite(unlockMs) && playedMs > unlockMs) {
-        clockGapAfterUnlockHours = (playedMs - unlockMs) / 3600000;
+      const storedProgress = steamProgressByKey.get(pg.gameKey) || null;
+      const effort = winObj ? getPopEffort(winObj) : null;
+      const totalAch = Number(getGameAchievementsTotal(gameObj) || storedProgress?.totalAchievements || periodDays[periodDays.length - 1].entries[0]?.totalAchievements || 0);
+      const periodDeltaHours = Math.round(periodDays.reduce((s, d) => s + d.deltaHours, 0) * 100) / 100;
+      const periodDeltaAch = periodDays.reduce((s, d) => s + Math.max(0, d.deltaAchievements), 0);
+      const periodBeforeHours = periodDays[0].playtimeBefore;
+      const periodAfterHours = periodDays[periodDays.length - 1].playtimeAfter;
+      const periodBeforeAch = periodDays[0].achievementsBefore;
+      const periodAfterAch = periodDays[periodDays.length - 1].achievementsAfter;
+      const currentEarnedAch = Math.max(periodAfterAch, Number(storedProgress?.earnedAchievements || effort?.earnedAchievements || 0));
+
+      const fullyCompleted = Boolean(
+        effort?.fullyCompleted ||
+          winObj?.completionOverride === true ||
+          (totalAch > 0 && currentEarnedAch >= totalAch),
+      );
+      const completedInPeriod = Boolean(totalAch > 0 && periodBeforeAch < totalAch && periodAfterAch >= totalAch);
+      const popMet = Boolean(fullyCompleted || (effort && effort.progress.badge !== "danger") || storedProgress?.popThresholdMetAt);
+
+      if (runtime.activityOnlyCompleted && !fullyCompleted) {
+        continue;
       }
+
+      const hasRemaining = totalAch > 0 && !fullyCompleted;
+
+      let gameDryHours = 0;
+      if (hasRemaining) {
+        for (const d of periodDays) {
+          if (d.deltaAchievements === 0) {
+            gameDryHours += d.deltaHours;
+          } else {
+            const sessionAfter = d.sessions.reduce((best, s) => Math.max(best, s.afterLastAchHours || 0), 0);
+            gameDryHours += sessionAfter;
+          }
+        }
+      }
+      gameDryHours = Math.round(gameDryHours * 100) / 100;
+
+      // Latest play timestamp across all history: Steam's exact rtime_last_played if available,
+      // otherwise the latest observed playtime-increase snapshot timestamp.
+      let latestOverallPlayAt = null;
+      for (let i = pg.days.length - 1; i >= 0; i--) {
+        const dEntries = pg.days[i].entries;
+        for (let j = dEntries.length - 1; j >= 0; j--) {
+          if (Number(dEntries[j].deltaHours || 0) > 0) {
+            latestOverallPlayAt = dEntries[j].lastPlayedAt || dEntries[j].at;
+            break;
+          }
+        }
+        if (latestOverallPlayAt) {
+          break;
+        }
+      }
+      const effectiveLastPlayedAt =
+        storedProgress?.lastPlayedAt || storedProgress?.lastPlaytimeChangeAt || latestOverallPlayAt || null;
+      const lastPlayedIsExact = Boolean(storedProgress?.lastPlayedAt);
+      const firstUnlockAt = storedProgress?.firstAchievementUnlockAt || null;
+      const lastUnlockAt = storedProgress?.lastAchievementUnlockAt || null;
+
+      let clockGapAfterUnlockHours = 0;
+      let hoursLoggedAfterLastAch = 0;
+      if (hasRemaining && currentEarnedAch > 0 && effectiveLastPlayedAt && lastUnlockAt) {
+        const pMs = Date.parse(effectiveLastPlayedAt);
+        const uMs = Date.parse(lastUnlockAt);
+        if (Number.isFinite(pMs) && Number.isFinite(uMs) && pMs > uMs) {
+          clockGapAfterUnlockHours = (pMs - uMs) / 3600000;
+        }
+        if (Number.isFinite(uMs)) {
+          for (const d of pg.days) {
+            for (const e of d.entries) {
+              const prevMs = e.prevAt ? Date.parse(e.prevAt) : NaN;
+              if (Number.isFinite(prevMs) && prevMs >= uMs && Number(e.deltaHours || 0) > 0 && Number(e.deltaAchievements || 0) === 0) {
+                hoursLoggedAfterLastAch += Number(e.deltaHours || 0);
+              }
+            }
+          }
+          hoursLoggedAfterLastAch = Math.round(hoursLoggedAfterLastAch * 100) / 100;
+        }
+      }
+
+      const lastDayMs = Date.parse(periodDays[periodDays.length - 1].sampleIso) || 0;
+      if (lastDayMs > latestMs) {
+        latestMs = lastDayMs;
+      }
+      for (const d of periodDays) {
+        activeDayKeys.add(d.dayKey);
+      }
+
+      memberHours += periodDeltaHours;
+      memberAch += periodDeltaAch;
+      memberDryHours += gameDryHours;
+      if (fullyCompleted) {
+        memberCompleted += 1;
+        totalCompletedGames += 1;
+      }
+      if (popMet) {
+        memberPopMet += 1;
+        totalPopMetGames += 1;
+      }
+      distinctGamesPlayed.add(pg.appId);
+
+      const progressUrl =
+        storedProgress?.progressUrl ||
+        (member.steamProfile ? getSteamAchievementsUrl(member.steamProfile, pg.appId) : gameObj?.steamAppUrl || "#");
+
+      matchedGames.push({
+        appId: pg.appId,
+        game: gameObj,
+        title,
+        progressUrl,
+        winMonth: winObj ? getWinPlayMonth(winObj) : "",
+        periodDays,
+        periodDeltaHours,
+        periodBeforeHours,
+        periodAfterHours,
+        periodDeltaAch,
+        periodBeforeAch,
+        periodAfterAch,
+        currentEarnedAch,
+        totalAch,
+        fullyCompleted,
+        completedInPeriod,
+        popMet,
+        gameDryHours,
+        firstUnlockAt,
+        lastUnlockAt,
+        effectiveLastPlayedAt,
+        lastPlayedIsExact,
+        clockGapAfterUnlockHours,
+        hoursLoggedAfterLastAch,
+        lastDayMs,
+      });
     }
 
-    const hoursAfterLastAch = hasRemainingAch
-      ? Math.round(Math.max(trailingDryHours, maxSessionAfterAch, zeroAchHours) * 100) / 100
-      : 0;
+    if (!matchedGames.length) {
+      if (!query && !runtime.activityOnlyCompleted) {
+        idleMembers.push(member);
+      }
+      continue;
+    }
 
-    scopeRows.push({
-      win,
+    matchedGames.sort((a, b) => Number(b.completedInPeriod) - Number(a.completedInPeriod) || b.lastDayMs - a.lastDayMs || b.periodDeltaHours - a.periodDeltaHours);
+    memberHours = Math.round(memberHours * 100) / 100;
+    memberDryHours = Math.round(memberDryHours * 100) / 100;
+    totalPeriodHours += memberHours;
+    totalPeriodAch += memberAch;
+
+    memberBuckets.push({
       member,
-      game,
-      effort,
-      effectiveMonth,
-      currentHours,
-      earnedAch,
-      totalAch,
-      hasRemainingAch,
-      baselineHours,
-      baselineAchievements,
-      firstUnlockAt,
-      lastUnlockAt,
-      lastPlayedAt,
-      progressUrl,
-      sessions,
-      days,
-      latestActivityMs,
-      hoursAfterLastAch,
-      clockGapAfterUnlockHours,
-      maxSessionHours,
+      games: matchedGames,
+      memberHours,
+      memberAch,
+      memberDryHours,
+      memberCompleted,
+      memberPopMet,
+      activeDaysCount: activeDayKeys.size,
+      latestMs,
     });
   }
 
-  // Deduplicate by (member.id|appId) when viewing all months if a member somehow won two editions of the same appId, keeping all distinct win ids cleanly
-  const playedRows = scopeRows.filter((r) => r.currentHours > 0);
-  const recentRows = scopeRows.filter((r) => r.latestActivityMs >= recentCutoffMs);
-  const sessionRows = scopeRows.filter((r) => r.days.length > 0);
-  const totalHoursInScope = Math.round(scopeRows.reduce((sum, r) => sum + r.currentHours, 0) * 10) / 10;
+  totalPeriodHours = Math.round(totalPeriodHours * 10) / 10;
+
+  // Period summary & top summary cards
+  const periodLabel =
+    selectedYear === "all"
+      ? selectedMonth === "all"
+        ? "All recorded months"
+        : `${formatMonthName(selectedMonth)} (all years)`
+      : selectedMonth === "all"
+        ? `${selectedYear} · All months`
+        : formatMonthKey(`${selectedYear}-${selectedMonth}`);
 
   if (elements.activityPeriodSummary) {
-    const periodLabel =
-      selectedYear === "all"
-        ? "All years"
-        : selectedMonth === "all"
-          ? selectedYear
-          : formatMonthKey(`${selectedYear}-${selectedMonth}`);
-    elements.activityPeriodSummary.textContent = `${periodLabel} · ${formatHours(totalHoursInScope)} total playtime across ${scopeRows.length} wins`;
+    elements.activityPeriodSummary.textContent = periodLabel;
   }
 
   if (elements.activitySummaryCards) {
-    const cards = [
-      { view: "all", value: scopeRows.length, label: "Total wins" },
-      { view: "played", value: playedRows.length, label: "Played (> 0h)" },
-      { view: "recent", value: recentRows.length, label: "Played recently (14d)" },
-      { view: "sessions", value: sessionRows.length, label: "With daily logs" },
-    ];
-    elements.activitySummaryCards.innerHTML = cards
-      .map((card) => {
-        const active = runtime.activityView === card.view;
-        return `
-          <button type="button" class="summary-card penalties-summary-card${active ? " is-active" : ""}" data-activity-view="${escapeHtml(card.view)}" aria-pressed="${active}">
-            <strong>${card.value}</strong>
-            <span>${escapeHtml(card.label)}</span>
-          </button>
-        `;
-      })
-      .join("");
+    const completedActive = runtime.activityOnlyCompleted;
+    elements.activitySummaryCards.innerHTML = `
+      <div class="summary-card">
+        <strong>${escapeHtml(`${memberBuckets.length} / ${candidateMembers.length}`)}</strong>
+        <span>Members who played</span>
+      </div>
+      <div class="summary-card">
+        <strong>+${escapeHtml(formatPlayDelta(totalPeriodHours))}</strong>
+        <span>Playtime added</span>
+      </div>
+      <div class="summary-card">
+        <strong>+${escapeHtml(String(totalPeriodAch))}</strong>
+        <span>Achievements earned</span>
+      </div>
+      <div class="summary-card">
+        <strong>${escapeHtml(String(distinctGamesPlayed.size))}</strong>
+        <span>Games played</span>
+      </div>
+      <button type="button" class="summary-card penalties-summary-card activity-completed-card${completedActive ? " is-active" : ""}" data-activity-completed-filter="1" aria-pressed="${completedActive}" title="Click to filter 100% completed games">
+        <strong>★ ${escapeHtml(String(totalCompletedGames))}</strong>
+        <span>100% completed (${escapeHtml(String(totalPopMetGames))} PoP met)</span>
+      </button>
+    `;
   }
 
-  // Render Member Daily Feed when a single member is selected
-  if (elements.activityMemberDaily) {
-    if (runtime.activityMember !== "all") {
-      const selectedMemberObj = findById("members", runtime.activityMember);
-      elements.activityMemberDaily.innerHTML = buildMemberDailyFeedMarkup(
-        selectedMemberObj?.name || "Member",
-        scopeRows,
-      );
+  // Focus banner when inspecting one member
+  if (elements.activityFocusBanner) {
+    if (isFocusedMember) {
+      const m = candidateMembers[0];
+      const showAllMonthsBtn =
+        selectedYear !== "all" || selectedMonth !== "all"
+          ? `<button type="button" class="button secondary activity-mini-btn" data-activity-all-months="1">Show all months</button>`
+          : "";
+      elements.activityFocusBanner.innerHTML = `
+        <div class="activity-focus-bar">
+          <span>Focused member: <strong>${escapeHtml(m?.name || "Member")}</strong> (${escapeHtml(periodLabel)}) — showing last achievement vs. last played clocks</span>
+          <div class="activity-focus-actions">
+            ${showAllMonthsBtn}
+            <button type="button" class="button secondary activity-mini-btn" data-focus-member="all">✕ All members</button>
+          </div>
+        </div>
+      `;
+    } else if (runtime.activityOnlyCompleted) {
+      elements.activityFocusBanner.innerHTML = `
+        <div class="activity-focus-bar is-gold">
+          <span>Filtering to <strong>★ 100% completed games</strong> played in ${escapeHtml(periodLabel)}</span>
+          <button type="button" class="button secondary activity-mini-btn" data-activity-completed-filter="1">✕ Show all games</button>
+        </div>
+      `;
     } else {
-      elements.activityMemberDaily.innerHTML = "";
+      elements.activityFocusBanner.innerHTML = "";
     }
   }
 
-  // Apply View filter
-  const filteredRows = scopeRows.filter((row) => {
-    switch (runtime.activityView) {
-      case "played":
-        return row.currentHours > 0;
-      case "recent":
-        return row.latestActivityMs >= recentCutoffMs;
-      case "sessions":
-        return row.days.length > 0;
-      case "all":
-      default:
-        return true;
-    }
-  });
-
-  // Sort rows (winner and date-desc delegate directly to PoP's compareMonthlyWins so default order matches PoP 1:1)
-  filteredRows.sort((a, b) => {
+  // Sort members
+  memberBuckets.sort((a, b) => {
     switch (runtime.activitySort) {
-      case "winner":
-      case "date-desc":
-        return compareMonthlyWins(a.win, b.win, runtime.activitySort);
-      case "after-last-ach":
-        return (
-          b.hoursAfterLastAch - a.hoursAfterLastAch ||
-          b.clockGapAfterUnlockHours - a.clockGapAfterUnlockHours ||
-          b.currentHours - a.currentHours
-        );
-      case "session-hours":
-        return b.maxSessionHours - a.maxSessionHours || b.currentHours - a.currentHours;
+      case "completed-desc":
+        return b.memberCompleted - a.memberCompleted || b.memberPopMet - a.memberPopMet || b.memberHours - a.memberHours;
       case "hours-desc":
-        return b.currentHours - a.currentHours || b.latestActivityMs - a.latestActivityMs;
+        return b.memberHours - a.memberHours || a.member.name.localeCompare(b.member.name, undefined, { sensitivity: "base" });
+      case "ach-desc":
+        return b.memberAch - a.memberAch || b.memberHours - a.memberHours;
       case "recent":
+        return b.latestMs - a.latestMs || b.memberHours - a.memberHours;
+      case "dry-hours":
+        return b.memberDryHours - a.memberDryHours || b.memberHours - a.memberHours;
+      case "member":
       default:
-        return (
-          b.latestActivityMs - a.latestActivityMs ||
-          b.days.length - a.days.length ||
-          b.currentHours - a.currentHours ||
-          a.member.name.localeCompare(b.member.name, undefined, { sensitivity: "base" })
-        );
+        return a.member.name.localeCompare(b.member.name, undefined, { sensitivity: "base" });
     }
   });
 
-  if (!filteredRows.length) {
-    elements.activityTable.innerHTML = buildMessageRow(
-      5,
-      "No matching wins in this view.",
-      "Try adjusting the Member, Year/Month, or Show filter.",
-    );
+  if (!memberBuckets.length) {
+    elements.activityMembers.innerHTML = `
+      <div class="empty-state">
+        <strong>No matching gameplay for ${escapeHtml(periodLabel)}.</strong>
+        <span>${runtime.activityOnlyCompleted ? "No 100% completed games were played in this period — click ★ Completed again to show all games." : "Try switching Month/Year to All months or clearing the search filter."}</span>
+      </div>
+    `;
     return;
   }
 
-  const hltbHoursFor = (game) => getGameHltbHours(game);
-  elements.activityTable.innerHTML = filteredRows
-    .slice(0, 250)
-    .map((row) => {
-      const { win, member, game, effort } = row;
-      const hltbHours = hltbHoursFor(game);
-      const clocksLines = [];
-      if (row.firstUnlockAt) {
-        clocksLines.push(`<div class="activity-clock-line"><span>1st ach:</span> <strong>${escapeHtml(formatDateTime(row.firstUnlockAt))}</strong></div>`);
-      }
-      if (row.lastUnlockAt) {
-        clocksLines.push(`<div class="activity-clock-line"><span>Last ach:</span> <strong>${escapeHtml(formatDateTime(row.lastUnlockAt))}</strong></div>`);
-      } else if (row.totalAch > 0 && row.currentHours > 0 && row.earnedAch === 0) {
-        clocksLines.push(`<div class="activity-clock-line"><span>Achievements:</span> <span class="meta-line">0 unlocked in ${escapeHtml(formatHours(row.currentHours))}</span></div>`);
-      }
-      if (row.lastPlayedAt) {
-        clocksLines.push(`<div class="activity-clock-line"><span>Last played:</span> <strong>${escapeHtml(formatDateTime(row.lastPlayedAt))}</strong></div>`);
-      } else if (row.days.length) {
-        const latestDay = row.days[row.days.length - 1];
-        clocksLines.push(`<div class="activity-clock-line"><span>Last logged:</span> <strong>${escapeHtml(formatDayShort(latestDay.sampleIso))}</strong></div>`);
-      }
-      if (row.clockGapAfterUnlockHours >= 1) {
-        clocksLines.push(
-          `<div class="activity-clock-note">Stopped ${escapeHtml(formatDurationGap(row.clockGapAfterUnlockHours))} after last ach</div>`,
-        );
-      } else if (row.hoursAfterLastAch >= 2 && row.earnedAch > 0) {
-        clocksLines.push(
-          `<div class="activity-clock-note">+${escapeHtml(formatHours(row.hoursAfterLastAch))} played with 0 new ach</div>`,
-        );
-      }
-      if (!clocksLines.length) {
-        clocksLines.push(`<span class="meta-line">${row.currentHours > 0 ? "Played before May 2026" : "Not played yet"}</span>`);
-      }
+  const groupByDay = runtime.activityGroupMode === "day";
+  const cardsHtml = memberBuckets
+    .map((bucket) => {
+      const { member, games, memberHours, memberAch, memberCompleted, memberPopMet, activeDaysCount } = bucket;
+      const sgUsername = String(member.steamgiftsUsername || member.name || "").trim();
+      const sgUrl = member.profileUrl || (sgUsername ? `https://www.steamgifts.com/user/${encodeURIComponent(sgUsername)}` : "");
+      const nameMarkup = sgUrl
+        ? `<a class="linked-title" href="${escapeHtml(sgUrl)}" target="_blank" rel="noopener noreferrer">${escapeHtml(member.name)}</a>`
+        : escapeHtml(member.name);
+      const focusBtn =
+        !isFocusedMember
+          ? `<button type="button" class="inline-action" data-focus-member="${escapeHtml(member.id)}">Focus</button>`
+          : "";
+      const completedPill =
+        memberCompleted > 0
+          ? `<span class="activity-stat-pill is-complete" title="${memberCompleted} game(s) at 100% achievements">★ ${memberCompleted} completed</span>`
+          : "";
+      const popMetPill =
+        memberPopMet > memberCompleted
+          ? `<span class="activity-stat-pill is-pop-met" title="${memberPopMet} game(s) meeting PoP threshold">✓ ${memberPopMet} PoP</span>`
+          : "";
 
-      let dailyMarkup = "";
-      if (!row.days.length) {
-        dailyMarkup = `<span class="meta-line">${
-          row.currentHours > 0 ? `Played before May 2026 (${escapeHtml(formatHours(row.currentHours))} total)` : "No playtime logged yet"
-        }</span>`;
-      } else {
-        const renderDayRow = (day) => {
-          const achToneClass = day.deltaAchievements > 0 ? "has-ach" : "no-ach";
-          const achDeltaText = day.deltaAchievements > 0 ? `+${day.deltaAchievements} ach` : "0 ach";
-
-          // Collect intra-day 4h clock details if available
-          const exactSessions = day.sessions.filter((s) => s.hasExactClocks);
-          const clockNotes = [];
-          if (exactSessions.length === 1) {
-            const s = exactSessions[0];
-            if (s.estimatedStartAt) {
-              clockNotes.push(`~${formatClockShort(s.estimatedStartAt)} → ${formatClockShort(s.stoppedAt)}${s.isStillOpen ? " (open)" : ""}`);
-            }
-            if (s.firstUnlockAt && s.deltaAchievements > 1) {
-              clockNotes.push(`1st ach ${formatClockShort(s.firstUnlockAt)}`);
-            }
-            if (s.lastUnlockAt) {
-              clockNotes.push(`last ach ${formatClockShort(s.lastUnlockAt)}`);
-            }
-            if (s.afterLastAchHours >= 1 && s.deltaAchievements > 0) {
-              clockNotes.push(`+${formatHours(s.afterLastAchHours)} after last ach`);
-            }
-          }
-
-          const multiEntryDetails =
-            day.entries.length > 1
-              ? `
-                <details class="activity-raw-chunks">
-                  <summary>${day.entries.length} snapshots on ${escapeHtml(formatDayShort(day.sampleIso))}</summary>
-                  <div class="activity-raw-list">
-                    ${day.entries
-                      .map((e) => {
-                        const clockStr = formatClockShort(e.lastPlayedAt || e.at);
-                        const uLast = e.windowLastUnlockAt ? ` · last ach ${formatClockShort(e.windowLastUnlockAt)}` : "";
-                        return `<div>${escapeHtml(clockStr)}: +${escapeHtml(formatHours(e.deltaHours))} (${escapeHtml(formatHours(e.playtimeBefore))} → ${escapeHtml(formatHours(e.playtimeAfter))}) · ${e.deltaAchievements > 0 ? `+${e.deltaAchievements}` : "0"} ach${escapeHtml(uLast)}</div>`;
-                      })
-                      .join("")}
-                  </div>
-                </details>
-              `
-              : "";
-
-          return `
-            <div class="activity-session-pill ${achToneClass}">
-              <div class="activity-session-main">
-                <span class="activity-day-badge">Day ${day.dayIndex} · ${escapeHtml(formatDayShort(day.sampleIso))}</span>
-                <strong>+${escapeHtml(formatHours(day.deltaHours))}</strong>
-                <span class="meta-line">(${escapeHtml(formatHours(day.playtimeBefore))} → ${escapeHtml(formatHours(day.playtimeAfter))})</span>
-                <span class="activity-ach-chip ${achToneClass}">${escapeHtml(achDeltaText)} (${day.achievementsBefore} → ${day.achievementsAfter})</span>
-              </div>
-              ${clockNotes.length ? `<div class="activity-session-sub">${escapeHtml(clockNotes.join(" · "))}</div>` : ""}
-              ${multiEntryDetails}
-            </div>
-          `;
-        };
-
-        const baselineBanner =
-          row.baselineHours > 0
-            ? `<div class="meta-line" style="margin-bottom: 4px;">Prior to May 2026: ${escapeHtml(formatHours(row.baselineHours))} · ${row.baselineAchievements} ach</div>`
-            : "";
-
-        // Show all days in chronological order (if > 12 days, show first 2 + last 10 with an expand toggle in between, or expand toggle for extra days)
-        const visibleDays = row.days.length <= 12 ? row.days : row.days.slice(-10);
-        const earlierDays = row.days.length <= 12 ? [] : row.days.slice(0, -10);
-
-        dailyMarkup = `
-          ${baselineBanner}
-          <div class="activity-session-stack">
-            ${
-              earlierDays.length
-                ? `
-                  <details class="activity-older-sessions">
-                    <summary>Show Days 1–${earlierDays.length} (${earlierDays.length} earlier day${earlierDays.length === 1 ? "" : "s"})</summary>
-                    <div class="activity-session-stack" style="margin-bottom: 6px;">
-                      ${earlierDays.map(renderDayRow).join("")}
-                    </div>
-                  </details>
-                `
-                : ""
-            }
-            ${visibleDays.map(renderDayRow).join("")}
-          </div>
-        `;
-      }
+      const bodyHtml = groupByDay
+        ? renderMemberByDayRows(games)
+        : `<div class="activity-member-games">${games.map((g) => renderMemberGameRow(g, isFocusedMember)).join("")}</div>`;
 
       return `
-        <tr class="progress-row ${effort.progress.badge}">
-          <td>${buildWinnerMarkup(member)}</td>
-          <td>
-            ${buildGameCell(game, win)}
-            ${row.effectiveMonth ? `<span class="meta-line">Win month: ${escapeHtml(formatMonthKey(row.effectiveMonth))}</span>` : ""}
-            ${row.days.length ? `<span class="meta-line">${row.days.length} play day${row.days.length === 1 ? "" : "s"} logged</span>` : ""}
-          </td>
-          <td class="activity-progress-cell">
-            ${buildPopMeter(effort.currentHours, effort.requiredHours, hltbHours, formatHours)}
-            ${buildPopMeter(effort.earnedAchievements, effort.requiredAchievements, row.totalAch, (v) => String(Math.round(v)), { completable: true })}
-          </td>
-          <td class="activity-clocks-cell">
-            ${clocksLines.join("")}
-          </td>
-          <td class="activity-sessions-cell">
-            ${dailyMarkup}
-          </td>
-        </tr>
+        <article class="activity-member-card">
+          <header class="activity-member-head">
+            <div class="activity-member-ident">
+              <strong class="activity-member-name">${nameMarkup}</strong>
+              ${focusBtn}
+            </div>
+            <div class="activity-member-stats">
+              ${completedPill}
+              ${popMetPill}
+              <span class="activity-stat-pill primary">+${escapeHtml(formatPlayDelta(memberHours))}</span>
+              <span class="activity-stat-pill ${memberAch > 0 ? "has-ach" : ""}">${memberAch > 0 ? `+${memberAch}` : "0"} ach</span>
+              <span class="meta-line">${games.length} game${games.length === 1 ? "" : "s"} · ${activeDaysCount} active day${activeDaysCount === 1 ? "" : "s"}</span>
+            </div>
+          </header>
+          ${bodyHtml}
+        </article>
       `;
     })
     .join("");
 
+  const idleFooterHtml =
+    idleMembers.length && runtime.activityMember === "all"
+      ? `
+        <div class="activity-idle-footer">
+          <span class="meta-line">No logged won-game playtime in ${escapeHtml(periodLabel)} (${idleMembers.length}):</span>
+          ${idleMembers.map((m) => `<span class="pill">${escapeHtml(m.name)}</span>`).join(" ")}
+        </div>
+      `
+      : "";
+
+  elements.activityMembers.innerHTML = cardsHtml + idleFooterHtml;
   void loadVisibleGameMedia({ silent: true });
 }
 
