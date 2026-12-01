@@ -1,8 +1,8 @@
 {
   "version": 2,
   "startedAt": "2026-05-08T05:43:18.780387+00:00",
-  "updatedAt": "2026-11-30T23:17:24.871989+00:00",
-  "lastRunAt": "2026-11-30T23:17:24.871989+00:00",
+  "updatedAt": "2026-12-01T16:01:30.722921+00:00",
+  "lastRunAt": "2026-12-01T16:01:30.722921+00:00",
   "games": {
     "https://steamcommunity.com/profiles/76561198295302795|1000794": {
       "username": "BojanNS987",
@@ -2213,6 +2213,19 @@
             7
           ],
           "t": 83
+        },
+        {
+          "at": "2026-12-01T16:01:30.722921+00:00",
+          "prevAt": "2026-11-30T23:17:24.871989+00:00",
+          "h": [
+            37.53,
+            43.03
+          ],
+          "a": [
+            7,
+            7
+          ],
+          "t": 83
         }
       ]
     },
@@ -2907,6 +2920,29 @@
             42
           ],
           "t": 42
+        }
+      ]
+    },
+    "https://steamcommunity.com/profiles/76561198106145311|3259780": {
+      "username": "burntreynolds444",
+      "steamProfile": "https://steamcommunity.com/profiles/76561198106145311",
+      "appId": 3259780,
+      "title": "FINAL FANTASY RESONANCE",
+      "baselineHours": 0.0,
+      "baselineAchievements": 0,
+      "entries": [
+        {
+          "at": "2026-12-01T16:01:30.722921+00:00",
+          "prevAt": "2026-11-30T23:17:24.871989+00:00",
+          "h": [
+            0.0,
+            0.5
+          ],
+          "a": [
+            0,
+            0
+          ],
+          "t": 40
         }
       ]
     },
@@ -14381,6 +14417,31 @@
             14
           ],
           "t": 31
+        }
+      ]
+    },
+    "https://steamcommunity.com/profiles/76561198039764534|2133760": {
+      "username": "Wintermute101",
+      "steamProfile": "https://steamcommunity.com/profiles/76561198039764534",
+      "appId": 2133760,
+      "title": "Tiny Bookshop",
+      "baselineHours": 2.28,
+      "baselineAchievements": 3,
+      "entries": [
+        {
+          "at": "2026-12-01T16:01:30.722921+00:00",
+          "prevAt": "2026-11-30T23:17:24.871989+00:00",
+          "h": [
+            2.28,
+            5.28
+          ],
+          "a": [
+            3,
+            7
+          ],
+          "t": 56,
+          "u1": "2026-12-01T13:02:18+00:00",
+          "u2": "2026-12-01T14:26:06+00:00"
         }
       ]
     },

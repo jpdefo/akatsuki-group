@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T23:17:24.871989+00:00",
+  "updatedAt": "2026-12-01T16:01:30.722921+00:00",
   "progress": [
     {
       "username": "BojanNS987",
@@ -52,7 +52,10 @@
       "playtimeVisible": true,
       "gamesVisible": true,
       "achievementsPlaytimeHours": 8.33,
-      "popThresholdMetAt": "2026-06-26T07:11:08.797099+00:00"
+      "popThresholdMetAt": "2026-06-26T07:11:08.797099+00:00",
+      "firstAchievementUnlockAt": "2025-07-12T12:24:57+00:00",
+      "lastAchievementUnlockAt": "2025-07-28T18:25:54+00:00",
+      "unlockBurstCount": 0
     },
     {
       "username": "BojanNS987",
@@ -124,7 +127,10 @@
       "playtimeVisible": true,
       "gamesVisible": true,
       "achievementsPlaytimeHours": 3.83,
-      "popThresholdMetAt": "2026-06-26T07:11:08.797115+00:00"
+      "popThresholdMetAt": "2026-06-26T07:11:08.797115+00:00",
+      "firstAchievementUnlockAt": "2025-07-09T17:28:23+00:00",
+      "lastAchievementUnlockAt": "2025-07-19T13:11:56+00:00",
+      "unlockBurstCount": 0
     },
     {
       "username": "BojanNS987",
@@ -464,7 +470,10 @@
       "playtimeVisible": true,
       "gamesVisible": true,
       "achievementsPlaytimeHours": 3.87,
-      "popThresholdMetAt": "2026-06-26T07:11:08.797161+00:00"
+      "popThresholdMetAt": "2026-06-26T07:11:08.797161+00:00",
+      "firstAchievementUnlockAt": "2025-07-31T17:29:29+00:00",
+      "lastAchievementUnlockAt": "2025-08-01T12:37:44+00:00",
+      "unlockBurstCount": 0
     },
     {
       "username": "BojanNS987",
@@ -781,7 +790,10 @@
       "playtimeVisible": true,
       "gamesVisible": true,
       "achievementsPlaytimeHours": 16.77,
-      "popThresholdMetAt": "2026-06-26T07:11:08.797202+00:00"
+      "popThresholdMetAt": "2026-06-26T07:11:08.797202+00:00",
+      "firstAchievementUnlockAt": "2024-09-29T10:31:32+00:00",
+      "lastAchievementUnlockAt": "2024-10-04T11:14:53+00:00",
+      "unlockBurstCount": 3
     },
     {
       "username": "BojanNS987",
@@ -978,7 +990,10 @@
       "playtimeSource": "steam-web-api",
       "playtimeVisible": true,
       "gamesVisible": true,
-      "achievementsPlaytimeHours": 1.57
+      "achievementsPlaytimeHours": 1.57,
+      "firstAchievementUnlockAt": "2025-07-14T07:49:47+00:00",
+      "lastAchievementUnlockAt": "2025-11-09T09:33:09+00:00",
+      "unlockBurstCount": 2
     },
     {
       "username": "BojanNS987",
@@ -1086,7 +1101,10 @@
       "playtimeVisible": true,
       "gamesVisible": true,
       "achievementsPlaytimeHours": 7.37,
-      "popThresholdMetAt": "2026-06-26T07:11:08.797243+00:00"
+      "popThresholdMetAt": "2026-06-26T07:11:08.797243+00:00",
+      "firstAchievementUnlockAt": "2025-08-22T10:22:57+00:00",
+      "lastAchievementUnlockAt": "2025-09-13T17:26:56+00:00",
+      "unlockBurstCount": 0
     },
     {
       "username": "BojanNS987",
@@ -1388,7 +1406,10 @@
       "playtimeSource": "steam-web-api",
       "playtimeVisible": true,
       "gamesVisible": true,
-      "achievementsPlaytimeHours": 10.12
+      "achievementsPlaytimeHours": 10.12,
+      "firstAchievementUnlockAt": "2025-07-25T04:43:40+00:00",
+      "lastAchievementUnlockAt": "2025-12-08T08:21:21+00:00",
+      "unlockBurstCount": 0
     },
     {
       "username": "BojanNS987",
@@ -1635,7 +1656,10 @@
       "playtimeSource": "steam-web-api",
       "playtimeVisible": true,
       "gamesVisible": true,
-      "achievementsPlaytimeHours": 2.2
+      "achievementsPlaytimeHours": 2.2,
+      "firstAchievementUnlockAt": "2025-05-28T11:19:03+00:00",
+      "lastAchievementUnlockAt": "2025-08-30T12:50:17+00:00",
+      "unlockBurstCount": 0
     },
     {
       "username": "BojanNS987",
@@ -1671,7 +1695,10 @@
       "playtimeVisible": true,
       "gamesVisible": true,
       "achievementsPlaytimeHours": 4.18,
-      "popThresholdMetAt": "2026-06-26T07:11:08.797315+00:00"
+      "popThresholdMetAt": "2026-06-26T07:11:08.797315+00:00",
+      "firstAchievementUnlockAt": "2025-11-16T07:26:14+00:00",
+      "lastAchievementUnlockAt": "2025-11-17T17:54:40+00:00",
+      "unlockBurstCount": 0
     },
     {
       "username": "BojanNS987",
@@ -1689,7 +1716,10 @@
       "playtimeVisible": true,
       "gamesVisible": true,
       "achievementsPlaytimeHours": 8.02,
-      "popThresholdMetAt": "2026-06-26T07:11:08.797318+00:00"
+      "popThresholdMetAt": "2026-06-26T07:11:08.797318+00:00",
+      "firstAchievementUnlockAt": "2024-12-17T18:22:27+00:00",
+      "lastAchievementUnlockAt": "2024-12-19T10:42:35+00:00",
+      "unlockBurstCount": 2
     },
     {
       "username": "BojanNS987",
@@ -2011,7 +2041,10 @@
       "playtimeVisible": true,
       "gamesVisible": true,
       "achievementsPlaytimeHours": 6.03,
-      "popThresholdMetAt": "2026-06-26T07:11:08.797351+00:00"
+      "popThresholdMetAt": "2026-06-26T07:11:08.797351+00:00",
+      "firstAchievementUnlockAt": "2024-12-20T12:00:40+00:00",
+      "lastAchievementUnlockAt": "2024-12-29T14:46:19+00:00",
+      "unlockBurstCount": 0
     },
     {
       "username": "BojanNS987",
@@ -2065,7 +2098,10 @@
       "playtimeVisible": true,
       "gamesVisible": true,
       "achievementsPlaytimeHours": 3.58,
-      "popThresholdMetAt": "2026-06-26T07:11:08.797359+00:00"
+      "popThresholdMetAt": "2026-06-26T07:11:08.797359+00:00",
+      "firstAchievementUnlockAt": "2025-07-23T16:27:57+00:00",
+      "lastAchievementUnlockAt": "2025-07-24T12:06:18+00:00",
+      "unlockBurstCount": 5
     },
     {
       "username": "BojanNS987",
@@ -2101,7 +2137,10 @@
       "playtimeVisible": true,
       "gamesVisible": true,
       "achievementsPlaytimeHours": 9.13,
-      "popThresholdMetAt": "2026-06-26T07:11:08.797361+00:00"
+      "popThresholdMetAt": "2026-06-26T07:11:08.797361+00:00",
+      "firstAchievementUnlockAt": "2025-05-03T10:43:34+00:00",
+      "lastAchievementUnlockAt": "2025-05-05T09:05:13+00:00",
+      "unlockBurstCount": 2
     },
     {
       "username": "BojanNS987",
@@ -2190,7 +2229,10 @@
       "playtimeVisible": true,
       "gamesVisible": true,
       "achievementsPlaytimeHours": 14.63,
-      "popThresholdMetAt": "2026-06-26T07:11:08.797370+00:00"
+      "popThresholdMetAt": "2026-06-26T07:11:08.797370+00:00",
+      "firstAchievementUnlockAt": "2025-11-15T11:40:20+00:00",
+      "lastAchievementUnlockAt": "2025-12-09T17:59:21+00:00",
+      "unlockBurstCount": 0
     },
     {
       "username": "BojanNS987",
@@ -2243,7 +2285,10 @@
       "playtimeVisible": true,
       "gamesVisible": true,
       "achievementsPlaytimeHours": 3.37,
-      "popThresholdMetAt": "2026-06-30T07:11:37.904158+00:00"
+      "popThresholdMetAt": "2026-06-30T07:11:37.904158+00:00",
+      "firstAchievementUnlockAt": "2025-10-26T13:27:33+00:00",
+      "lastAchievementUnlockAt": "2025-10-26T18:22:14+00:00",
+      "unlockBurstCount": 0
     },
     {
       "username": "BojanNS987",
@@ -2357,7 +2402,10 @@
       "playtimeVisible": true,
       "gamesVisible": true,
       "achievementsPlaytimeHours": 8.67,
-      "popThresholdMetAt": "2026-06-26T07:11:08.797388+00:00"
+      "popThresholdMetAt": "2026-06-26T07:11:08.797388+00:00",
+      "firstAchievementUnlockAt": "2025-07-29T17:38:52+00:00",
+      "lastAchievementUnlockAt": "2025-12-05T05:37:27+00:00",
+      "unlockBurstCount": 2
     },
     {
       "username": "BojanNS987",
@@ -2482,7 +2530,10 @@
       "playtimeVisible": true,
       "gamesVisible": true,
       "achievementsPlaytimeHours": 24.05,
-      "popThresholdMetAt": "2026-06-26T07:11:08.797397+00:00"
+      "popThresholdMetAt": "2026-06-26T07:11:08.797397+00:00",
+      "firstAchievementUnlockAt": "2025-10-13T18:23:47+00:00",
+      "lastAchievementUnlockAt": "2025-10-24T16:51:24+00:00",
+      "unlockBurstCount": 2
     },
     {
       "username": "BojanNS987",
@@ -2552,7 +2603,10 @@
       "playtimeVisible": true,
       "gamesVisible": true,
       "achievementsPlaytimeHours": 4.83,
-      "popThresholdMetAt": "2026-06-26T07:11:08.797403+00:00"
+      "popThresholdMetAt": "2026-06-26T07:11:08.797403+00:00",
+      "firstAchievementUnlockAt": "2025-06-26T11:19:10+00:00",
+      "lastAchievementUnlockAt": "2025-06-27T16:39:16+00:00",
+      "unlockBurstCount": 0
     },
     {
       "username": "BojanNS987",
@@ -2657,7 +2711,10 @@
       "playtimeVisible": true,
       "gamesVisible": true,
       "achievementsPlaytimeHours": 7.55,
-      "popThresholdMetAt": "2026-06-26T07:11:08.797409+00:00"
+      "popThresholdMetAt": "2026-06-26T07:11:08.797409+00:00",
+      "firstAchievementUnlockAt": "2025-04-06T18:41:21+00:00",
+      "lastAchievementUnlockAt": "2025-07-23T18:22:07+00:00",
+      "unlockBurstCount": 0
     },
     {
       "username": "BojanNS987",
@@ -2675,7 +2732,10 @@
       "playtimeVisible": true,
       "gamesVisible": true,
       "achievementsPlaytimeHours": 20.62,
-      "popThresholdMetAt": "2026-06-26T07:11:08.797412+00:00"
+      "popThresholdMetAt": "2026-06-26T07:11:08.797412+00:00",
+      "firstAchievementUnlockAt": "2025-05-21T08:59:23+00:00",
+      "lastAchievementUnlockAt": "2025-05-25T15:47:33+00:00",
+      "unlockBurstCount": 0
     },
     {
       "username": "BojanNS987",
@@ -2706,15 +2766,18 @@
       "progressUrl": "https://steamcommunity.com/profiles/76561198295302795/stats/2625420/achievements/",
       "visible": true,
       "earnedAchievements": 5,
-      "totalAchievements": 51,
-      "achievementPercent": 10,
+      "totalAchievements": 70,
+      "achievementPercent": 7,
       "playtimeHours": 2.25,
       "error": null,
       "playtimeSource": "steam-web-api",
       "playtimeVisible": true,
       "gamesVisible": true,
       "achievementsPlaytimeHours": 2.25,
-      "popThresholdMetAt": "2026-06-26T07:11:08.797418+00:00"
+      "popThresholdMetAt": "2026-06-26T07:11:08.797418+00:00",
+      "firstAchievementUnlockAt": "2025-11-15T12:36:13+00:00",
+      "lastAchievementUnlockAt": "2025-12-08T11:49:39+00:00",
+      "unlockBurstCount": 0
     },
     {
       "username": "BojanNS987",
@@ -2732,7 +2795,10 @@
       "playtimeVisible": true,
       "gamesVisible": true,
       "achievementsPlaytimeHours": 12.98,
-      "popThresholdMetAt": "2026-06-26T07:11:08.797420+00:00"
+      "popThresholdMetAt": "2026-06-26T07:11:08.797420+00:00",
+      "firstAchievementUnlockAt": "2025-10-27T17:48:03+00:00",
+      "lastAchievementUnlockAt": "2025-11-10T18:01:11+00:00",
+      "unlockBurstCount": 0
     },
     {
       "username": "BojanNS987",
@@ -2750,7 +2816,10 @@
       "playtimeVisible": true,
       "gamesVisible": true,
       "achievementsPlaytimeHours": 6.58,
-      "popThresholdMetAt": "2026-06-26T07:11:08.797423+00:00"
+      "popThresholdMetAt": "2026-06-26T07:11:08.797423+00:00",
+      "firstAchievementUnlockAt": "2025-08-25T10:10:34+00:00",
+      "lastAchievementUnlockAt": "2025-08-31T13:57:56+00:00",
+      "unlockBurstCount": 0
     },
     {
       "username": "BojanNS987",
@@ -2768,7 +2837,10 @@
       "playtimeVisible": true,
       "gamesVisible": true,
       "achievementsPlaytimeHours": 16.47,
-      "popThresholdMetAt": "2026-06-26T07:11:08.797425+00:00"
+      "popThresholdMetAt": "2026-06-26T07:11:08.797425+00:00",
+      "firstAchievementUnlockAt": "2025-08-16T07:36:23+00:00",
+      "lastAchievementUnlockAt": "2025-08-21T17:21:17+00:00",
+      "unlockBurstCount": 0
     },
     {
       "username": "BojanNS987",
@@ -2821,7 +2893,10 @@
       "playtimeVisible": true,
       "gamesVisible": true,
       "achievementsPlaytimeHours": 47.15,
-      "popThresholdMetAt": "2026-06-26T07:11:08.797428+00:00"
+      "popThresholdMetAt": "2026-06-26T07:11:08.797428+00:00",
+      "firstAchievementUnlockAt": "2025-09-12T16:16:12+00:00",
+      "lastAchievementUnlockAt": "2025-09-29T16:12:35+00:00",
+      "unlockBurstCount": 0
     },
     {
       "username": "BojanNS987",
@@ -2895,7 +2970,10 @@
       "playtimeVisible": true,
       "gamesVisible": true,
       "achievementsPlaytimeHours": 4.07,
-      "popThresholdMetAt": "2026-06-26T07:11:08.797435+00:00"
+      "popThresholdMetAt": "2026-06-26T07:11:08.797435+00:00",
+      "firstAchievementUnlockAt": "2025-07-20T04:26:25+00:00",
+      "lastAchievementUnlockAt": "2025-07-21T15:13:28+00:00",
+      "unlockBurstCount": 0
     },
     {
       "username": "BojanNS987",
@@ -2905,14 +2983,17 @@
       "progressUrl": "https://steamcommunity.com/profiles/76561198295302795/stats/2784470/achievements/",
       "visible": true,
       "earnedAchievements": 4,
-      "totalAchievements": 54,
-      "achievementPercent": 7,
+      "totalAchievements": 99,
+      "achievementPercent": 4,
       "playtimeHours": 2.75,
       "error": null,
       "playtimeSource": "steam-web-api",
       "playtimeVisible": true,
       "gamesVisible": true,
-      "achievementsPlaytimeHours": 2.75
+      "achievementsPlaytimeHours": 2.75,
+      "firstAchievementUnlockAt": "2025-08-04T19:59:58+00:00",
+      "lastAchievementUnlockAt": "2025-08-22T10:00:15+00:00",
+      "unlockBurstCount": 0
     },
     {
       "username": "BojanNS987",
@@ -2948,7 +3029,10 @@
       "playtimeVisible": true,
       "gamesVisible": true,
       "achievementsPlaytimeHours": 5.03,
-      "popThresholdMetAt": "2026-06-26T07:11:08.797438+00:00"
+      "popThresholdMetAt": "2026-06-26T07:11:08.797438+00:00",
+      "firstAchievementUnlockAt": "2025-10-19T20:08:00+00:00",
+      "lastAchievementUnlockAt": "2025-10-25T17:25:51+00:00",
+      "unlockBurstCount": 0
     },
     {
       "username": "BojanNS987",
@@ -3053,7 +3137,10 @@
       "playtimeSource": "steam-web-api",
       "playtimeVisible": true,
       "gamesVisible": true,
-      "achievementsPlaytimeHours": 3.82
+      "achievementsPlaytimeHours": 3.82,
+      "firstAchievementUnlockAt": "2025-11-03T17:57:30+00:00",
+      "lastAchievementUnlockAt": "2025-12-04T05:49:50+00:00",
+      "unlockBurstCount": 0
     },
     {
       "username": "BojanNS987",
@@ -5746,7 +5833,10 @@
       "playtimeSource": "steam-web-api",
       "playtimeVisible": true,
       "gamesVisible": true,
-      "achievementsPlaytimeHours": 9.75
+      "achievementsPlaytimeHours": 9.75,
+      "firstAchievementUnlockAt": "2025-07-23T11:30:45+00:00",
+      "lastAchievementUnlockAt": "2025-07-24T07:01:18+00:00",
+      "unlockBurstCount": 0
     },
     {
       "username": "burntreynolds444",
@@ -6139,7 +6229,10 @@
       "playtimeVisible": true,
       "gamesVisible": true,
       "achievementsPlaytimeHours": 21.02,
-      "popThresholdMetAt": "2026-06-26T07:11:08.797760+00:00"
+      "popThresholdMetAt": "2026-06-26T07:11:08.797760+00:00",
+      "firstAchievementUnlockAt": "2024-12-04T08:30:46+00:00",
+      "lastAchievementUnlockAt": "2025-02-06T18:01:39+00:00",
+      "unlockBurstCount": 0
     },
     {
       "username": "burntreynolds444",
@@ -6319,7 +6412,10 @@
       "playtimeVisible": true,
       "gamesVisible": true,
       "achievementsPlaytimeHours": 7.88,
-      "popThresholdMetAt": "2026-06-26T07:11:08.797786+00:00"
+      "popThresholdMetAt": "2026-06-26T07:11:08.797786+00:00",
+      "firstAchievementUnlockAt": "2025-10-28T00:30:06+00:00",
+      "lastAchievementUnlockAt": "2025-10-30T15:42:51+00:00",
+      "unlockBurstCount": 0
     },
     {
       "username": "burntreynolds444",
@@ -6389,7 +6485,10 @@
       "playtimeSource": "steam-web-api",
       "playtimeVisible": true,
       "gamesVisible": true,
-      "achievementsPlaytimeHours": 4.7
+      "achievementsPlaytimeHours": 4.7,
+      "firstAchievementUnlockAt": "2025-11-29T18:44:26+00:00",
+      "lastAchievementUnlockAt": "2025-11-29T21:04:12+00:00",
+      "unlockBurstCount": 2
     },
     {
       "username": "burntreynolds444",
@@ -6479,7 +6578,10 @@
       "playtimeVisible": true,
       "gamesVisible": true,
       "achievementsPlaytimeHours": 20.07,
-      "popThresholdMetAt": "2026-06-26T07:11:08.797806+00:00"
+      "popThresholdMetAt": "2026-06-26T07:11:08.797806+00:00",
+      "firstAchievementUnlockAt": "2025-06-01T13:52:43+00:00",
+      "lastAchievementUnlockAt": "2025-07-03T15:19:26+00:00",
+      "unlockBurstCount": 6
     },
     {
       "username": "burntreynolds444",
@@ -6554,7 +6656,10 @@
       "playtimeVisible": true,
       "gamesVisible": true,
       "achievementsPlaytimeHours": 7.28,
-      "popThresholdMetAt": "2026-07-07T09:04:22.701209+00:00"
+      "popThresholdMetAt": "2026-07-07T09:04:22.701209+00:00",
+      "firstAchievementUnlockAt": "2025-10-15T19:27:41+00:00",
+      "lastAchievementUnlockAt": "2025-10-25T22:31:33+00:00",
+      "unlockBurstCount": 0
     },
     {
       "username": "burntreynolds444",
@@ -6723,7 +6828,7 @@
       "appId": 1771300,
       "title": "Kingdom Come: Deliverance II",
       "progressUrl": "https://steamcommunity.com/profiles/76561198106145311/stats/1771300/achievements/",
-      "playtimeHours": 37.53,
+      "playtimeHours": 43.03,
       "visible": true,
       "earnedAchievements": 7,
       "totalAchievements": 83,
@@ -6732,10 +6837,11 @@
       "playtimeVisible": true,
       "gamesVisible": true,
       "error": null,
-      "achievementsPlaytimeHours": 37.53,
+      "achievementsPlaytimeHours": 43.03,
       "firstAchievementUnlockAt": "2026-11-23T16:37:21+00:00",
       "lastAchievementUnlockAt": "2026-11-29T15:40:06+00:00",
-      "unlockBurstCount": 0
+      "unlockBurstCount": 0,
+      "lastPlaytimeChangeAt": "2026-12-01T16:01:29.172136+00:00"
     },
     {
       "username": "burntreynolds444",
@@ -6771,7 +6877,10 @@
       "playtimeVisible": true,
       "gamesVisible": true,
       "achievementsPlaytimeHours": 7.12,
-      "popThresholdMetAt": "2026-06-26T07:11:08.797834+00:00"
+      "popThresholdMetAt": "2026-06-26T07:11:08.797834+00:00",
+      "firstAchievementUnlockAt": "2025-11-23T09:38:16+00:00",
+      "lastAchievementUnlockAt": "2025-11-25T02:34:17+00:00",
+      "unlockBurstCount": 0
     },
     {
       "username": "burntreynolds444",
@@ -6806,7 +6915,10 @@
       "playtimeSource": "steam-web-api",
       "playtimeVisible": true,
       "gamesVisible": true,
-      "achievementsPlaytimeHours": 6.88
+      "achievementsPlaytimeHours": 6.88,
+      "firstAchievementUnlockAt": "2025-11-14T06:55:53+00:00",
+      "lastAchievementUnlockAt": "2025-11-30T10:00:55+00:00",
+      "unlockBurstCount": 0
     },
     {
       "username": "burntreynolds444",
@@ -6845,7 +6957,10 @@
       "playtimeVisible": true,
       "gamesVisible": true,
       "achievementsPlaytimeHours": 16.63,
-      "popThresholdMetAt": "2026-06-26T07:11:08.797839+00:00"
+      "popThresholdMetAt": "2026-06-26T07:11:08.797839+00:00",
+      "firstAchievementUnlockAt": "2025-07-29T20:15:49+00:00",
+      "lastAchievementUnlockAt": "2025-10-03T21:04:50+00:00",
+      "unlockBurstCount": 3
     },
     {
       "username": "burntreynolds444",
@@ -6862,7 +6977,10 @@
       "playtimeSource": "steam-web-api",
       "playtimeVisible": true,
       "gamesVisible": true,
-      "achievementsPlaytimeHours": 5.95
+      "achievementsPlaytimeHours": 5.95,
+      "firstAchievementUnlockAt": "2025-10-06T17:34:56+00:00",
+      "lastAchievementUnlockAt": "2025-10-08T04:18:07+00:00",
+      "unlockBurstCount": 0
     },
     {
       "username": "burntreynolds444",
@@ -6989,7 +7107,10 @@
       "playtimeVisible": true,
       "gamesVisible": true,
       "achievementsPlaytimeHours": 12.57,
-      "popThresholdMetAt": "2026-06-26T07:11:08.797853+00:00"
+      "popThresholdMetAt": "2026-06-26T07:11:08.797853+00:00",
+      "firstAchievementUnlockAt": "2025-10-26T19:16:55+00:00",
+      "lastAchievementUnlockAt": "2025-11-08T10:55:12+00:00",
+      "unlockBurstCount": 0
     },
     {
       "username": "burntreynolds444",
@@ -7024,7 +7145,10 @@
       "playtimeSource": "steam-web-api",
       "playtimeVisible": true,
       "gamesVisible": true,
-      "achievementsPlaytimeHours": 4.07
+      "achievementsPlaytimeHours": 4.07,
+      "firstAchievementUnlockAt": "2025-07-15T13:10:42+00:00",
+      "lastAchievementUnlockAt": "2025-10-13T21:32:16+00:00",
+      "unlockBurstCount": 0
     },
     {
       "username": "burntreynolds444",
@@ -7042,7 +7166,10 @@
       "playtimeVisible": true,
       "gamesVisible": true,
       "achievementsPlaytimeHours": 94.27,
-      "popThresholdMetAt": "2026-06-26T07:11:08.797859+00:00"
+      "popThresholdMetAt": "2026-06-26T07:11:08.797859+00:00",
+      "firstAchievementUnlockAt": "2025-11-27T18:04:05+00:00",
+      "lastAchievementUnlockAt": "2026-03-19T14:51:16+00:00",
+      "unlockBurstCount": 2
     },
     {
       "username": "burntreynolds444",
@@ -7060,7 +7187,10 @@
       "playtimeVisible": true,
       "gamesVisible": true,
       "achievementsPlaytimeHours": 6.68,
-      "popThresholdMetAt": "2026-06-26T07:11:08.797862+00:00"
+      "popThresholdMetAt": "2026-06-26T07:11:08.797862+00:00",
+      "firstAchievementUnlockAt": "2025-07-05T17:11:26+00:00",
+      "lastAchievementUnlockAt": "2025-07-08T21:30:05+00:00",
+      "unlockBurstCount": 2
     },
     {
       "username": "burntreynolds444",
@@ -7096,7 +7226,10 @@
       "playtimeVisible": true,
       "gamesVisible": true,
       "achievementsPlaytimeHours": 12.8,
-      "popThresholdMetAt": "2026-06-26T07:11:08.797864+00:00"
+      "popThresholdMetAt": "2026-06-26T07:11:08.797864+00:00",
+      "firstAchievementUnlockAt": "2025-11-26T15:05:21+00:00",
+      "lastAchievementUnlockAt": "2025-11-26T22:01:17+00:00",
+      "unlockBurstCount": 0
     },
     {
       "username": "burntreynolds444",
@@ -7135,7 +7268,10 @@
       "playtimeVisible": true,
       "gamesVisible": true,
       "achievementsPlaytimeHours": 22.58,
-      "popThresholdMetAt": "2026-06-26T07:11:08.797870+00:00"
+      "popThresholdMetAt": "2026-06-26T07:11:08.797870+00:00",
+      "firstAchievementUnlockAt": "2025-03-31T04:39:23+00:00",
+      "lastAchievementUnlockAt": "2025-05-06T17:14:52+00:00",
+      "unlockBurstCount": 2
     },
     {
       "username": "burntreynolds444",
@@ -7153,7 +7289,10 @@
       "playtimeVisible": true,
       "gamesVisible": true,
       "achievementsPlaytimeHours": 26.13,
-      "popThresholdMetAt": "2026-06-26T07:11:08.797872+00:00"
+      "popThresholdMetAt": "2026-06-26T07:11:08.797872+00:00",
+      "firstAchievementUnlockAt": "2025-11-23T18:56:18+00:00",
+      "lastAchievementUnlockAt": "2025-12-02T22:31:04+00:00",
+      "unlockBurstCount": 3
     },
     {
       "username": "burntreynolds444",
@@ -7171,7 +7310,10 @@
       "playtimeVisible": true,
       "gamesVisible": true,
       "achievementsPlaytimeHours": 24.62,
-      "popThresholdMetAt": "2026-06-26T07:11:08.797875+00:00"
+      "popThresholdMetAt": "2026-06-26T07:11:08.797875+00:00",
+      "firstAchievementUnlockAt": "2025-06-09T11:09:56+00:00",
+      "lastAchievementUnlockAt": "2025-06-21T06:41:11+00:00",
+      "unlockBurstCount": 2
     },
     {
       "username": "burntreynolds444",
@@ -7229,7 +7371,10 @@
       "playtimeSource": "steam-web-api",
       "playtimeVisible": true,
       "gamesVisible": true,
-      "achievementsPlaytimeHours": 2.95
+      "achievementsPlaytimeHours": 2.95,
+      "firstAchievementUnlockAt": "2025-06-30T21:00:27+00:00",
+      "lastAchievementUnlockAt": "2025-07-01T15:45:44+00:00",
+      "unlockBurstCount": 0
     },
     {
       "username": "burntreynolds444",
@@ -7258,7 +7403,7 @@
       "appId": 3259780,
       "title": "FINAL FANTASY RESONANCE",
       "progressUrl": "https://steamcommunity.com/profiles/76561198106145311/stats/3259780/achievements/",
-      "playtimeHours": 0.0,
+      "playtimeHours": 0.5,
       "visible": true,
       "earnedAchievements": 0,
       "totalAchievements": 40,
@@ -7267,7 +7412,11 @@
       "playtimeVisible": true,
       "gamesVisible": true,
       "error": null,
-      "achievementsPlaytimeHours": 0.0
+      "achievementsPlaytimeHours": 0.5,
+      "lastPlaytimeChangeAt": "2026-12-01T16:01:29.894246+00:00",
+      "firstAchievementUnlockAt": null,
+      "lastAchievementUnlockAt": null,
+      "unlockBurstCount": 0
     },
     {
       "username": "burntreynolds444",
@@ -7294,15 +7443,18 @@
       "progressUrl": "https://steamcommunity.com/profiles/76561198106145311/stats/3337140/achievements/",
       "visible": true,
       "earnedAchievements": 27,
-      "totalAchievements": 47,
-      "achievementPercent": 57,
+      "totalAchievements": 64,
+      "achievementPercent": 42,
       "playtimeHours": 19.83,
       "error": null,
       "playtimeSource": "steam-web-api",
       "playtimeVisible": true,
       "gamesVisible": true,
       "achievementsPlaytimeHours": 19.83,
-      "popThresholdMetAt": "2026-06-26T07:11:08.797883+00:00"
+      "popThresholdMetAt": "2026-06-26T07:11:08.797883+00:00",
+      "firstAchievementUnlockAt": "2025-07-16T03:39:20+00:00",
+      "lastAchievementUnlockAt": "2025-07-25T21:07:40+00:00",
+      "unlockBurstCount": 0
     },
     {
       "username": "burntreynolds444",
@@ -7620,7 +7772,10 @@
       "playtimeVisible": true,
       "gamesVisible": true,
       "achievementsPlaytimeHours": 14.8,
-      "popThresholdMetAt": "2026-06-26T07:11:08.797915+00:00"
+      "popThresholdMetAt": "2026-06-26T07:11:08.797915+00:00",
+      "firstAchievementUnlockAt": "2024-11-14T08:09:02+00:00",
+      "lastAchievementUnlockAt": "2024-12-25T20:07:46+00:00",
+      "unlockBurstCount": 3
     },
     {
       "username": "chOOkity",
@@ -7781,7 +7936,10 @@
       "playtimeVisible": true,
       "gamesVisible": true,
       "achievementsPlaytimeHours": 4.0,
-      "popThresholdMetAt": "2026-06-26T07:11:08.797935+00:00"
+      "popThresholdMetAt": "2026-06-26T07:11:08.797935+00:00",
+      "firstAchievementUnlockAt": "2025-01-28T17:59:22+00:00",
+      "lastAchievementUnlockAt": "2025-02-28T18:44:51+00:00",
+      "unlockBurstCount": 0
     },
     {
       "username": "chOOkity",
@@ -7853,7 +8011,10 @@
       "playtimeVisible": true,
       "gamesVisible": true,
       "achievementsPlaytimeHours": 12.12,
-      "popThresholdMetAt": "2026-06-26T07:11:08.797946+00:00"
+      "popThresholdMetAt": "2026-06-26T07:11:08.797946+00:00",
+      "firstAchievementUnlockAt": "2025-05-11T16:34:54+00:00",
+      "lastAchievementUnlockAt": "2025-06-02T18:08:14+00:00",
+      "unlockBurstCount": 0
     },
     {
       "username": "chOOkity",
@@ -8138,7 +8299,10 @@
       "playtimeVisible": true,
       "gamesVisible": true,
       "achievementsPlaytimeHours": 1.17,
-      "popThresholdMetAt": "2026-06-26T07:11:08.797982+00:00"
+      "popThresholdMetAt": "2026-06-26T07:11:08.797982+00:00",
+      "firstAchievementUnlockAt": "2024-12-18T18:57:19+00:00",
+      "lastAchievementUnlockAt": "2024-12-18T19:19:34+00:00",
+      "unlockBurstCount": 0
     },
     {
       "username": "chOOkity",
@@ -8299,7 +8463,10 @@
       "playtimeVisible": true,
       "gamesVisible": true,
       "achievementsPlaytimeHours": 16.97,
-      "popThresholdMetAt": "2026-06-26T07:11:08.798003+00:00"
+      "popThresholdMetAt": "2026-06-26T07:11:08.798003+00:00",
+      "firstAchievementUnlockAt": "2025-06-29T17:09:04+00:00",
+      "lastAchievementUnlockAt": "2025-08-09T20:01:55+00:00",
+      "unlockBurstCount": 0
     },
     {
       "username": "chOOkity",
@@ -8515,7 +8682,10 @@
       "playtimeVisible": true,
       "gamesVisible": true,
       "achievementsPlaytimeHours": 17.35,
-      "popThresholdMetAt": "2026-06-26T07:11:08.798046+00:00"
+      "popThresholdMetAt": "2026-06-26T07:11:08.798046+00:00",
+      "firstAchievementUnlockAt": "2025-07-27T18:06:25+00:00",
+      "lastAchievementUnlockAt": "2025-09-07T18:12:01+00:00",
+      "unlockBurstCount": 2
     },
     {
       "username": "chOOkity",
@@ -8525,15 +8695,18 @@
       "progressUrl": "https://steamcommunity.com/profiles/76561197994366772/stats/1449110/achievements/",
       "visible": true,
       "earnedAchievements": 5,
-      "totalAchievements": 48,
-      "achievementPercent": 10,
+      "totalAchievements": 58,
+      "achievementPercent": 9,
       "playtimeHours": 11.48,
       "error": null,
       "playtimeSource": "steam-web-api",
       "playtimeVisible": true,
       "gamesVisible": true,
       "achievementsPlaytimeHours": 11.48,
-      "popThresholdMetAt": "2026-06-26T07:11:08.798049+00:00"
+      "popThresholdMetAt": "2026-06-26T07:11:08.798049+00:00",
+      "firstAchievementUnlockAt": "2026-03-01T20:02:46+00:00",
+      "lastAchievementUnlockAt": "2026-03-13T11:12:33+00:00",
+      "unlockBurstCount": 0
     },
     {
       "username": "chOOkity",
@@ -8676,7 +8849,10 @@
       "playtimeVisible": true,
       "gamesVisible": true,
       "achievementsPlaytimeHours": 3.43,
-      "popThresholdMetAt": "2026-06-26T07:11:08.798066+00:00"
+      "popThresholdMetAt": "2026-06-26T07:11:08.798066+00:00",
+      "firstAchievementUnlockAt": "2025-06-15T09:59:11+00:00",
+      "lastAchievementUnlockAt": "2025-06-30T15:26:09+00:00",
+      "unlockBurstCount": 2
     },
     {
       "username": "chOOkity",
@@ -8799,7 +8975,10 @@
       "playtimeSource": "steam-web-api",
       "playtimeVisible": true,
       "gamesVisible": true,
-      "achievementsPlaytimeHours": 3.92
+      "achievementsPlaytimeHours": 3.92,
+      "firstAchievementUnlockAt": "2025-04-15T18:10:16+00:00",
+      "lastAchievementUnlockAt": "2025-04-29T17:59:34+00:00",
+      "unlockBurstCount": 2
     },
     {
       "username": "chOOkity",
@@ -8871,7 +9050,10 @@
       "playtimeVisible": true,
       "gamesVisible": true,
       "achievementsPlaytimeHours": 2.72,
-      "popThresholdMetAt": "2026-06-26T07:11:08.798086+00:00"
+      "popThresholdMetAt": "2026-06-26T07:11:08.798086+00:00",
+      "firstAchievementUnlockAt": "2025-03-01T17:15:10+00:00",
+      "lastAchievementUnlockAt": "2025-06-02T18:17:13+00:00",
+      "unlockBurstCount": 0
     },
     {
       "username": "chOOkity",
@@ -9074,7 +9256,10 @@
       "playtimeVisible": true,
       "gamesVisible": true,
       "achievementsPlaytimeHours": 12.27,
-      "popThresholdMetAt": "2026-06-26T07:11:08.798112+00:00"
+      "popThresholdMetAt": "2026-06-26T07:11:08.798112+00:00",
+      "firstAchievementUnlockAt": "2025-09-20T20:22:00+00:00",
+      "lastAchievementUnlockAt": "2025-11-01T19:47:29+00:00",
+      "unlockBurstCount": 3
     },
     {
       "username": "chOOkity",
@@ -9092,7 +9277,10 @@
       "playtimeVisible": true,
       "gamesVisible": true,
       "achievementsPlaytimeHours": 18.37,
-      "popThresholdMetAt": "2026-06-26T07:11:08.798114+00:00"
+      "popThresholdMetAt": "2026-06-26T07:11:08.798114+00:00",
+      "firstAchievementUnlockAt": "2025-08-12T19:56:29+00:00",
+      "lastAchievementUnlockAt": "2025-10-18T18:21:16+00:00",
+      "unlockBurstCount": 3
     },
     {
       "username": "chOOkity",
@@ -9110,7 +9298,10 @@
       "playtimeVisible": true,
       "gamesVisible": true,
       "achievementsPlaytimeHours": 11.07,
-      "popThresholdMetAt": "2026-06-26T07:11:08.798117+00:00"
+      "popThresholdMetAt": "2026-06-26T07:11:08.798117+00:00",
+      "firstAchievementUnlockAt": "2025-02-05T17:15:14+00:00",
+      "lastAchievementUnlockAt": "2025-09-10T18:55:10+00:00",
+      "unlockBurstCount": 2
     },
     {
       "username": "chOOkity",
@@ -9238,7 +9429,10 @@
       "playtimeVisible": true,
       "gamesVisible": true,
       "achievementsPlaytimeHours": 9.8,
-      "popThresholdMetAt": "2026-06-26T07:11:08.798134+00:00"
+      "popThresholdMetAt": "2026-06-26T07:11:08.798134+00:00",
+      "firstAchievementUnlockAt": "2024-11-08T16:24:21+00:00",
+      "lastAchievementUnlockAt": "2024-11-30T11:28:28+00:00",
+      "unlockBurstCount": 0
     },
     {
       "username": "chOOkity",
@@ -9255,7 +9449,10 @@
       "playtimeSource": "steam-web-api",
       "playtimeVisible": true,
       "gamesVisible": true,
-      "achievementsPlaytimeHours": 3.68
+      "achievementsPlaytimeHours": 3.68,
+      "firstAchievementUnlockAt": "2025-02-24T18:32:16+00:00",
+      "lastAchievementUnlockAt": "2025-02-28T19:29:01+00:00",
+      "unlockBurstCount": 0
     },
     {
       "username": "chOOkity",
@@ -9290,7 +9487,10 @@
       "playtimeVisible": true,
       "gamesVisible": true,
       "achievementsPlaytimeHours": 9.3,
-      "popThresholdMetAt": "2026-06-26T07:11:08.798139+00:00"
+      "popThresholdMetAt": "2026-06-26T07:11:08.798139+00:00",
+      "firstAchievementUnlockAt": "2025-07-19T06:08:25+00:00",
+      "lastAchievementUnlockAt": "2025-07-19T09:22:24+00:00",
+      "unlockBurstCount": 0
     },
     {
       "username": "chOOkity",
@@ -9308,7 +9508,10 @@
       "playtimeVisible": true,
       "gamesVisible": true,
       "achievementsPlaytimeHours": 38.4,
-      "popThresholdMetAt": "2026-06-26T07:11:08.798142+00:00"
+      "popThresholdMetAt": "2026-06-26T07:11:08.798142+00:00",
+      "firstAchievementUnlockAt": "2025-11-03T18:20:27+00:00",
+      "lastAchievementUnlockAt": "2026-06-22T21:00:53+00:00",
+      "unlockBurstCount": 2
     },
     {
       "username": "chOOkity",
@@ -9326,7 +9529,10 @@
       "playtimeVisible": true,
       "gamesVisible": true,
       "achievementsPlaytimeHours": 96.23,
-      "popThresholdMetAt": "2026-06-26T07:11:08.798145+00:00"
+      "popThresholdMetAt": "2026-06-26T07:11:08.798145+00:00",
+      "firstAchievementUnlockAt": "2025-11-29T10:44:09+00:00",
+      "lastAchievementUnlockAt": "2026-03-15T08:56:17+00:00",
+      "unlockBurstCount": 3
     },
     {
       "username": "chOOkity",
@@ -9361,7 +9567,10 @@
       "playtimeSource": "steam-web-api",
       "playtimeVisible": true,
       "gamesVisible": true,
-      "achievementsPlaytimeHours": 1.65
+      "achievementsPlaytimeHours": 1.65,
+      "firstAchievementUnlockAt": "2025-03-23T17:53:51+00:00",
+      "lastAchievementUnlockAt": "2025-03-23T18:40:49+00:00",
+      "unlockBurstCount": 0
     },
     {
       "username": "chOOkity",
@@ -9397,7 +9606,10 @@
       "playtimeVisible": true,
       "gamesVisible": true,
       "achievementsPlaytimeHours": 3.57,
-      "popThresholdMetAt": "2026-06-26T07:11:08.798154+00:00"
+      "popThresholdMetAt": "2026-06-26T07:11:08.798154+00:00",
+      "firstAchievementUnlockAt": "2025-12-06T07:28:32+00:00",
+      "lastAchievementUnlockAt": "2026-01-01T12:43:08+00:00",
+      "unlockBurstCount": 0
     },
     {
       "username": "chOOkity",
@@ -9453,7 +9665,10 @@
       "playtimeVisible": true,
       "gamesVisible": true,
       "achievementsPlaytimeHours": 4.92,
-      "popThresholdMetAt": "2026-06-26T07:11:08.798158+00:00"
+      "popThresholdMetAt": "2026-06-26T07:11:08.798158+00:00",
+      "firstAchievementUnlockAt": "2025-12-28T11:54:51+00:00",
+      "lastAchievementUnlockAt": "2025-12-28T13:41:08+00:00",
+      "unlockBurstCount": 2
     },
     {
       "username": "chOOkity",
@@ -9488,7 +9703,10 @@
       "playtimeVisible": true,
       "gamesVisible": true,
       "achievementsPlaytimeHours": 4.3,
-      "popThresholdMetAt": "2026-06-26T07:11:08.798162+00:00"
+      "popThresholdMetAt": "2026-06-26T07:11:08.798162+00:00",
+      "firstAchievementUnlockAt": "2025-11-03T08:46:51+00:00",
+      "lastAchievementUnlockAt": "2025-11-04T07:44:55+00:00",
+      "unlockBurstCount": 0
     },
     {
       "username": "chOOkity",
@@ -9506,7 +9724,10 @@
       "playtimeVisible": true,
       "gamesVisible": true,
       "achievementsPlaytimeHours": 1.48,
-      "popThresholdMetAt": "2026-06-26T07:11:08.798164+00:00"
+      "popThresholdMetAt": "2026-06-26T07:11:08.798164+00:00",
+      "firstAchievementUnlockAt": "2025-10-12T17:30:47+00:00",
+      "lastAchievementUnlockAt": "2026-01-21T19:14:04+00:00",
+      "unlockBurstCount": 2
     },
     {
       "username": "chOOkity",
@@ -9578,7 +9799,10 @@
       "playtimeVisible": true,
       "gamesVisible": true,
       "achievementsPlaytimeHours": 3.02,
-      "popThresholdMetAt": "2026-06-26T07:11:08.798168+00:00"
+      "popThresholdMetAt": "2026-06-26T07:11:08.798168+00:00",
+      "firstAchievementUnlockAt": "2025-12-01T07:14:59+00:00",
+      "lastAchievementUnlockAt": "2025-12-01T07:45:58+00:00",
+      "unlockBurstCount": 0
     },
     {
       "username": "chOOkity",
@@ -9617,7 +9841,10 @@
       "playtimeVisible": true,
       "gamesVisible": true,
       "achievementsPlaytimeHours": 13.08,
-      "popThresholdMetAt": "2026-06-26T07:11:08.798171+00:00"
+      "popThresholdMetAt": "2026-06-26T07:11:08.798171+00:00",
+      "firstAchievementUnlockAt": "2025-04-20T09:30:55+00:00",
+      "lastAchievementUnlockAt": "2025-05-30T20:59:04+00:00",
+      "unlockBurstCount": 2
     },
     {
       "username": "chOOkity",
@@ -9731,7 +9958,10 @@
       "playtimeVisible": true,
       "gamesVisible": true,
       "achievementsPlaytimeHours": 10.17,
-      "popThresholdMetAt": "2026-06-26T07:11:08.798178+00:00"
+      "popThresholdMetAt": "2026-06-26T07:11:08.798178+00:00",
+      "firstAchievementUnlockAt": "2024-12-21T14:46:16+00:00",
+      "lastAchievementUnlockAt": "2025-02-08T17:06:13+00:00",
+      "unlockBurstCount": 2
     },
     {
       "username": "chOOkity",
@@ -9767,7 +9997,10 @@
       "playtimeVisible": true,
       "gamesVisible": true,
       "achievementsPlaytimeHours": 14.58,
-      "popThresholdMetAt": "2026-06-26T07:11:08.798183+00:00"
+      "popThresholdMetAt": "2026-06-26T07:11:08.798183+00:00",
+      "firstAchievementUnlockAt": "2025-11-20T18:41:50+00:00",
+      "lastAchievementUnlockAt": "2025-12-01T05:45:17+00:00",
+      "unlockBurstCount": 0
     },
     {
       "username": "chOOkity",
@@ -9785,7 +10018,10 @@
       "playtimeVisible": true,
       "gamesVisible": true,
       "achievementsPlaytimeHours": 5.18,
-      "popThresholdMetAt": "2026-06-30T07:11:37.904388+00:00"
+      "popThresholdMetAt": "2026-06-30T07:11:37.904388+00:00",
+      "firstAchievementUnlockAt": "2025-11-29T20:02:35+00:00",
+      "lastAchievementUnlockAt": "2026-11-28T19:18:38+00:00",
+      "unlockBurstCount": 2
     },
     {
       "username": "chOOkity",
@@ -11207,7 +11443,10 @@
       "playtimeSource": "steam-web-api",
       "playtimeVisible": true,
       "gamesVisible": true,
-      "achievementsPlaytimeHours": 3.8
+      "achievementsPlaytimeHours": 3.8,
+      "firstAchievementUnlockAt": "2025-04-17T20:06:01+00:00",
+      "lastAchievementUnlockAt": "2025-04-17T22:47:22+00:00",
+      "unlockBurstCount": 0
     },
     {
       "username": "Drain",
@@ -11264,7 +11503,10 @@
       "playtimeVisible": true,
       "gamesVisible": true,
       "achievementsPlaytimeHours": 10.5,
-      "popThresholdMetAt": "2026-06-26T07:11:08.798351+00:00"
+      "popThresholdMetAt": "2026-06-26T07:11:08.798351+00:00",
+      "firstAchievementUnlockAt": "2025-02-17T14:55:18+00:00",
+      "lastAchievementUnlockAt": "2025-10-05T21:32:37+00:00",
+      "unlockBurstCount": 2
     },
     {
       "username": "Drain",
@@ -11282,7 +11524,10 @@
       "playtimeVisible": true,
       "gamesVisible": true,
       "popThresholdMetAt": "2026-06-26T07:11:08.798353+00:00",
-      "achievementsPlaytimeHours": 9.77
+      "achievementsPlaytimeHours": 9.77,
+      "firstAchievementUnlockAt": "2024-12-14T22:30:01+00:00",
+      "lastAchievementUnlockAt": "2025-01-01T01:11:14+00:00",
+      "unlockBurstCount": 0
     },
     {
       "username": "Drain",
@@ -11358,7 +11603,10 @@
       "playtimeVisible": true,
       "gamesVisible": true,
       "achievementsPlaytimeHours": 6.8,
-      "popThresholdMetAt": "2026-06-26T07:11:08.798362+00:00"
+      "popThresholdMetAt": "2026-06-26T07:11:08.798362+00:00",
+      "firstAchievementUnlockAt": "2024-12-06T18:54:43+00:00",
+      "lastAchievementUnlockAt": "2024-12-07T23:37:11+00:00",
+      "unlockBurstCount": 2
     },
     {
       "username": "Drain",
@@ -11463,7 +11711,10 @@
       "playtimeVisible": true,
       "gamesVisible": true,
       "achievementsPlaytimeHours": 3.17,
-      "popThresholdMetAt": "2026-06-26T07:11:08.798371+00:00"
+      "popThresholdMetAt": "2026-06-26T07:11:08.798371+00:00",
+      "firstAchievementUnlockAt": "2025-10-25T19:42:20+00:00",
+      "lastAchievementUnlockAt": "2025-10-25T22:34:24+00:00",
+      "unlockBurstCount": 3
     },
     {
       "username": "eledhrim",
@@ -12555,7 +12806,10 @@
       "playtimeVisible": true,
       "gamesVisible": true,
       "achievementsPlaytimeHours": 3.92,
-      "popThresholdMetAt": "2026-06-26T07:11:08.798507+00:00"
+      "popThresholdMetAt": "2026-06-26T07:11:08.798507+00:00",
+      "firstAchievementUnlockAt": "2025-02-27T20:31:39+00:00",
+      "lastAchievementUnlockAt": "2025-02-28T23:18:34+00:00",
+      "unlockBurstCount": 0
     },
     {
       "username": "eledhrim",
@@ -12608,7 +12862,10 @@
       "playtimeSource": "steam-web-api",
       "playtimeVisible": true,
       "gamesVisible": true,
-      "achievementsPlaytimeHours": 1.1
+      "achievementsPlaytimeHours": 1.1,
+      "firstAchievementUnlockAt": "2025-02-28T20:45:03+00:00",
+      "lastAchievementUnlockAt": "2025-02-28T21:32:26+00:00",
+      "unlockBurstCount": 0
     },
     {
       "username": "eledhrim",
@@ -12626,7 +12883,10 @@
       "playtimeVisible": true,
       "gamesVisible": true,
       "achievementsPlaytimeHours": 3.28,
-      "popThresholdMetAt": "2026-06-26T07:11:08.798516+00:00"
+      "popThresholdMetAt": "2026-06-26T07:11:08.798516+00:00",
+      "firstAchievementUnlockAt": "2025-10-26T20:00:38+00:00",
+      "lastAchievementUnlockAt": "2025-10-26T20:42:06+00:00",
+      "unlockBurstCount": 0
     },
     {
       "username": "eledhrim",
@@ -12662,7 +12922,10 @@
       "playtimeVisible": true,
       "gamesVisible": true,
       "achievementsPlaytimeHours": 2.8,
-      "popThresholdMetAt": "2026-06-26T07:11:08.798521+00:00"
+      "popThresholdMetAt": "2026-06-26T07:11:08.798521+00:00",
+      "firstAchievementUnlockAt": "2025-03-30T17:18:19+00:00",
+      "lastAchievementUnlockAt": "2025-03-31T20:15:45+00:00",
+      "unlockBurstCount": 2
     },
     {
       "username": "eledhrim",
@@ -12785,7 +13048,10 @@
       "playtimeSource": "steam-web-api",
       "playtimeVisible": true,
       "gamesVisible": true,
-      "achievementsPlaytimeHours": 5.73
+      "achievementsPlaytimeHours": 5.73,
+      "firstAchievementUnlockAt": "2025-07-30T16:47:16+00:00",
+      "lastAchievementUnlockAt": "2025-07-30T18:56:10+00:00",
+      "unlockBurstCount": 0
     },
     {
       "username": "eledhrim",
@@ -12803,7 +13069,10 @@
       "playtimeVisible": true,
       "gamesVisible": true,
       "achievementsPlaytimeHours": 4.77,
-      "popThresholdMetAt": "2026-06-26T07:11:08.798535+00:00"
+      "popThresholdMetAt": "2026-06-26T07:11:08.798535+00:00",
+      "firstAchievementUnlockAt": "2025-12-31T12:13:02+00:00",
+      "lastAchievementUnlockAt": "2025-12-31T13:19:01+00:00",
+      "unlockBurstCount": 0
     },
     {
       "username": "Ernesttico",
@@ -12875,7 +13144,10 @@
       "playtimeVisible": true,
       "gamesVisible": true,
       "achievementsPlaytimeHours": 3.73,
-      "popThresholdMetAt": "2026-06-26T07:11:08.798546+00:00"
+      "popThresholdMetAt": "2026-06-26T07:11:08.798546+00:00",
+      "firstAchievementUnlockAt": "2024-11-29T16:33:12+00:00",
+      "lastAchievementUnlockAt": "2024-11-29T18:08:19+00:00",
+      "unlockBurstCount": 2
     },
     {
       "username": "Ernesttico",
@@ -13054,7 +13326,10 @@
       "playtimeVisible": true,
       "gamesVisible": true,
       "achievementsPlaytimeHours": 5.18,
-      "popThresholdMetAt": "2026-06-26T07:11:08.798566+00:00"
+      "popThresholdMetAt": "2026-06-26T07:11:08.798566+00:00",
+      "firstAchievementUnlockAt": "2025-11-16T10:27:04+00:00",
+      "lastAchievementUnlockAt": "2025-11-16T14:54:14+00:00",
+      "unlockBurstCount": 3
     },
     {
       "username": "Ernesttico",
@@ -13716,7 +13991,10 @@
       "playtimeVisible": true,
       "gamesVisible": true,
       "achievementsPlaytimeHours": 4.33,
-      "popThresholdMetAt": "2026-06-26T07:11:08.798649+00:00"
+      "popThresholdMetAt": "2026-06-26T07:11:08.798649+00:00",
+      "firstAchievementUnlockAt": "2025-11-18T17:33:46+00:00",
+      "lastAchievementUnlockAt": "2025-11-18T19:18:16+00:00",
+      "unlockBurstCount": 0
     },
     {
       "username": "Ernesttico",
@@ -13894,7 +14172,10 @@
       "playtimeVisible": true,
       "gamesVisible": true,
       "achievementsPlaytimeHours": 10.58,
-      "popThresholdMetAt": "2026-06-26T07:11:08.798671+00:00"
+      "popThresholdMetAt": "2026-06-26T07:11:08.798671+00:00",
+      "firstAchievementUnlockAt": "2025-03-02T16:08:20+00:00",
+      "lastAchievementUnlockAt": "2025-03-07T18:56:09+00:00",
+      "unlockBurstCount": 0
     },
     {
       "username": "Ernesttico",
@@ -13984,7 +14265,10 @@
       "playtimeVisible": true,
       "gamesVisible": true,
       "achievementsPlaytimeHours": 4.82,
-      "popThresholdMetAt": "2026-06-26T07:11:08.798684+00:00"
+      "popThresholdMetAt": "2026-06-26T07:11:08.798684+00:00",
+      "firstAchievementUnlockAt": "2025-08-23T18:04:00+00:00",
+      "lastAchievementUnlockAt": "2025-08-23T20:48:09+00:00",
+      "unlockBurstCount": 0
     },
     {
       "username": "Ernesttico",
@@ -14073,7 +14357,10 @@
       "playtimeSource": "steam-web-api",
       "playtimeVisible": true,
       "gamesVisible": true,
-      "achievementsPlaytimeHours": 2.97
+      "achievementsPlaytimeHours": 2.97,
+      "firstAchievementUnlockAt": "2025-11-13T22:06:41+00:00",
+      "lastAchievementUnlockAt": "2025-11-13T23:26:26+00:00",
+      "unlockBurstCount": 2
     },
     {
       "username": "Ernesttico",
@@ -14201,7 +14488,10 @@
       "playtimeVisible": true,
       "gamesVisible": true,
       "achievementsPlaytimeHours": 7.28,
-      "popThresholdMetAt": "2026-06-26T07:11:08.798707+00:00"
+      "popThresholdMetAt": "2026-06-26T07:11:08.798707+00:00",
+      "firstAchievementUnlockAt": "2025-11-23T22:59:31+00:00",
+      "lastAchievementUnlockAt": "2025-11-24T21:41:04+00:00",
+      "unlockBurstCount": 2
     },
     {
       "username": "Ernesttico",
@@ -14312,7 +14602,10 @@
       "playtimeVisible": true,
       "gamesVisible": true,
       "achievementsPlaytimeHours": 7.03,
-      "popThresholdMetAt": "2026-06-26T07:11:08.798721+00:00"
+      "popThresholdMetAt": "2026-06-26T07:11:08.798721+00:00",
+      "firstAchievementUnlockAt": "2025-03-27T21:00:29+00:00",
+      "lastAchievementUnlockAt": "2025-03-28T14:38:55+00:00",
+      "unlockBurstCount": 2
     },
     {
       "username": "Ernesttico",
@@ -14322,15 +14615,18 @@
       "progressUrl": "https://steamcommunity.com/profiles/76561197978644420/stats/1601570/achievements/",
       "visible": true,
       "earnedAchievements": 7,
-      "totalAchievements": 56,
-      "achievementPercent": 12,
+      "totalAchievements": 63,
+      "achievementPercent": 11,
       "playtimeHours": 5.05,
       "error": null,
       "playtimeSource": "steam-web-api",
       "playtimeVisible": true,
       "gamesVisible": true,
       "achievementsPlaytimeHours": 5.05,
-      "popThresholdMetAt": "2026-06-26T07:11:08.798723+00:00"
+      "popThresholdMetAt": "2026-06-26T07:11:08.798723+00:00",
+      "firstAchievementUnlockAt": "2025-11-21T21:40:29+00:00",
+      "lastAchievementUnlockAt": "2025-11-22T02:12:59+00:00",
+      "unlockBurstCount": 0
     },
     {
       "username": "Ernesttico",
@@ -14456,7 +14752,10 @@
       "playtimeVisible": true,
       "gamesVisible": true,
       "achievementsPlaytimeHours": 2.97,
-      "popThresholdMetAt": "2026-06-26T07:11:08.798734+00:00"
+      "popThresholdMetAt": "2026-06-26T07:11:08.798734+00:00",
+      "firstAchievementUnlockAt": "2025-03-02T12:16:29+00:00",
+      "lastAchievementUnlockAt": "2025-03-02T15:50:19+00:00",
+      "unlockBurstCount": 2
     },
     {
       "username": "Ernesttico",
@@ -14510,7 +14809,10 @@
       "playtimeVisible": true,
       "gamesVisible": true,
       "achievementsPlaytimeHours": 3.1,
-      "popThresholdMetAt": "2026-06-26T07:11:08.798742+00:00"
+      "popThresholdMetAt": "2026-06-26T07:11:08.798742+00:00",
+      "firstAchievementUnlockAt": "2025-11-20T18:35:27+00:00",
+      "lastAchievementUnlockAt": "2025-11-20T21:16:58+00:00",
+      "unlockBurstCount": 0
     },
     {
       "username": "Ernesttico",
@@ -14545,7 +14847,10 @@
       "playtimeVisible": true,
       "gamesVisible": true,
       "achievementsPlaytimeHours": 6.32,
-      "popThresholdMetAt": "2026-06-26T07:11:08.798745+00:00"
+      "popThresholdMetAt": "2026-06-26T07:11:08.798745+00:00",
+      "firstAchievementUnlockAt": "2025-06-21T16:26:23+00:00",
+      "lastAchievementUnlockAt": "2025-06-21T23:46:58+00:00",
+      "unlockBurstCount": 2
     },
     {
       "username": "Ernesttico",
@@ -14743,7 +15048,10 @@
       "playtimeVisible": true,
       "gamesVisible": true,
       "achievementsPlaytimeHours": 11.12,
-      "popThresholdMetAt": "2026-06-26T07:11:08.798762+00:00"
+      "popThresholdMetAt": "2026-06-26T07:11:08.798762+00:00",
+      "firstAchievementUnlockAt": "2025-06-22T11:16:57+00:00",
+      "lastAchievementUnlockAt": "2025-06-22T23:00:35+00:00",
+      "unlockBurstCount": 0
     },
     {
       "username": "Ernesttico",
@@ -14847,7 +15155,10 @@
       "playtimeSource": "steam-web-api",
       "playtimeVisible": true,
       "gamesVisible": true,
-      "achievementsPlaytimeHours": 7.98
+      "achievementsPlaytimeHours": 7.98,
+      "firstAchievementUnlockAt": "2025-11-09T18:46:33+00:00",
+      "lastAchievementUnlockAt": "2025-11-09T23:41:50+00:00",
+      "unlockBurstCount": 2
     },
     {
       "username": "Ernesttico",
@@ -14961,7 +15272,10 @@
       "playtimeVisible": true,
       "gamesVisible": true,
       "achievementsPlaytimeHours": 2.2,
-      "popThresholdMetAt": "2026-06-30T07:11:37.904511+00:00"
+      "popThresholdMetAt": "2026-06-30T07:11:37.904511+00:00",
+      "firstAchievementUnlockAt": "2026-02-01T18:01:28+00:00",
+      "lastAchievementUnlockAt": "2026-02-01T18:47:04+00:00",
+      "unlockBurstCount": 0
     },
     {
       "username": "Ernesttico",
@@ -15831,7 +16145,10 @@
       "playtimeVisible": true,
       "gamesVisible": true,
       "achievementsPlaytimeHours": 6.95,
-      "popThresholdMetAt": "2026-06-26T07:11:08.798846+00:00"
+      "popThresholdMetAt": "2026-06-26T07:11:08.798846+00:00",
+      "firstAchievementUnlockAt": "2024-08-04T22:54:40+00:00",
+      "lastAchievementUnlockAt": "2024-10-23T18:00:30+00:00",
+      "unlockBurstCount": 2
     },
     {
       "username": "Horseflesh",
@@ -16499,14 +16816,17 @@
       "progressUrl": "https://steamcommunity.com/profiles/76561197971221929/stats/1203620/achievements/",
       "visible": true,
       "earnedAchievements": 11,
-      "totalAchievements": 52,
-      "achievementPercent": 21,
+      "totalAchievements": 58,
+      "achievementPercent": 19,
       "playtimeHours": 10.97,
       "error": null,
       "playtimeSource": "steam-web-api",
       "playtimeVisible": true,
       "gamesVisible": true,
-      "achievementsPlaytimeHours": 10.97
+      "achievementsPlaytimeHours": 10.97,
+      "firstAchievementUnlockAt": "2024-08-28T21:57:55+00:00",
+      "lastAchievementUnlockAt": "2024-11-16T18:17:00+00:00",
+      "unlockBurstCount": 3
     },
     {
       "username": "Horseflesh",
@@ -16704,7 +17024,10 @@
       "playtimeVisible": true,
       "gamesVisible": true,
       "achievementsPlaytimeHours": 1.83,
-      "popThresholdMetAt": "2026-06-26T07:11:08.798941+00:00"
+      "popThresholdMetAt": "2026-06-26T07:11:08.798941+00:00",
+      "firstAchievementUnlockAt": "2025-12-20T16:39:56+00:00",
+      "lastAchievementUnlockAt": "2025-12-20T17:40:08+00:00",
+      "unlockBurstCount": 0
     },
     {
       "username": "Horseflesh",
@@ -17048,7 +17371,10 @@
       "playtimeVisible": true,
       "gamesVisible": true,
       "achievementsPlaytimeHours": 3.53,
-      "popThresholdMetAt": "2026-06-26T07:11:08.798975+00:00"
+      "popThresholdMetAt": "2026-06-26T07:11:08.798975+00:00",
+      "firstAchievementUnlockAt": "2024-08-20T22:29:39+00:00",
+      "lastAchievementUnlockAt": "2024-11-20T00:00:44+00:00",
+      "unlockBurstCount": 2
     },
     {
       "username": "Horseflesh",
@@ -17154,7 +17480,10 @@
       "playtimeVisible": true,
       "gamesVisible": true,
       "achievementsPlaytimeHours": 6.97,
-      "popThresholdMetAt": "2026-06-26T07:11:08.798984+00:00"
+      "popThresholdMetAt": "2026-06-26T07:11:08.798984+00:00",
+      "firstAchievementUnlockAt": "2025-08-20T22:46:35+00:00",
+      "lastAchievementUnlockAt": "2025-08-24T23:31:08+00:00",
+      "unlockBurstCount": 2
     },
     {
       "username": "Horseflesh",
@@ -17463,7 +17792,10 @@
       "playtimeVisible": true,
       "gamesVisible": true,
       "achievementsPlaytimeHours": 1.7,
-      "popThresholdMetAt": "2026-06-26T07:11:08.799016+00:00"
+      "popThresholdMetAt": "2026-06-26T07:11:08.799016+00:00",
+      "firstAchievementUnlockAt": "2024-10-01T23:23:51+00:00",
+      "lastAchievementUnlockAt": "2025-01-17T23:16:11+00:00",
+      "unlockBurstCount": 0
     },
     {
       "username": "Horseflesh",
@@ -17481,7 +17813,10 @@
       "playtimeVisible": true,
       "gamesVisible": true,
       "achievementsPlaytimeHours": 21.93,
-      "popThresholdMetAt": "2026-06-26T07:11:08.799019+00:00"
+      "popThresholdMetAt": "2026-06-26T07:11:08.799019+00:00",
+      "firstAchievementUnlockAt": "2025-02-09T01:41:40+00:00",
+      "lastAchievementUnlockAt": "2025-03-14T00:18:16+00:00",
+      "unlockBurstCount": 2
     },
     {
       "username": "Horseflesh",
@@ -17538,7 +17873,10 @@
       "playtimeVisible": true,
       "gamesVisible": true,
       "achievementsPlaytimeHours": 16.97,
-      "popThresholdMetAt": "2026-06-26T07:11:08.799026+00:00"
+      "popThresholdMetAt": "2026-06-26T07:11:08.799026+00:00",
+      "firstAchievementUnlockAt": "2024-10-13T18:37:50+00:00",
+      "lastAchievementUnlockAt": "2025-01-26T19:43:25+00:00",
+      "unlockBurstCount": 2
     },
     {
       "username": "Horseflesh",
@@ -17556,7 +17894,10 @@
       "playtimeVisible": true,
       "gamesVisible": true,
       "achievementsPlaytimeHours": 2.2,
-      "popThresholdMetAt": "2026-06-26T07:11:08.799029+00:00"
+      "popThresholdMetAt": "2026-06-26T07:11:08.799029+00:00",
+      "firstAchievementUnlockAt": "2025-02-23T17:48:50+00:00",
+      "lastAchievementUnlockAt": "2025-02-24T00:57:37+00:00",
+      "unlockBurstCount": 2
     },
     {
       "username": "Horseflesh",
@@ -17720,7 +18061,10 @@
       "playtimeVisible": true,
       "gamesVisible": true,
       "achievementsPlaytimeHours": 14.43,
-      "popThresholdMetAt": "2026-06-26T07:11:08.799058+00:00"
+      "popThresholdMetAt": "2026-06-26T07:11:08.799058+00:00",
+      "firstAchievementUnlockAt": "2025-09-24T14:22:29+00:00",
+      "lastAchievementUnlockAt": "2025-09-24T18:21:18+00:00",
+      "unlockBurstCount": 0
     },
     {
       "username": "Horseflesh",
@@ -17756,7 +18100,10 @@
       "playtimeVisible": true,
       "gamesVisible": true,
       "achievementsPlaytimeHours": 10.57,
-      "popThresholdMetAt": "2026-06-26T07:11:08.799061+00:00"
+      "popThresholdMetAt": "2026-06-26T07:11:08.799061+00:00",
+      "firstAchievementUnlockAt": "2025-04-09T22:40:34+00:00",
+      "lastAchievementUnlockAt": "2025-04-20T19:22:52+00:00",
+      "unlockBurstCount": 0
     },
     {
       "username": "Horseflesh",
@@ -17774,7 +18121,10 @@
       "playtimeVisible": true,
       "gamesVisible": true,
       "achievementsPlaytimeHours": 5.03,
-      "popThresholdMetAt": "2026-06-26T07:11:08.799063+00:00"
+      "popThresholdMetAt": "2026-06-26T07:11:08.799063+00:00",
+      "firstAchievementUnlockAt": "2025-07-13T16:06:12+00:00",
+      "lastAchievementUnlockAt": "2025-11-30T14:43:17+00:00",
+      "unlockBurstCount": 2
     },
     {
       "username": "Horseflesh",
@@ -17950,7 +18300,10 @@
       "playtimeVisible": true,
       "gamesVisible": true,
       "achievementsPlaytimeHours": 5.32,
-      "popThresholdMetAt": "2026-06-26T07:11:08.799076+00:00"
+      "popThresholdMetAt": "2026-06-26T07:11:08.799076+00:00",
+      "firstAchievementUnlockAt": "2025-08-30T16:02:57+00:00",
+      "lastAchievementUnlockAt": "2025-08-31T16:36:53+00:00",
+      "unlockBurstCount": 0
     },
     {
       "username": "Horseflesh",
@@ -18002,7 +18355,10 @@
       "playtimeVisible": true,
       "gamesVisible": true,
       "achievementsPlaytimeHours": 7.58,
-      "popThresholdMetAt": "2026-06-26T07:11:08.799079+00:00"
+      "popThresholdMetAt": "2026-06-26T07:11:08.799079+00:00",
+      "firstAchievementUnlockAt": "2025-07-05T17:25:36+00:00",
+      "lastAchievementUnlockAt": "2025-10-26T17:47:08+00:00",
+      "unlockBurstCount": 0
     },
     {
       "username": "Horseflesh",
@@ -18020,7 +18376,10 @@
       "playtimeVisible": true,
       "gamesVisible": true,
       "achievementsPlaytimeHours": 2.48,
-      "popThresholdMetAt": "2026-06-30T07:11:37.904606+00:00"
+      "popThresholdMetAt": "2026-06-30T07:11:37.904606+00:00",
+      "firstAchievementUnlockAt": "2025-08-05T18:58:36+00:00",
+      "lastAchievementUnlockAt": "2025-12-17T17:04:45+00:00",
+      "unlockBurstCount": 0
     },
     {
       "username": "Horseflesh",
@@ -23443,7 +23802,10 @@
           "title": "Grand Theft Auto: Vice City – The Definitive Edition"
         }
       ],
-      "achievementsPlaytimeHours": 17.3
+      "achievementsPlaytimeHours": 17.3,
+      "firstAchievementUnlockAt": "2025-08-30T12:09:03+00:00",
+      "lastAchievementUnlockAt": "2025-09-06T08:27:37+00:00",
+      "unlockBurstCount": 3
     },
     {
       "username": "Krlesnik",
@@ -23856,7 +24218,10 @@
       "playtimeVisible": true,
       "gamesVisible": true,
       "achievementsPlaytimeHours": 13.77,
-      "popThresholdMetAt": "2026-06-26T07:11:08.799720+00:00"
+      "popThresholdMetAt": "2026-06-26T07:11:08.799720+00:00",
+      "firstAchievementUnlockAt": "2025-08-21T16:54:26+00:00",
+      "lastAchievementUnlockAt": "2025-08-23T16:48:54+00:00",
+      "unlockBurstCount": 2
     },
     {
       "username": "Krlesnik",
@@ -24179,7 +24544,10 @@
       "playtimeVisible": true,
       "gamesVisible": true,
       "achievementsPlaytimeHours": 29.52,
-      "popThresholdMetAt": "2026-06-26T07:11:08.799762+00:00"
+      "popThresholdMetAt": "2026-06-26T07:11:08.799762+00:00",
+      "firstAchievementUnlockAt": "2024-08-05T18:43:02+00:00",
+      "lastAchievementUnlockAt": "2024-08-13T06:21:05+00:00",
+      "unlockBurstCount": 0
     },
     {
       "username": "Krlesnik",
@@ -24305,7 +24673,10 @@
       "playtimeVisible": true,
       "gamesVisible": true,
       "achievementsPlaytimeHours": 4.8,
-      "popThresholdMetAt": "2026-06-26T07:11:08.799778+00:00"
+      "popThresholdMetAt": "2026-06-26T07:11:08.799778+00:00",
+      "firstAchievementUnlockAt": "2025-07-12T08:10:24+00:00",
+      "lastAchievementUnlockAt": "2025-07-13T07:12:09+00:00",
+      "unlockBurstCount": 0
     },
     {
       "username": "Krlesnik",
@@ -24663,7 +25034,10 @@
       "playtimeVisible": true,
       "gamesVisible": true,
       "achievementsPlaytimeHours": 6.93,
-      "popThresholdMetAt": "2026-06-26T07:11:08.799822+00:00"
+      "popThresholdMetAt": "2026-06-26T07:11:08.799822+00:00",
+      "firstAchievementUnlockAt": "2025-08-04T18:22:09+00:00",
+      "lastAchievementUnlockAt": "2025-08-19T18:39:18+00:00",
+      "unlockBurstCount": 0
     },
     {
       "username": "Krlesnik",
@@ -24936,7 +25310,10 @@
       "playtimeVisible": true,
       "gamesVisible": true,
       "achievementsPlaytimeHours": 92.55,
-      "popThresholdMetAt": "2026-06-26T07:11:08.799856+00:00"
+      "popThresholdMetAt": "2026-06-26T07:11:08.799856+00:00",
+      "firstAchievementUnlockAt": "2025-11-20T12:18:28+00:00",
+      "lastAchievementUnlockAt": "2026-07-28T08:04:53+00:00",
+      "unlockBurstCount": 2
     },
     {
       "username": "Krlesnik",
@@ -25006,7 +25383,10 @@
       "playtimeVisible": true,
       "gamesVisible": true,
       "achievementsPlaytimeHours": 8.03,
-      "popThresholdMetAt": "2026-06-26T07:11:08.799863+00:00"
+      "popThresholdMetAt": "2026-06-26T07:11:08.799863+00:00",
+      "firstAchievementUnlockAt": "2025-09-07T14:37:30+00:00",
+      "lastAchievementUnlockAt": "2025-09-08T18:46:15+00:00",
+      "unlockBurstCount": 0
     },
     {
       "username": "Krlesnik",
@@ -25061,7 +25441,10 @@
       "playtimeVisible": true,
       "gamesVisible": true,
       "achievementsPlaytimeHours": 38.38,
-      "popThresholdMetAt": "2026-06-26T07:11:08.799865+00:00"
+      "popThresholdMetAt": "2026-06-26T07:11:08.799865+00:00",
+      "firstAchievementUnlockAt": "2024-12-24T13:28:58+00:00",
+      "lastAchievementUnlockAt": "2025-01-01T12:30:00+00:00",
+      "unlockBurstCount": 2
     },
     {
       "username": "Krlesnik",
@@ -25114,7 +25497,10 @@
       "playtimeVisible": true,
       "gamesVisible": true,
       "achievementsPlaytimeHours": 21.28,
-      "popThresholdMetAt": "2026-06-26T07:11:08.799871+00:00"
+      "popThresholdMetAt": "2026-06-26T07:11:08.799871+00:00",
+      "firstAchievementUnlockAt": "2025-07-19T07:28:07+00:00",
+      "lastAchievementUnlockAt": "2025-07-26T10:44:38+00:00",
+      "unlockBurstCount": 2
     },
     {
       "username": "Krlesnik",
@@ -25150,7 +25536,10 @@
       "playtimeVisible": true,
       "gamesVisible": true,
       "achievementsPlaytimeHours": 19.42,
-      "popThresholdMetAt": "2026-06-28T07:15:19.536336+00:00"
+      "popThresholdMetAt": "2026-06-28T07:15:19.536336+00:00",
+      "firstAchievementUnlockAt": "2025-07-24T17:35:11+00:00",
+      "lastAchievementUnlockAt": "2025-08-03T07:28:20+00:00",
+      "unlockBurstCount": 0
     },
     {
       "username": "Krlesnik",
@@ -25168,7 +25557,10 @@
       "playtimeVisible": true,
       "gamesVisible": true,
       "achievementsPlaytimeHours": 46.7,
-      "popThresholdMetAt": "2026-06-26T07:11:08.799877+00:00"
+      "popThresholdMetAt": "2026-06-26T07:11:08.799877+00:00",
+      "firstAchievementUnlockAt": "2025-02-28T21:24:12+00:00",
+      "lastAchievementUnlockAt": "2025-03-16T11:51:15+00:00",
+      "unlockBurstCount": 2
     },
     {
       "username": "Krlesnik",
@@ -25245,7 +25637,10 @@
       "playtimeVisible": true,
       "gamesVisible": true,
       "achievementsPlaytimeHours": 12.77,
-      "popThresholdMetAt": "2026-06-26T07:11:08.799884+00:00"
+      "popThresholdMetAt": "2026-06-26T07:11:08.799884+00:00",
+      "firstAchievementUnlockAt": "2025-07-27T10:46:54+00:00",
+      "lastAchievementUnlockAt": "2025-08-24T13:26:02+00:00",
+      "unlockBurstCount": 2
     },
     {
       "username": "Krlesnik",
@@ -25263,7 +25658,10 @@
       "playtimeVisible": true,
       "gamesVisible": true,
       "achievementsPlaytimeHours": 31.95,
-      "popThresholdMetAt": "2026-06-26T07:11:08.799887+00:00"
+      "popThresholdMetAt": "2026-06-26T07:11:08.799887+00:00",
+      "firstAchievementUnlockAt": "2024-12-14T15:03:02+00:00",
+      "lastAchievementUnlockAt": "2024-12-23T17:03:03+00:00",
+      "unlockBurstCount": 2
     },
     {
       "username": "leniu",
@@ -26819,7 +27217,10 @@
       "playtimeVisible": true,
       "gamesVisible": true,
       "achievementsPlaytimeHours": 50.53,
-      "popThresholdMetAt": "2026-06-26T07:11:08.800096+00:00"
+      "popThresholdMetAt": "2026-06-26T07:11:08.800096+00:00",
+      "firstAchievementUnlockAt": "2025-08-05T18:36:40+00:00",
+      "lastAchievementUnlockAt": "2025-08-19T16:32:31+00:00",
+      "unlockBurstCount": 2
     },
     {
       "username": "leniu",
@@ -26909,7 +27310,10 @@
       "playtimeVisible": true,
       "gamesVisible": true,
       "achievementsPlaytimeHours": 5.72,
-      "popThresholdMetAt": "2026-06-26T07:11:08.800108+00:00"
+      "popThresholdMetAt": "2026-06-26T07:11:08.800108+00:00",
+      "firstAchievementUnlockAt": "2025-10-12T08:54:55+00:00",
+      "lastAchievementUnlockAt": "2025-10-12T15:52:05+00:00",
+      "unlockBurstCount": 2
     },
     {
       "username": "leniu",
@@ -26927,7 +27331,10 @@
       "playtimeVisible": true,
       "gamesVisible": true,
       "achievementsPlaytimeHours": 32.83,
-      "popThresholdMetAt": "2026-06-26T07:11:08.800111+00:00"
+      "popThresholdMetAt": "2026-06-26T07:11:08.800111+00:00",
+      "firstAchievementUnlockAt": "2024-12-20T22:05:11+00:00",
+      "lastAchievementUnlockAt": "2025-03-15T19:33:33+00:00",
+      "unlockBurstCount": 3
     },
     {
       "username": "leniu",
@@ -26999,7 +27406,10 @@
       "playtimeVisible": true,
       "gamesVisible": true,
       "achievementsPlaytimeHours": 31.17,
-      "popThresholdMetAt": "2026-06-26T07:11:08.800120+00:00"
+      "popThresholdMetAt": "2026-06-26T07:11:08.800120+00:00",
+      "firstAchievementUnlockAt": "2025-09-04T18:36:48+00:00",
+      "lastAchievementUnlockAt": "2025-12-20T22:53:26+00:00",
+      "unlockBurstCount": 0
     },
     {
       "username": "leniu",
@@ -27159,7 +27569,10 @@
       "playtimeVisible": true,
       "gamesVisible": true,
       "achievementsPlaytimeHours": 105.97,
-      "popThresholdMetAt": "2026-06-26T07:11:08.800141+00:00"
+      "popThresholdMetAt": "2026-06-26T07:11:08.800141+00:00",
+      "firstAchievementUnlockAt": "2025-04-22T18:01:08+00:00",
+      "lastAchievementUnlockAt": "2025-05-21T22:10:46+00:00",
+      "unlockBurstCount": 2
     },
     {
       "username": "leniu",
@@ -27249,7 +27662,10 @@
       "playtimeVisible": true,
       "gamesVisible": true,
       "achievementsPlaytimeHours": 81.15,
-      "popThresholdMetAt": "2026-06-26T07:11:08.800151+00:00"
+      "popThresholdMetAt": "2026-06-26T07:11:08.800151+00:00",
+      "firstAchievementUnlockAt": "2024-12-26T21:12:42+00:00",
+      "lastAchievementUnlockAt": "2025-01-26T14:27:47+00:00",
+      "unlockBurstCount": 2
     },
     {
       "username": "leniu",
@@ -27259,15 +27675,18 @@
       "progressUrl": "https://steamcommunity.com/profiles/76561198092676316/stats/1876590/achievements/",
       "visible": true,
       "earnedAchievements": 26,
-      "totalAchievements": 31,
-      "achievementPercent": 84,
+      "totalAchievements": 33,
+      "achievementPercent": 79,
       "playtimeHours": 5.12,
       "error": null,
       "playtimeSource": "steam-web-api",
       "playtimeVisible": true,
       "gamesVisible": true,
       "achievementsPlaytimeHours": 5.12,
-      "popThresholdMetAt": "2026-06-26T07:11:08.800154+00:00"
+      "popThresholdMetAt": "2026-06-26T07:11:08.800154+00:00",
+      "firstAchievementUnlockAt": "2025-07-30T15:53:16+00:00",
+      "lastAchievementUnlockAt": "2025-08-02T12:27:49+00:00",
+      "unlockBurstCount": 2
     },
     {
       "username": "leniu",
@@ -27321,7 +27740,10 @@
       "playtimeVisible": true,
       "gamesVisible": true,
       "achievementsPlaytimeHours": 32.13,
-      "popThresholdMetAt": "2026-06-26T07:11:08.800161+00:00"
+      "popThresholdMetAt": "2026-06-26T07:11:08.800161+00:00",
+      "firstAchievementUnlockAt": "2025-09-27T11:45:15+00:00",
+      "lastAchievementUnlockAt": "2026-02-18T00:54:53+00:00",
+      "unlockBurstCount": 3
     },
     {
       "username": "leniu",
@@ -27357,7 +27779,10 @@
       "playtimeVisible": true,
       "gamesVisible": true,
       "achievementsPlaytimeHours": 66.55,
-      "popThresholdMetAt": "2026-07-09T20:00:17.924079+00:00"
+      "popThresholdMetAt": "2026-07-09T20:00:17.924079+00:00",
+      "firstAchievementUnlockAt": "2025-07-20T11:17:31+00:00",
+      "lastAchievementUnlockAt": "2025-08-28T18:35:58+00:00",
+      "unlockBurstCount": 3
     },
     {
       "username": "leniu",
@@ -27375,7 +27800,10 @@
       "playtimeVisible": true,
       "gamesVisible": true,
       "achievementsPlaytimeHours": 11.88,
-      "popThresholdMetAt": "2026-06-26T07:11:08.800167+00:00"
+      "popThresholdMetAt": "2026-06-26T07:11:08.800167+00:00",
+      "firstAchievementUnlockAt": "2025-11-28T22:32:17+00:00",
+      "lastAchievementUnlockAt": "2025-12-04T21:25:25+00:00",
+      "unlockBurstCount": 2
     },
     {
       "username": "leniu",
@@ -27393,7 +27821,10 @@
       "playtimeVisible": true,
       "gamesVisible": true,
       "achievementsPlaytimeHours": 7.37,
-      "popThresholdMetAt": "2026-06-26T07:11:08.800170+00:00"
+      "popThresholdMetAt": "2026-06-26T07:11:08.800170+00:00",
+      "firstAchievementUnlockAt": "2025-02-15T19:18:25+00:00",
+      "lastAchievementUnlockAt": "2025-02-19T12:39:29+00:00",
+      "unlockBurstCount": 2
     },
     {
       "username": "leniu",
@@ -27546,15 +27977,18 @@
       "progressUrl": "https://steamcommunity.com/profiles/76561198092676316/stats/2185060/achievements/",
       "visible": true,
       "earnedAchievements": 11,
-      "totalAchievements": 49,
-      "achievementPercent": 22,
+      "totalAchievements": 54,
+      "achievementPercent": 20,
       "playtimeHours": 18.62,
       "error": null,
       "playtimeSource": "steam-web-api",
       "playtimeVisible": true,
       "gamesVisible": true,
       "achievementsPlaytimeHours": 18.62,
-      "popThresholdMetAt": "2026-06-26T07:11:08.800187+00:00"
+      "popThresholdMetAt": "2026-06-26T07:11:08.800187+00:00",
+      "firstAchievementUnlockAt": "2025-03-30T22:07:34+00:00",
+      "lastAchievementUnlockAt": "2025-04-02T12:53:36+00:00",
+      "unlockBurstCount": 0
     },
     {
       "username": "leniu",
@@ -27683,7 +28117,10 @@
       "playtimeVisible": true,
       "gamesVisible": true,
       "achievementsPlaytimeHours": 12.32,
-      "popThresholdMetAt": "2026-06-26T07:11:08.800199+00:00"
+      "popThresholdMetAt": "2026-06-26T07:11:08.800199+00:00",
+      "firstAchievementUnlockAt": "2025-12-14T14:23:20+00:00",
+      "lastAchievementUnlockAt": "2025-12-17T18:08:00+00:00",
+      "unlockBurstCount": 2
     },
     {
       "username": "leniu",
@@ -27701,7 +28138,10 @@
       "playtimeVisible": true,
       "gamesVisible": true,
       "achievementsPlaytimeHours": 15.73,
-      "popThresholdMetAt": "2026-06-26T07:11:08.800201+00:00"
+      "popThresholdMetAt": "2026-06-26T07:11:08.800201+00:00",
+      "firstAchievementUnlockAt": "2024-11-18T20:57:59+00:00",
+      "lastAchievementUnlockAt": "2025-08-12T19:49:58+00:00",
+      "unlockBurstCount": 2
     },
     {
       "username": "leniu",
@@ -27719,7 +28159,10 @@
       "playtimeVisible": true,
       "gamesVisible": true,
       "achievementsPlaytimeHours": 31.25,
-      "popThresholdMetAt": "2026-06-26T07:11:08.800204+00:00"
+      "popThresholdMetAt": "2026-06-26T07:11:08.800204+00:00",
+      "firstAchievementUnlockAt": "2025-05-28T13:06:28+00:00",
+      "lastAchievementUnlockAt": "2025-06-01T10:36:08+00:00",
+      "unlockBurstCount": 2
     },
     {
       "username": "leniu",
@@ -27773,7 +28216,10 @@
       "playtimeVisible": true,
       "gamesVisible": true,
       "achievementsPlaytimeHours": 8.22,
-      "popThresholdMetAt": "2026-06-26T07:11:08.800209+00:00"
+      "popThresholdMetAt": "2026-06-26T07:11:08.800209+00:00",
+      "firstAchievementUnlockAt": "2025-08-29T18:45:59+00:00",
+      "lastAchievementUnlockAt": "2025-09-03T18:44:10+00:00",
+      "unlockBurstCount": 0
     },
     {
       "username": "leniu",
@@ -27791,7 +28237,10 @@
       "playtimeVisible": true,
       "gamesVisible": true,
       "achievementsPlaytimeHours": 31.3,
-      "popThresholdMetAt": "2026-06-26T07:11:08.800211+00:00"
+      "popThresholdMetAt": "2026-06-26T07:11:08.800211+00:00",
+      "firstAchievementUnlockAt": "2025-11-01T16:23:04+00:00",
+      "lastAchievementUnlockAt": "2025-11-23T21:23:50+00:00",
+      "unlockBurstCount": 2
     },
     {
       "username": "leniu",
@@ -27809,7 +28258,10 @@
       "playtimeVisible": true,
       "gamesVisible": true,
       "achievementsPlaytimeHours": 35.2,
-      "popThresholdMetAt": "2026-06-26T07:11:08.800214+00:00"
+      "popThresholdMetAt": "2026-06-26T07:11:08.800214+00:00",
+      "firstAchievementUnlockAt": "2025-05-31T10:46:14+00:00",
+      "lastAchievementUnlockAt": "2025-06-07T14:33:59+00:00",
+      "unlockBurstCount": 3
     },
     {
       "username": "leniu",
@@ -27827,7 +28279,10 @@
       "playtimeVisible": true,
       "gamesVisible": true,
       "achievementsPlaytimeHours": 64.32,
-      "popThresholdMetAt": "2026-06-26T07:11:08.800216+00:00"
+      "popThresholdMetAt": "2026-06-26T07:11:08.800216+00:00",
+      "firstAchievementUnlockAt": "2025-07-03T18:45:51+00:00",
+      "lastAchievementUnlockAt": "2026-01-11T14:55:23+00:00",
+      "unlockBurstCount": 2
     },
     {
       "username": "leniu",
@@ -27862,7 +28317,10 @@
       "playtimeVisible": true,
       "gamesVisible": true,
       "achievementsPlaytimeHours": 24.85,
-      "popThresholdMetAt": "2026-06-26T07:11:08.800219+00:00"
+      "popThresholdMetAt": "2026-06-26T07:11:08.800219+00:00",
+      "firstAchievementUnlockAt": "2025-10-18T11:25:56+00:00",
+      "lastAchievementUnlockAt": "2026-03-08T15:52:16+00:00",
+      "unlockBurstCount": 2
     },
     {
       "username": "leniu",
@@ -27919,7 +28377,10 @@
       "playtimeVisible": true,
       "gamesVisible": true,
       "achievementsPlaytimeHours": 60.33,
-      "popThresholdMetAt": "2026-06-26T07:11:08.800221+00:00"
+      "popThresholdMetAt": "2026-06-26T07:11:08.800221+00:00",
+      "firstAchievementUnlockAt": "2025-11-10T14:41:55+00:00",
+      "lastAchievementUnlockAt": "2025-12-28T14:03:15+00:00",
+      "unlockBurstCount": 3
     },
     {
       "username": "leniu",
@@ -27954,7 +28415,10 @@
       "playtimeVisible": true,
       "gamesVisible": true,
       "achievementsPlaytimeHours": 25.27,
-      "popThresholdMetAt": "2026-06-26T07:11:08.800223+00:00"
+      "popThresholdMetAt": "2026-06-26T07:11:08.800223+00:00",
+      "firstAchievementUnlockAt": "2025-05-01T19:26:38+00:00",
+      "lastAchievementUnlockAt": "2025-05-14T15:49:15+00:00",
+      "unlockBurstCount": 2
     },
     {
       "username": "leniu",
@@ -27972,7 +28436,10 @@
       "playtimeVisible": true,
       "gamesVisible": true,
       "achievementsPlaytimeHours": 10.22,
-      "popThresholdMetAt": "2026-06-26T07:11:08.800226+00:00"
+      "popThresholdMetAt": "2026-06-26T07:11:08.800226+00:00",
+      "firstAchievementUnlockAt": "2025-07-13T15:54:56+00:00",
+      "lastAchievementUnlockAt": "2025-07-17T18:35:08+00:00",
+      "unlockBurstCount": 0
     },
     {
       "username": "leniu",
@@ -28000,15 +28467,18 @@
       "progressUrl": "https://steamcommunity.com/profiles/76561198092676316/stats/3017860/achievements/",
       "visible": true,
       "earnedAchievements": 24,
-      "totalAchievements": 28,
-      "achievementPercent": 86,
+      "totalAchievements": 38,
+      "achievementPercent": 63,
       "playtimeHours": 19.23,
       "error": null,
       "playtimeSource": "steam-web-api",
       "playtimeVisible": true,
       "gamesVisible": true,
       "achievementsPlaytimeHours": 19.23,
-      "popThresholdMetAt": "2026-06-26T07:11:08.800228+00:00"
+      "popThresholdMetAt": "2026-06-26T07:11:08.800228+00:00",
+      "firstAchievementUnlockAt": "2025-06-08T10:18:58+00:00",
+      "lastAchievementUnlockAt": "2025-06-16T18:43:00+00:00",
+      "unlockBurstCount": 2
     },
     {
       "username": "leniu",
@@ -28043,7 +28513,10 @@
       "playtimeVisible": true,
       "gamesVisible": true,
       "achievementsPlaytimeHours": 17.82,
-      "popThresholdMetAt": "2026-06-26T07:11:08.800233+00:00"
+      "popThresholdMetAt": "2026-06-26T07:11:08.800233+00:00",
+      "firstAchievementUnlockAt": "2025-05-24T09:42:38+00:00",
+      "lastAchievementUnlockAt": "2025-05-27T15:38:34+00:00",
+      "unlockBurstCount": 2
     },
     {
       "username": "leniu",
@@ -28249,7 +28722,10 @@
       "playtimeVisible": true,
       "gamesVisible": true,
       "achievementsPlaytimeHours": 16.1,
-      "popThresholdMetAt": "2026-06-26T07:11:08.800253+00:00"
+      "popThresholdMetAt": "2026-06-26T07:11:08.800253+00:00",
+      "firstAchievementUnlockAt": "2025-08-21T13:44:16+00:00",
+      "lastAchievementUnlockAt": "2026-03-29T19:12:35+00:00",
+      "unlockBurstCount": 2
     },
     {
       "username": "Millsshogun",
@@ -28277,15 +28753,18 @@
       "progressUrl": "https://steamcommunity.com/profiles/76561198075996214/stats/881020/achievements/",
       "visible": true,
       "earnedAchievements": 54,
-      "totalAchievements": 54,
-      "achievementPercent": 100,
+      "totalAchievements": 96,
+      "achievementPercent": 56,
       "playtimeHours": 86.3,
       "error": null,
       "playtimeSource": "steam-web-api",
       "playtimeVisible": true,
       "gamesVisible": true,
       "achievementsPlaytimeHours": 86.3,
-      "popThresholdMetAt": "2026-06-26T07:11:08.800258+00:00"
+      "popThresholdMetAt": "2026-06-26T07:11:08.800258+00:00",
+      "firstAchievementUnlockAt": "2025-07-14T09:20:31+00:00",
+      "lastAchievementUnlockAt": "2025-08-13T13:51:43+00:00",
+      "unlockBurstCount": 2
     },
     {
       "username": "Millsshogun",
@@ -28749,7 +29228,10 @@
       "playtimeVisible": true,
       "gamesVisible": true,
       "achievementsPlaytimeHours": 91.67,
-      "popThresholdMetAt": "2026-06-26T07:11:08.800311+00:00"
+      "popThresholdMetAt": "2026-06-26T07:11:08.800311+00:00",
+      "firstAchievementUnlockAt": "2025-08-13T17:13:51+00:00",
+      "lastAchievementUnlockAt": "2025-09-27T16:20:25+00:00",
+      "unlockBurstCount": 2
     },
     {
       "username": "Millsshogun",
@@ -28767,7 +29249,10 @@
       "playtimeVisible": true,
       "gamesVisible": true,
       "achievementsPlaytimeHours": 33.47,
-      "popThresholdMetAt": "2026-06-26T07:11:08.800314+00:00"
+      "popThresholdMetAt": "2026-06-26T07:11:08.800314+00:00",
+      "firstAchievementUnlockAt": "2025-11-02T15:52:10+00:00",
+      "lastAchievementUnlockAt": "2025-11-13T17:18:52+00:00",
+      "unlockBurstCount": 2
     },
     {
       "username": "Millsshogun",
@@ -28821,7 +29306,10 @@
       "playtimeVisible": true,
       "gamesVisible": true,
       "achievementsPlaytimeHours": 62.17,
-      "popThresholdMetAt": "2026-06-26T07:11:08.800318+00:00"
+      "popThresholdMetAt": "2026-06-26T07:11:08.800318+00:00",
+      "firstAchievementUnlockAt": "2025-09-28T16:44:46+00:00",
+      "lastAchievementUnlockAt": "2025-10-14T09:00:52+00:00",
+      "unlockBurstCount": 3
     },
     {
       "username": "Millsshogun",
@@ -28875,7 +29363,10 @@
       "playtimeVisible": true,
       "gamesVisible": true,
       "achievementsPlaytimeHours": 121.27,
-      "popThresholdMetAt": "2026-06-26T07:11:08.800326+00:00"
+      "popThresholdMetAt": "2026-06-26T07:11:08.800326+00:00",
+      "firstAchievementUnlockAt": "2025-11-15T16:27:32+00:00",
+      "lastAchievementUnlockAt": "2025-12-15T00:32:38+00:00",
+      "unlockBurstCount": 4
     },
     {
       "username": "Millsshogun",
@@ -28911,7 +29402,10 @@
       "playtimeVisible": true,
       "gamesVisible": true,
       "achievementsPlaytimeHours": 59.12,
-      "popThresholdMetAt": "2026-06-26T07:11:08.800331+00:00"
+      "popThresholdMetAt": "2026-06-26T07:11:08.800331+00:00",
+      "firstAchievementUnlockAt": "2024-12-31T11:10:20+00:00",
+      "lastAchievementUnlockAt": "2026-05-27T16:31:03+00:00",
+      "unlockBurstCount": 3
     },
     {
       "username": "Millsshogun",
@@ -28947,7 +29441,10 @@
       "playtimeVisible": true,
       "gamesVisible": true,
       "achievementsPlaytimeHours": 49.28,
-      "popThresholdMetAt": "2026-06-26T07:11:08.800336+00:00"
+      "popThresholdMetAt": "2026-06-26T07:11:08.800336+00:00",
+      "firstAchievementUnlockAt": "2025-12-02T09:32:53+00:00",
+      "lastAchievementUnlockAt": "2026-03-12T17:16:49+00:00",
+      "unlockBurstCount": 3
     },
     {
       "username": "Millsshogun",
@@ -28965,7 +29462,10 @@
       "playtimeVisible": true,
       "gamesVisible": true,
       "achievementsPlaytimeHours": 59.17,
-      "popThresholdMetAt": "2026-06-26T07:11:08.800338+00:00"
+      "popThresholdMetAt": "2026-06-26T07:11:08.800338+00:00",
+      "firstAchievementUnlockAt": "2025-10-14T15:11:30+00:00",
+      "lastAchievementUnlockAt": "2025-11-02T11:38:59+00:00",
+      "unlockBurstCount": 0
     },
     {
       "username": "Millsshogun",
@@ -29326,7 +29826,10 @@
       "playtimeVisible": true,
       "gamesVisible": true,
       "achievementsPlaytimeHours": 10.13,
-      "popThresholdMetAt": "2026-06-26T07:11:08.800374+00:00"
+      "popThresholdMetAt": "2026-06-26T07:11:08.800374+00:00",
+      "firstAchievementUnlockAt": "2024-10-15T04:52:39+00:00",
+      "lastAchievementUnlockAt": "2024-10-17T05:55:57+00:00",
+      "unlockBurstCount": 2
     },
     {
       "username": "Oozyyy",
@@ -29649,7 +30152,10 @@
       "playtimeVisible": true,
       "gamesVisible": true,
       "achievementsPlaytimeHours": 20.17,
-      "popThresholdMetAt": "2026-06-26T07:11:08.800411+00:00"
+      "popThresholdMetAt": "2026-06-26T07:11:08.800411+00:00",
+      "firstAchievementUnlockAt": "2025-09-07T05:23:08+00:00",
+      "lastAchievementUnlockAt": "2025-09-16T05:03:23+00:00",
+      "unlockBurstCount": 2
     },
     {
       "username": "Oozyyy",
@@ -29685,7 +30191,10 @@
       "playtimeVisible": true,
       "gamesVisible": true,
       "achievementsPlaytimeHours": 13.67,
-      "popThresholdMetAt": "2026-07-09T20:00:17.924129+00:00"
+      "popThresholdMetAt": "2026-07-09T20:00:17.924129+00:00",
+      "firstAchievementUnlockAt": "2024-12-21T05:57:18+00:00",
+      "lastAchievementUnlockAt": "2024-12-25T05:09:32+00:00",
+      "unlockBurstCount": 2
     },
     {
       "username": "Oozyyy",
@@ -29703,7 +30212,10 @@
       "playtimeVisible": true,
       "gamesVisible": true,
       "achievementsPlaytimeHours": 9.0,
-      "popThresholdMetAt": "2026-06-26T07:11:08.800416+00:00"
+      "popThresholdMetAt": "2026-06-26T07:11:08.800416+00:00",
+      "firstAchievementUnlockAt": "2025-07-19T21:29:11+00:00",
+      "lastAchievementUnlockAt": "2025-08-30T19:22:16+00:00",
+      "unlockBurstCount": 0
     },
     {
       "username": "Oozyyy",
@@ -29721,7 +30233,10 @@
       "playtimeVisible": true,
       "gamesVisible": true,
       "achievementsPlaytimeHours": 6.03,
-      "popThresholdMetAt": "2026-06-26T07:11:08.800419+00:00"
+      "popThresholdMetAt": "2026-06-26T07:11:08.800419+00:00",
+      "firstAchievementUnlockAt": "2025-08-28T04:39:24+00:00",
+      "lastAchievementUnlockAt": "2025-08-30T05:26:51+00:00",
+      "unlockBurstCount": 3
     },
     {
       "username": "Oozyyy",
@@ -29775,7 +30290,10 @@
       "playtimeVisible": true,
       "gamesVisible": true,
       "achievementsPlaytimeHours": 8.57,
-      "popThresholdMetAt": "2026-06-26T07:11:08.800422+00:00"
+      "popThresholdMetAt": "2026-06-26T07:11:08.800422+00:00",
+      "firstAchievementUnlockAt": "2025-04-27T05:37:22+00:00",
+      "lastAchievementUnlockAt": "2025-05-06T05:46:27+00:00",
+      "unlockBurstCount": 2
     },
     {
       "username": "Saikania",
@@ -30038,7 +30556,10 @@
       "playtimeVisible": true,
       "gamesVisible": true,
       "achievementsPlaytimeHours": 6.07,
-      "popThresholdMetAt": "2026-06-26T07:11:08.800449+00:00"
+      "popThresholdMetAt": "2026-06-26T07:11:08.800449+00:00",
+      "firstAchievementUnlockAt": "2025-10-18T09:57:13+00:00",
+      "lastAchievementUnlockAt": "2025-10-19T09:30:36+00:00",
+      "unlockBurstCount": 0
     },
     {
       "username": "Saikania",
@@ -30778,7 +31299,10 @@
       "playtimeVisible": true,
       "gamesVisible": true,
       "achievementsPlaytimeHours": 3.37,
-      "popThresholdMetAt": "2026-06-26T07:11:08.800521+00:00"
+      "popThresholdMetAt": "2026-06-26T07:11:08.800521+00:00",
+      "firstAchievementUnlockAt": "2025-07-27T18:16:51+00:00",
+      "lastAchievementUnlockAt": "2025-07-27T18:16:51+00:00",
+      "unlockBurstCount": 0
     },
     {
       "username": "Saikania",
@@ -30871,7 +31395,10 @@
       "playtimeVisible": true,
       "gamesVisible": true,
       "achievementsPlaytimeHours": 8.52,
-      "popThresholdMetAt": "2026-06-26T07:11:08.800526+00:00"
+      "popThresholdMetAt": "2026-06-26T07:11:08.800526+00:00",
+      "firstAchievementUnlockAt": "2025-05-13T17:53:42+00:00",
+      "lastAchievementUnlockAt": "2025-05-17T19:20:42+00:00",
+      "unlockBurstCount": 2
     },
     {
       "username": "Saikania",
@@ -30881,15 +31408,18 @@
       "progressUrl": "https://steamcommunity.com/profiles/76561198262118401/stats/1941540/achievements/",
       "visible": true,
       "earnedAchievements": 8,
-      "totalAchievements": 55,
-      "achievementPercent": 15,
+      "totalAchievements": 62,
+      "achievementPercent": 13,
       "playtimeHours": 3.82,
       "error": null,
       "playtimeSource": "steam-web-api",
       "playtimeVisible": true,
       "gamesVisible": true,
       "achievementsPlaytimeHours": 3.82,
-      "popThresholdMetAt": "2026-06-26T07:11:08.800528+00:00"
+      "popThresholdMetAt": "2026-06-26T07:11:08.800528+00:00",
+      "firstAchievementUnlockAt": "2025-08-10T18:12:19+00:00",
+      "lastAchievementUnlockAt": "2025-08-15T16:15:25+00:00",
+      "unlockBurstCount": 0
     },
     {
       "username": "Saikania",
@@ -30924,7 +31454,10 @@
       "playtimeVisible": true,
       "gamesVisible": true,
       "achievementsPlaytimeHours": 23.65,
-      "popThresholdMetAt": "2026-06-26T07:11:08.800531+00:00"
+      "popThresholdMetAt": "2026-06-26T07:11:08.800531+00:00",
+      "firstAchievementUnlockAt": "2025-03-01T20:29:07+00:00",
+      "lastAchievementUnlockAt": "2025-03-10T18:33:35+00:00",
+      "unlockBurstCount": 0
     },
     {
       "username": "Saikania",
@@ -33238,7 +33771,10 @@
       "playtimeVisible": true,
       "gamesVisible": true,
       "achievementsPlaytimeHours": 11.08,
-      "popThresholdMetAt": "2026-06-26T07:11:08.800804+00:00"
+      "popThresholdMetAt": "2026-06-26T07:11:08.800804+00:00",
+      "firstAchievementUnlockAt": "2024-08-13T07:11:45+00:00",
+      "lastAchievementUnlockAt": "2024-08-25T10:02:42+00:00",
+      "unlockBurstCount": 2
     },
     {
       "username": "Skull18",
@@ -33309,7 +33845,10 @@
       "playtimeVisible": true,
       "gamesVisible": true,
       "achievementsPlaytimeHours": 10.05,
-      "popThresholdMetAt": "2026-06-26T07:11:08.800813+00:00"
+      "popThresholdMetAt": "2026-06-26T07:11:08.800813+00:00",
+      "firstAchievementUnlockAt": "2025-03-27T10:03:48+00:00",
+      "lastAchievementUnlockAt": "2025-04-14T08:24:43+00:00",
+      "unlockBurstCount": 0
     },
     {
       "username": "Skull18",
@@ -33859,7 +34398,10 @@
       "playtimeVisible": true,
       "gamesVisible": true,
       "achievementsPlaytimeHours": 24.22,
-      "popThresholdMetAt": "2026-06-26T07:11:08.800875+00:00"
+      "popThresholdMetAt": "2026-06-26T07:11:08.800875+00:00",
+      "firstAchievementUnlockAt": "2025-04-23T08:13:33+00:00",
+      "lastAchievementUnlockAt": "2025-05-02T07:41:47+00:00",
+      "unlockBurstCount": 2
     },
     {
       "username": "Skull18",
@@ -33948,7 +34490,10 @@
       "playtimeVisible": true,
       "gamesVisible": true,
       "achievementsPlaytimeHours": 2.92,
-      "popThresholdMetAt": "2026-06-26T07:11:08.800881+00:00"
+      "popThresholdMetAt": "2026-06-26T07:11:08.800881+00:00",
+      "firstAchievementUnlockAt": "2025-01-28T08:40:38+00:00",
+      "lastAchievementUnlockAt": "2025-01-30T08:38:59+00:00",
+      "unlockBurstCount": 0
     },
     {
       "username": "Skull18",
@@ -34002,7 +34547,10 @@
       "playtimeVisible": true,
       "gamesVisible": true,
       "achievementsPlaytimeHours": 3.45,
-      "popThresholdMetAt": "2026-06-26T07:11:08.800888+00:00"
+      "popThresholdMetAt": "2026-06-26T07:11:08.800888+00:00",
+      "firstAchievementUnlockAt": "2025-07-31T07:34:02+00:00",
+      "lastAchievementUnlockAt": "2025-08-29T19:01:46+00:00",
+      "unlockBurstCount": 0
     },
     {
       "username": "Skull18",
@@ -34113,7 +34661,10 @@
       "playtimeVisible": true,
       "gamesVisible": true,
       "achievementsPlaytimeHours": 4.0,
-      "popThresholdMetAt": "2026-06-26T07:11:08.800903+00:00"
+      "popThresholdMetAt": "2026-06-26T07:11:08.800903+00:00",
+      "firstAchievementUnlockAt": "2025-01-30T11:29:46+00:00",
+      "lastAchievementUnlockAt": "2025-02-02T06:48:03+00:00",
+      "unlockBurstCount": 2
     },
     {
       "username": "Skull18",
@@ -34165,7 +34716,10 @@
       "playtimeSource": "steam-web-api",
       "playtimeVisible": true,
       "gamesVisible": true,
-      "achievementsPlaytimeHours": 1.52
+      "achievementsPlaytimeHours": 1.52,
+      "firstAchievementUnlockAt": "2025-03-11T08:31:22+00:00",
+      "lastAchievementUnlockAt": "2025-03-19T09:41:59+00:00",
+      "unlockBurstCount": 0
     },
     {
       "username": "Skull18",
@@ -34183,7 +34737,10 @@
       "playtimeVisible": true,
       "gamesVisible": true,
       "achievementsPlaytimeHours": 55.77,
-      "popThresholdMetAt": "2026-06-26T07:11:08.800909+00:00"
+      "popThresholdMetAt": "2026-06-26T07:11:08.800909+00:00",
+      "firstAchievementUnlockAt": "2025-06-13T09:48:12+00:00",
+      "lastAchievementUnlockAt": "2025-07-27T09:08:29+00:00",
+      "unlockBurstCount": 2
     },
     {
       "username": "Skull18",
@@ -34201,7 +34758,10 @@
       "playtimeVisible": true,
       "gamesVisible": true,
       "achievementsPlaytimeHours": 19.98,
-      "popThresholdMetAt": "2026-06-26T07:11:08.800912+00:00"
+      "popThresholdMetAt": "2026-06-26T07:11:08.800912+00:00",
+      "firstAchievementUnlockAt": "2025-02-02T15:10:36+00:00",
+      "lastAchievementUnlockAt": "2025-02-25T10:51:50+00:00",
+      "unlockBurstCount": 3
     },
     {
       "username": "Thedogma",
@@ -34237,7 +34797,10 @@
       "playtimeVisible": true,
       "gamesVisible": true,
       "achievementsPlaytimeHours": 18.03,
-      "popThresholdMetAt": "2026-06-26T07:11:08.800914+00:00"
+      "popThresholdMetAt": "2026-06-26T07:11:08.800914+00:00",
+      "firstAchievementUnlockAt": "2025-10-09T01:45:20+00:00",
+      "lastAchievementUnlockAt": "2025-10-14T01:54:47+00:00",
+      "unlockBurstCount": 0
     },
     {
       "username": "Thedogma",
@@ -34491,7 +35054,10 @@
       "playtimeVisible": true,
       "gamesVisible": true,
       "achievementsPlaytimeHours": 5.25,
-      "popThresholdMetAt": "2026-06-26T07:11:08.800943+00:00"
+      "popThresholdMetAt": "2026-06-26T07:11:08.800943+00:00",
+      "firstAchievementUnlockAt": "2025-07-30T15:29:46+00:00",
+      "lastAchievementUnlockAt": "2025-07-30T18:36:36+00:00",
+      "unlockBurstCount": 2
     },
     {
       "username": "Wintermute101",
@@ -34617,7 +35183,10 @@
       "playtimeVisible": true,
       "gamesVisible": true,
       "achievementsPlaytimeHours": 5.38,
-      "popThresholdMetAt": "2026-06-27T06:59:16.678335+00:00"
+      "popThresholdMetAt": "2026-06-27T06:59:16.678335+00:00",
+      "firstAchievementUnlockAt": "2025-07-05T10:27:19+00:00",
+      "lastAchievementUnlockAt": "2026-08-22T11:39:55+00:00",
+      "unlockBurstCount": 2
     },
     {
       "username": "Wintermute101",
@@ -34725,7 +35294,10 @@
       "playtimeVisible": true,
       "gamesVisible": true,
       "achievementsPlaytimeHours": 4.75,
-      "popThresholdMetAt": "2026-06-26T07:11:08.800974+00:00"
+      "popThresholdMetAt": "2026-06-26T07:11:08.800974+00:00",
+      "firstAchievementUnlockAt": "2025-07-05T12:00:18+00:00",
+      "lastAchievementUnlockAt": "2025-07-29T17:05:27+00:00",
+      "unlockBurstCount": 3
     },
     {
       "username": "Wintermute101",
@@ -35548,15 +36120,18 @@
       "progressUrl": "https://steamcommunity.com/profiles/76561198039764534/stats/1466860/achievements/",
       "visible": true,
       "earnedAchievements": 22,
-      "totalAchievements": 175,
-      "achievementPercent": 13,
+      "totalAchievements": 195,
+      "achievementPercent": 11,
       "playtimeHours": 9.53,
       "error": null,
       "playtimeSource": "steam-web-api",
       "playtimeVisible": true,
       "gamesVisible": true,
       "achievementsPlaytimeHours": 9.53,
-      "popThresholdMetAt": "2026-06-26T07:11:08.801087+00:00"
+      "popThresholdMetAt": "2026-06-26T07:11:08.801087+00:00",
+      "firstAchievementUnlockAt": "2025-07-05T09:39:24+00:00",
+      "lastAchievementUnlockAt": "2025-07-27T11:02:28+00:00",
+      "unlockBurstCount": 5
     },
     {
       "username": "Wintermute101",
@@ -35592,7 +36167,10 @@
       "playtimeVisible": true,
       "gamesVisible": true,
       "achievementsPlaytimeHours": 9.1,
-      "popThresholdMetAt": "2026-06-26T07:11:08.801092+00:00"
+      "popThresholdMetAt": "2026-06-26T07:11:08.801092+00:00",
+      "firstAchievementUnlockAt": "2025-07-18T18:34:48+00:00",
+      "lastAchievementUnlockAt": "2026-02-03T18:59:36+00:00",
+      "unlockBurstCount": 2
     },
     {
       "username": "Wintermute101",
@@ -35681,7 +36259,10 @@
       "playtimeVisible": true,
       "gamesVisible": true,
       "achievementsPlaytimeHours": 30.13,
-      "popThresholdMetAt": "2026-06-26T07:11:08.801101+00:00"
+      "popThresholdMetAt": "2026-06-26T07:11:08.801101+00:00",
+      "firstAchievementUnlockAt": "2025-01-30T21:30:37+00:00",
+      "lastAchievementUnlockAt": "2025-02-08T15:19:10+00:00",
+      "unlockBurstCount": 2
     },
     {
       "username": "Wintermute101",
@@ -35735,7 +36316,10 @@
       "playtimeVisible": true,
       "gamesVisible": true,
       "achievementsPlaytimeHours": 47.28,
-      "popThresholdMetAt": "2026-06-26T07:11:08.801108+00:00"
+      "popThresholdMetAt": "2026-06-26T07:11:08.801108+00:00",
+      "firstAchievementUnlockAt": "2025-07-06T11:48:31+00:00",
+      "lastAchievementUnlockAt": "2026-07-26T10:32:39+00:00",
+      "unlockBurstCount": 2
     },
     {
       "username": "Wintermute101",
@@ -35831,7 +36415,10 @@
       "playtimeVisible": true,
       "gamesVisible": true,
       "achievementsPlaytimeHours": 21.43,
-      "popThresholdMetAt": "2026-06-26T07:11:08.801119+00:00"
+      "popThresholdMetAt": "2026-06-26T07:11:08.801119+00:00",
+      "firstAchievementUnlockAt": "2024-07-10T18:06:16+00:00",
+      "lastAchievementUnlockAt": "2026-02-19T19:42:38+00:00",
+      "unlockBurstCount": 2
     },
     {
       "username": "Wintermute101",
@@ -35849,7 +36436,10 @@
       "playtimeVisible": true,
       "gamesVisible": true,
       "achievementsPlaytimeHours": 12.85,
-      "popThresholdMetAt": "2026-06-26T07:11:08.801122+00:00"
+      "popThresholdMetAt": "2026-06-26T07:11:08.801122+00:00",
+      "firstAchievementUnlockAt": "2025-07-26T13:47:55+00:00",
+      "lastAchievementUnlockAt": "2026-01-27T19:30:00+00:00",
+      "unlockBurstCount": 0
     },
     {
       "username": "Wintermute101",
@@ -35903,7 +36493,10 @@
       "playtimeVisible": true,
       "gamesVisible": true,
       "achievementsPlaytimeHours": 15.15,
-      "popThresholdMetAt": "2026-06-26T07:11:08.801129+00:00"
+      "popThresholdMetAt": "2026-06-26T07:11:08.801129+00:00",
+      "firstAchievementUnlockAt": "2024-11-30T19:15:20+00:00",
+      "lastAchievementUnlockAt": "2024-12-06T17:48:46+00:00",
+      "unlockBurstCount": 0
     },
     {
       "username": "Wintermute101",
@@ -36046,7 +36639,10 @@
       "playtimeVisible": true,
       "gamesVisible": true,
       "achievementsPlaytimeHours": 23.15,
-      "popThresholdMetAt": "2026-06-26T07:11:08.801146+00:00"
+      "popThresholdMetAt": "2026-06-26T07:11:08.801146+00:00",
+      "firstAchievementUnlockAt": "2024-10-30T22:00:59+00:00",
+      "lastAchievementUnlockAt": "2024-12-15T08:51:10+00:00",
+      "unlockBurstCount": 0
     },
     {
       "username": "Wintermute101",
@@ -36074,15 +36670,18 @@
       "progressUrl": "https://steamcommunity.com/profiles/76561198039764534/stats/1868140/achievements/",
       "visible": true,
       "earnedAchievements": 39,
-      "totalAchievements": 43,
-      "achievementPercent": 91,
+      "totalAchievements": 56,
+      "achievementPercent": 70,
       "playtimeHours": 79.95,
       "error": null,
       "playtimeSource": "steam-web-api",
       "playtimeVisible": true,
       "gamesVisible": true,
       "achievementsPlaytimeHours": 79.95,
-      "popThresholdMetAt": "2026-06-26T07:11:08.801151+00:00"
+      "popThresholdMetAt": "2026-06-26T07:11:08.801151+00:00",
+      "firstAchievementUnlockAt": "2025-07-02T18:43:50+00:00",
+      "lastAchievementUnlockAt": "2026-02-11T19:17:04+00:00",
+      "unlockBurstCount": 2
     },
     {
       "username": "Wintermute101",
@@ -36100,7 +36699,10 @@
       "playtimeVisible": true,
       "gamesVisible": true,
       "achievementsPlaytimeHours": 27.1,
-      "popThresholdMetAt": "2026-06-26T07:11:08.801154+00:00"
+      "popThresholdMetAt": "2026-06-26T07:11:08.801154+00:00",
+      "firstAchievementUnlockAt": "2025-06-04T15:57:24+00:00",
+      "lastAchievementUnlockAt": "2025-06-22T12:39:49+00:00",
+      "unlockBurstCount": 0
     },
     {
       "username": "Wintermute101",
@@ -36118,7 +36720,10 @@
       "playtimeVisible": true,
       "gamesVisible": true,
       "achievementsPlaytimeHours": 54.27,
-      "popThresholdMetAt": "2026-06-26T07:11:08.801156+00:00"
+      "popThresholdMetAt": "2026-06-26T07:11:08.801156+00:00",
+      "firstAchievementUnlockAt": "2025-07-04T12:54:23+00:00",
+      "lastAchievementUnlockAt": "2026-03-14T11:22:56+00:00",
+      "unlockBurstCount": 2
     },
     {
       "username": "Wintermute101",
@@ -36189,7 +36794,10 @@
       "playtimeVisible": true,
       "gamesVisible": true,
       "achievementsPlaytimeHours": 8.28,
-      "popThresholdMetAt": "2026-06-26T07:11:08.801164+00:00"
+      "popThresholdMetAt": "2026-06-26T07:11:08.801164+00:00",
+      "firstAchievementUnlockAt": "2025-07-31T15:45:39+00:00",
+      "lastAchievementUnlockAt": "2025-08-01T16:03:47+00:00",
+      "unlockBurstCount": 2
     },
     {
       "username": "Wintermute101",
@@ -36254,19 +36862,20 @@
       "appId": 2133760,
       "title": "Tiny Bookshop",
       "progressUrl": "https://steamcommunity.com/profiles/76561198039764534/stats/2133760/achievements/",
-      "playtimeHours": 2.28,
+      "playtimeHours": 5.28,
       "visible": true,
-      "earnedAchievements": 3,
+      "earnedAchievements": 7,
       "totalAchievements": 56,
-      "achievementPercent": 5,
+      "achievementPercent": 12,
       "playtimeSource": "steam-web-api",
       "playtimeVisible": true,
       "gamesVisible": true,
       "error": null,
       "firstAchievementUnlockAt": "2026-11-30T18:41:44+00:00",
-      "lastAchievementUnlockAt": "2026-11-30T19:25:59+00:00",
+      "lastAchievementUnlockAt": "2026-12-01T14:26:06+00:00",
       "unlockBurstCount": 0,
-      "achievementsPlaytimeHours": 2.28
+      "achievementsPlaytimeHours": 5.28,
+      "lastPlaytimeChangeAt": "2026-12-01T16:01:30.113763+00:00"
     },
     {
       "username": "Wintermute101",
@@ -36410,7 +37019,10 @@
       "playtimeVisible": true,
       "gamesVisible": true,
       "achievementsPlaytimeHours": 53.42,
-      "popThresholdMetAt": "2026-06-26T07:11:08.801179+00:00"
+      "popThresholdMetAt": "2026-06-26T07:11:08.801179+00:00",
+      "firstAchievementUnlockAt": "2024-10-03T05:48:35+00:00",
+      "lastAchievementUnlockAt": "2024-10-11T11:37:36+00:00",
+      "unlockBurstCount": 2
     },
     {
       "username": "Wintermute101",
@@ -36482,7 +37094,10 @@
       "playtimeVisible": true,
       "gamesVisible": true,
       "achievementsPlaytimeHours": 30.83,
-      "popThresholdMetAt": "2026-06-26T07:11:08.801184+00:00"
+      "popThresholdMetAt": "2026-06-26T07:11:08.801184+00:00",
+      "firstAchievementUnlockAt": "2025-02-28T21:39:04+00:00",
+      "lastAchievementUnlockAt": "2025-03-16T14:38:07+00:00",
+      "unlockBurstCount": 2
     },
     {
       "username": "Wintermute101",
@@ -36559,7 +37174,10 @@
       "playtimeVisible": true,
       "gamesVisible": true,
       "achievementsPlaytimeHours": 23.45,
-      "popThresholdMetAt": "2026-06-26T07:11:08.801191+00:00"
+      "popThresholdMetAt": "2026-06-26T07:11:08.801191+00:00",
+      "firstAchievementUnlockAt": "2025-04-03T20:01:36+00:00",
+      "lastAchievementUnlockAt": "2026-01-30T14:07:20+00:00",
+      "unlockBurstCount": 0
     },
     {
       "username": "Wintermute101",
@@ -36577,7 +37195,10 @@
       "playtimeVisible": true,
       "gamesVisible": true,
       "achievementsPlaytimeHours": 60.33,
-      "popThresholdMetAt": "2026-06-26T07:11:08.801194+00:00"
+      "popThresholdMetAt": "2026-06-26T07:11:08.801194+00:00",
+      "firstAchievementUnlockAt": "2025-05-05T17:41:33+00:00",
+      "lastAchievementUnlockAt": "2025-06-10T20:28:44+00:00",
+      "unlockBurstCount": 0
     },
     {
       "username": "Wintermute101",
@@ -36595,7 +37216,10 @@
       "playtimeVisible": true,
       "gamesVisible": true,
       "achievementsPlaytimeHours": 26.0,
-      "popThresholdMetAt": "2026-06-26T07:11:08.801196+00:00"
+      "popThresholdMetAt": "2026-06-26T07:11:08.801196+00:00",
+      "firstAchievementUnlockAt": "2025-08-01T11:54:28+00:00",
+      "lastAchievementUnlockAt": "2026-01-28T14:54:55+00:00",
+      "unlockBurstCount": 0
     },
     {
       "username": "Wintermute101",
@@ -36630,7 +37254,10 @@
       "playtimeVisible": true,
       "gamesVisible": true,
       "achievementsPlaytimeHours": 58.68,
-      "popThresholdMetAt": "2026-06-26T07:11:08.801201+00:00"
+      "popThresholdMetAt": "2026-06-26T07:11:08.801201+00:00",
+      "firstAchievementUnlockAt": "2025-07-20T09:39:19+00:00",
+      "lastAchievementUnlockAt": "2025-08-12T18:20:51+00:00",
+      "unlockBurstCount": 2
     },
     {
       "username": "Wintermute101",
@@ -36810,7 +37437,10 @@
       "playtimeVisible": true,
       "gamesVisible": true,
       "achievementsPlaytimeHours": 10.4,
-      "popThresholdMetAt": "2026-06-26T07:11:08.801209+00:00"
+      "popThresholdMetAt": "2026-06-26T07:11:08.801209+00:00",
+      "firstAchievementUnlockAt": "2024-11-26T08:24:38+00:00",
+      "lastAchievementUnlockAt": "2024-11-30T23:54:10+00:00",
+      "unlockBurstCount": 2
     },
     {
       "username": "WNDRLST",
@@ -36828,7 +37458,10 @@
       "gamesVisible": true,
       "error": null,
       "popThresholdMetAt": "2026-06-26T07:11:08.801213+00:00",
-      "achievementsPlaytimeHours": 5.97
+      "achievementsPlaytimeHours": 5.97,
+      "firstAchievementUnlockAt": "2025-01-31T01:13:08+00:00",
+      "lastAchievementUnlockAt": "2025-05-31T08:21:08+00:00",
+      "unlockBurstCount": 0
     },
     {
       "username": "WNDRLST",
@@ -36917,7 +37550,10 @@
       "playtimeVisible": true,
       "gamesVisible": true,
       "achievementsPlaytimeHours": 16.43,
-      "popThresholdMetAt": "2026-06-26T07:11:08.801225+00:00"
+      "popThresholdMetAt": "2026-06-26T07:11:08.801225+00:00",
+      "firstAchievementUnlockAt": "2024-11-18T05:45:29+00:00",
+      "lastAchievementUnlockAt": "2024-11-23T08:49:21+00:00",
+      "unlockBurstCount": 2
     },
     {
       "username": "WNDRLST",
@@ -37007,7 +37643,10 @@
       "playtimeVisible": true,
       "gamesVisible": true,
       "achievementsPlaytimeHours": 3.95,
-      "popThresholdMetAt": "2026-06-26T07:11:08.801237+00:00"
+      "popThresholdMetAt": "2026-06-26T07:11:08.801237+00:00",
+      "firstAchievementUnlockAt": "2025-09-11T01:08:28+00:00",
+      "lastAchievementUnlockAt": "2025-09-29T05:02:54+00:00",
+      "unlockBurstCount": 0
     },
     {
       "username": "WNDRLST",
@@ -37082,7 +37721,10 @@
       "playtimeVisible": true,
       "gamesVisible": true,
       "achievementsPlaytimeHours": 6.88,
-      "popThresholdMetAt": "2026-06-26T07:11:08.801242+00:00"
+      "popThresholdMetAt": "2026-06-26T07:11:08.801242+00:00",
+      "firstAchievementUnlockAt": "2025-09-29T06:59:02+00:00",
+      "lastAchievementUnlockAt": "2025-10-01T05:00:46+00:00",
+      "unlockBurstCount": 2
     },
     {
       "username": "xMisiu",
@@ -37269,7 +37911,10 @@
       "playtimeVisible": true,
       "gamesVisible": true,
       "achievementsPlaytimeHours": 14.82,
-      "popThresholdMetAt": "2026-06-26T07:11:08.801261+00:00"
+      "popThresholdMetAt": "2026-06-26T07:11:08.801261+00:00",
+      "firstAchievementUnlockAt": "2025-05-04T06:26:33+00:00",
+      "lastAchievementUnlockAt": "2025-05-07T15:29:09+00:00",
+      "unlockBurstCount": 2
     },
     {
       "username": "xMisiu",
@@ -37774,7 +38419,10 @@
       "playtimeVisible": true,
       "gamesVisible": true,
       "achievementsPlaytimeHours": 43.57,
-      "popThresholdMetAt": "2026-06-26T07:11:08.801326+00:00"
+      "popThresholdMetAt": "2026-06-26T07:11:08.801326+00:00",
+      "firstAchievementUnlockAt": "2025-11-17T00:27:01+00:00",
+      "lastAchievementUnlockAt": "2026-02-22T14:22:32+00:00",
+      "unlockBurstCount": 0
     },
     {
       "username": "xMisiu",
@@ -37892,15 +38540,18 @@
       "progressUrl": "https://steamcommunity.com/profiles/76561198082091554/stats/1392860/achievements/",
       "visible": true,
       "earnedAchievements": 32,
-      "totalAchievements": 38,
-      "achievementPercent": 84,
+      "totalAchievements": 44,
+      "achievementPercent": 73,
       "playtimeHours": 11.63,
       "error": null,
       "playtimeSource": "steam-web-api",
       "playtimeVisible": true,
       "gamesVisible": true,
       "achievementsPlaytimeHours": 11.63,
-      "popThresholdMetAt": "2026-06-26T07:11:08.801343+00:00"
+      "popThresholdMetAt": "2026-06-26T07:11:08.801343+00:00",
+      "firstAchievementUnlockAt": "2025-10-15T02:40:52+00:00",
+      "lastAchievementUnlockAt": "2025-10-20T02:34:21+00:00",
+      "unlockBurstCount": 2
     },
     {
       "username": "xMisiu",
@@ -37957,7 +38608,10 @@
       "playtimeVisible": true,
       "gamesVisible": true,
       "achievementsPlaytimeHours": 31.85,
-      "popThresholdMetAt": "2026-06-26T07:11:08.801350+00:00"
+      "popThresholdMetAt": "2026-06-26T07:11:08.801350+00:00",
+      "firstAchievementUnlockAt": "2025-06-11T15:29:43+00:00",
+      "lastAchievementUnlockAt": "2025-06-26T02:49:49+00:00",
+      "unlockBurstCount": 2
     },
     {
       "username": "xMisiu",
@@ -37975,7 +38629,10 @@
       "playtimeVisible": true,
       "gamesVisible": true,
       "achievementsPlaytimeHours": 53.72,
-      "popThresholdMetAt": "2026-07-07T09:04:22.702020+00:00"
+      "popThresholdMetAt": "2026-07-07T09:04:22.702020+00:00",
+      "firstAchievementUnlockAt": "2025-10-05T00:26:13+00:00",
+      "lastAchievementUnlockAt": "2026-06-25T00:23:45+00:00",
+      "unlockBurstCount": 3
     },
     {
       "username": "xMisiu",
@@ -37993,7 +38650,10 @@
       "playtimeVisible": true,
       "gamesVisible": true,
       "achievementsPlaytimeHours": 62.03,
-      "popThresholdMetAt": "2026-06-26T07:11:08.801353+00:00"
+      "popThresholdMetAt": "2026-06-26T07:11:08.801353+00:00",
+      "firstAchievementUnlockAt": "2025-09-09T15:57:49+00:00",
+      "lastAchievementUnlockAt": "2025-10-12T15:55:34+00:00",
+      "unlockBurstCount": 2
     },
     {
       "username": "xMisiu",
@@ -38011,7 +38671,10 @@
       "playtimeVisible": true,
       "gamesVisible": true,
       "achievementsPlaytimeHours": 7.6,
-      "popThresholdMetAt": "2026-06-26T07:11:08.801355+00:00"
+      "popThresholdMetAt": "2026-06-26T07:11:08.801355+00:00",
+      "firstAchievementUnlockAt": "2024-10-28T12:51:53+00:00",
+      "lastAchievementUnlockAt": "2024-12-25T02:28:48+00:00",
+      "unlockBurstCount": 2
     },
     {
       "username": "xMisiu",
@@ -38064,7 +38727,10 @@
       "playtimeVisible": true,
       "gamesVisible": true,
       "achievementsPlaytimeHours": 53.38,
-      "popThresholdMetAt": "2026-06-26T07:11:08.801361+00:00"
+      "popThresholdMetAt": "2026-06-26T07:11:08.801361+00:00",
+      "firstAchievementUnlockAt": "2025-11-25T15:09:17+00:00",
+      "lastAchievementUnlockAt": "2026-10-11T17:56:03+00:00",
+      "unlockBurstCount": 4
     },
     {
       "username": "xMisiu",
@@ -38100,7 +38766,10 @@
       "playtimeVisible": true,
       "gamesVisible": true,
       "achievementsPlaytimeHours": 37.42,
-      "popThresholdMetAt": "2026-06-26T07:11:08.801366+00:00"
+      "popThresholdMetAt": "2026-06-26T07:11:08.801366+00:00",
+      "firstAchievementUnlockAt": "2025-02-10T23:09:25+00:00",
+      "lastAchievementUnlockAt": "2025-02-27T07:28:15+00:00",
+      "unlockBurstCount": 2
     },
     {
       "username": "xMisiu",
@@ -38154,7 +38823,10 @@
       "playtimeVisible": true,
       "gamesVisible": true,
       "achievementsPlaytimeHours": 15.58,
-      "popThresholdMetAt": "2026-06-26T07:11:08.801371+00:00"
+      "popThresholdMetAt": "2026-06-26T07:11:08.801371+00:00",
+      "firstAchievementUnlockAt": "2025-06-16T14:47:37+00:00",
+      "lastAchievementUnlockAt": "2026-07-14T07:09:24+00:00",
+      "unlockBurstCount": 2
     },
     {
       "username": "xMisiu",
@@ -38229,7 +38901,10 @@
       "playtimeVisible": true,
       "gamesVisible": true,
       "achievementsPlaytimeHours": 7.33,
-      "popThresholdMetAt": "2026-06-26T07:11:08.801381+00:00"
+      "popThresholdMetAt": "2026-06-26T07:11:08.801381+00:00",
+      "firstAchievementUnlockAt": "2025-05-02T05:03:19+00:00",
+      "lastAchievementUnlockAt": "2025-05-03T15:32:27+00:00",
+      "unlockBurstCount": 2
     },
     {
       "username": "xMisiu",
@@ -38247,7 +38922,10 @@
       "playtimeVisible": true,
       "gamesVisible": true,
       "achievementsPlaytimeHours": 4.33,
-      "popThresholdMetAt": "2026-06-26T07:11:08.801384+00:00"
+      "popThresholdMetAt": "2026-06-26T07:11:08.801384+00:00",
+      "firstAchievementUnlockAt": "2024-10-02T23:54:55+00:00",
+      "lastAchievementUnlockAt": "2024-10-04T00:26:35+00:00",
+      "unlockBurstCount": 2
     },
     {
       "username": "xMisiu",
@@ -38283,7 +38961,10 @@
       "playtimeVisible": true,
       "gamesVisible": true,
       "achievementsPlaytimeHours": 16.62,
-      "popThresholdMetAt": "2026-06-26T07:11:08.801387+00:00"
+      "popThresholdMetAt": "2026-06-26T07:11:08.801387+00:00",
+      "firstAchievementUnlockAt": "2025-04-27T11:58:51+00:00",
+      "lastAchievementUnlockAt": "2025-08-22T01:31:25+00:00",
+      "unlockBurstCount": 0
     },
     {
       "username": "xMisiu",
@@ -38301,7 +38982,10 @@
       "playtimeVisible": true,
       "gamesVisible": true,
       "achievementsPlaytimeHours": 59.37,
-      "popThresholdMetAt": "2026-06-26T07:11:08.801389+00:00"
+      "popThresholdMetAt": "2026-06-26T07:11:08.801389+00:00",
+      "firstAchievementUnlockAt": "2025-03-11T03:26:14+00:00",
+      "lastAchievementUnlockAt": "2025-06-11T01:09:21+00:00",
+      "unlockBurstCount": 2
     },
     {
       "username": "xMisiu",
@@ -38358,7 +39042,10 @@
       "gamesVisible": true,
       "error": null,
       "popThresholdMetAt": "2026-07-06T18:27:00.287472+00:00",
-      "achievementsPlaytimeHours": 13.78
+      "achievementsPlaytimeHours": 13.78,
+      "firstAchievementUnlockAt": "2025-10-14T02:16:47+00:00",
+      "lastAchievementUnlockAt": "2025-11-16T19:22:35+00:00",
+      "unlockBurstCount": 2
     },
     {
       "username": "xMisiu",
@@ -38436,7 +39123,10 @@
       "playtimeVisible": true,
       "gamesVisible": true,
       "achievementsPlaytimeHours": 82.47,
-      "popThresholdMetAt": "2026-06-26T07:11:08.801398+00:00"
+      "popThresholdMetAt": "2026-06-26T07:11:08.801398+00:00",
+      "firstAchievementUnlockAt": "2025-06-24T00:54:17+00:00",
+      "lastAchievementUnlockAt": "2025-10-09T03:01:02+00:00",
+      "unlockBurstCount": 2
     },
     {
       "username": "xMisiu",
@@ -40393,7 +41083,10 @@
       "playtimeVisible": true,
       "gamesVisible": true,
       "achievementsPlaytimeHours": 11.57,
-      "popThresholdMetAt": "2026-06-26T07:11:08.801613+00:00"
+      "popThresholdMetAt": "2026-06-26T07:11:08.801613+00:00",
+      "firstAchievementUnlockAt": "2025-11-27T07:11:19+00:00",
+      "lastAchievementUnlockAt": "2025-11-30T11:41:58+00:00",
+      "unlockBurstCount": 0
     },
     {
       "username": "Youdontknow",
@@ -40859,7 +41552,10 @@
       "playtimeVisible": true,
       "gamesVisible": true,
       "achievementsPlaytimeHours": 2.83,
-      "popThresholdMetAt": "2026-06-26T07:11:08.801670+00:00"
+      "popThresholdMetAt": "2026-06-26T07:11:08.801670+00:00",
+      "firstAchievementUnlockAt": "2024-11-02T19:27:11+00:00",
+      "lastAchievementUnlockAt": "2024-11-10T14:01:06+00:00",
+      "unlockBurstCount": 2
     },
     {
       "username": "Youdontknow",
@@ -40923,15 +41619,18 @@
       "progressUrl": "https://steamcommunity.com/profiles/76561198121640255/stats/1643320/achievements/",
       "visible": true,
       "earnedAchievements": 6,
-      "totalAchievements": 58,
-      "achievementPercent": 10,
+      "totalAchievements": 76,
+      "achievementPercent": 8,
       "playtimeHours": 12.43,
       "error": null,
       "playtimeSource": "steam-web-api",
       "playtimeVisible": true,
       "gamesVisible": true,
       "achievementsPlaytimeHours": 12.43,
-      "popThresholdMetAt": "2026-06-26T07:11:08.801677+00:00"
+      "popThresholdMetAt": "2026-06-26T07:11:08.801677+00:00",
+      "firstAchievementUnlockAt": "2025-11-29T07:23:11+00:00",
+      "lastAchievementUnlockAt": "2025-11-29T18:26:18+00:00",
+      "unlockBurstCount": 0
     },
     {
       "username": "Youdontknow",
@@ -41110,7 +41809,10 @@
       "playtimeVisible": true,
       "gamesVisible": true,
       "achievementsPlaytimeHours": 8.03,
-      "popThresholdMetAt": "2026-06-26T07:11:08.801701+00:00"
+      "popThresholdMetAt": "2026-06-26T07:11:08.801701+00:00",
+      "firstAchievementUnlockAt": "2025-09-30T03:44:56+00:00",
+      "lastAchievementUnlockAt": "2025-09-30T07:37:37+00:00",
+      "unlockBurstCount": 3
     },
     {
       "username": "Youdontknow",
@@ -41239,7 +41941,10 @@
       "playtimeVisible": true,
       "gamesVisible": true,
       "achievementsPlaytimeHours": 6.38,
-      "popThresholdMetAt": "2026-06-26T07:11:08.801717+00:00"
+      "popThresholdMetAt": "2026-06-26T07:11:08.801717+00:00",
+      "firstAchievementUnlockAt": "2025-01-26T21:51:39+00:00",
+      "lastAchievementUnlockAt": "2025-01-29T06:53:31+00:00",
+      "unlockBurstCount": 0
     },
     {
       "username": "Youdontknow",
@@ -41275,7 +41980,10 @@
       "playtimeVisible": true,
       "gamesVisible": true,
       "achievementsPlaytimeHours": 13.85,
-      "popThresholdMetAt": "2026-06-26T07:11:08.801722+00:00"
+      "popThresholdMetAt": "2026-06-26T07:11:08.801722+00:00",
+      "firstAchievementUnlockAt": "2024-12-23T12:40:43+00:00",
+      "lastAchievementUnlockAt": "2024-12-28T15:09:15+00:00",
+      "unlockBurstCount": 0
     },
     {
       "username": "Youdontknow",
@@ -41365,7 +42073,10 @@
       "playtimeVisible": true,
       "gamesVisible": true,
       "achievementsPlaytimeHours": 1.7,
-      "popThresholdMetAt": "2026-06-26T07:11:08.801732+00:00"
+      "popThresholdMetAt": "2026-06-26T07:11:08.801732+00:00",
+      "firstAchievementUnlockAt": "2025-03-29T16:35:10+00:00",
+      "lastAchievementUnlockAt": "2025-03-29T18:14:53+00:00",
+      "unlockBurstCount": 0
     },
     {
       "username": "Youdontknow",
@@ -41383,7 +42094,10 @@
       "playtimeVisible": true,
       "gamesVisible": true,
       "achievementsPlaytimeHours": 3.85,
-      "popThresholdMetAt": "2026-06-26T07:11:08.801735+00:00"
+      "popThresholdMetAt": "2026-06-26T07:11:08.801735+00:00",
+      "firstAchievementUnlockAt": "2025-11-20T05:12:41+00:00",
+      "lastAchievementUnlockAt": "2025-11-20T23:23:53+00:00",
+      "unlockBurstCount": 0
     },
     {
       "username": "Youdontknow",
@@ -41401,7 +42115,10 @@
       "playtimeVisible": true,
       "gamesVisible": true,
       "achievementsPlaytimeHours": 53.4,
-      "popThresholdMetAt": "2026-06-26T07:11:08.801737+00:00"
+      "popThresholdMetAt": "2026-06-26T07:11:08.801737+00:00",
+      "firstAchievementUnlockAt": "2025-01-27T21:13:09+00:00",
+      "lastAchievementUnlockAt": "2025-02-27T09:27:36+00:00",
+      "unlockBurstCount": 2
     },
     {
       "username": "Youdontknow",
@@ -41419,7 +42136,10 @@
       "playtimeVisible": true,
       "gamesVisible": true,
       "achievementsPlaytimeHours": 10.03,
-      "popThresholdMetAt": "2026-06-26T07:11:08.801739+00:00"
+      "popThresholdMetAt": "2026-06-26T07:11:08.801739+00:00",
+      "firstAchievementUnlockAt": "2025-06-27T15:11:38+00:00",
+      "lastAchievementUnlockAt": "2025-06-29T12:20:06+00:00",
+      "unlockBurstCount": 2
     },
     {
       "username": "Youdontknow",
@@ -41446,7 +42166,7 @@
       "progressUrl": "https://steamcommunity.com/profiles/76561198121640255/stats/2742830/achievements/",
       "visible": true,
       "earnedAchievements": 5,
-      "totalAchievements": 59,
+      "totalAchievements": 62,
       "achievementPercent": 8,
       "playtimeHours": 4.93,
       "error": null,
@@ -41454,7 +42174,10 @@
       "playtimeVisible": true,
       "gamesVisible": true,
       "achievementsPlaytimeHours": 4.93,
-      "popThresholdMetAt": "2026-06-26T07:11:08.801742+00:00"
+      "popThresholdMetAt": "2026-06-26T07:11:08.801742+00:00",
+      "firstAchievementUnlockAt": "2025-11-23T04:42:57+00:00",
+      "lastAchievementUnlockAt": "2025-11-29T20:59:53+00:00",
+      "unlockBurstCount": 0
     },
     {
       "username": "Youdontknow",
@@ -41464,15 +42187,18 @@
       "progressUrl": "https://steamcommunity.com/profiles/76561198121640255/stats/2784470/achievements/",
       "visible": true,
       "earnedAchievements": 12,
-      "totalAchievements": 54,
-      "achievementPercent": 22,
+      "totalAchievements": 99,
+      "achievementPercent": 12,
       "playtimeHours": 19.3,
       "error": null,
       "playtimeSource": "steam-web-api",
       "playtimeVisible": true,
       "gamesVisible": true,
       "achievementsPlaytimeHours": 19.3,
-      "popThresholdMetAt": "2026-06-26T07:11:08.801745+00:00"
+      "popThresholdMetAt": "2026-06-26T07:11:08.801745+00:00",
+      "firstAchievementUnlockAt": "2025-11-19T22:13:21+00:00",
+      "lastAchievementUnlockAt": "2025-12-01T13:36:50+00:00",
+      "unlockBurstCount": 2
     },
     {
       "username": "Youdontknow",
@@ -42812,7 +43538,10 @@
       "playtimeSource": "steam-web-api",
       "playtimeVisible": true,
       "gamesVisible": true,
-      "achievementsPlaytimeHours": 8.97
+      "achievementsPlaytimeHours": 8.97,
+      "firstAchievementUnlockAt": "2025-09-30T22:23:42+00:00",
+      "lastAchievementUnlockAt": "2025-10-05T20:28:24+00:00",
+      "unlockBurstCount": 0
     },
     {
       "username": "zettaivanugen",
@@ -43002,15 +43731,18 @@
       "progressUrl": "https://steamcommunity.com/profiles/76561197975039366/stats/1172710/achievements/",
       "visible": true,
       "earnedAchievements": 27,
-      "totalAchievements": 72,
-      "achievementPercent": 38,
+      "totalAchievements": 74,
+      "achievementPercent": 36,
       "playtimeHours": 55.52,
       "error": null,
       "playtimeSource": "steam-web-api",
       "playtimeVisible": true,
       "gamesVisible": true,
       "achievementsPlaytimeHours": 55.52,
-      "popThresholdMetAt": "2026-06-26T07:11:08.801914+00:00"
+      "popThresholdMetAt": "2026-06-26T07:11:08.801914+00:00",
+      "firstAchievementUnlockAt": "2025-07-02T16:40:00+00:00",
+      "lastAchievementUnlockAt": "2025-07-20T21:12:31+00:00",
+      "unlockBurstCount": 4
     },
     {
       "username": "zettaivanugen",
@@ -43145,15 +43877,18 @@
       "progressUrl": "https://steamcommunity.com/profiles/76561197975039366/stats/1285190/achievements/",
       "visible": true,
       "earnedAchievements": 35,
-      "totalAchievements": 49,
-      "achievementPercent": 71,
+      "totalAchievements": 63,
+      "achievementPercent": 56,
       "playtimeHours": 93.3,
       "error": null,
       "playtimeSource": "steam-web-api",
       "playtimeVisible": true,
       "gamesVisible": true,
       "achievementsPlaytimeHours": 93.3,
-      "popThresholdMetAt": "2026-06-26T07:11:08.801929+00:00"
+      "popThresholdMetAt": "2026-06-26T07:11:08.801929+00:00",
+      "firstAchievementUnlockAt": "2025-09-12T19:29:07+00:00",
+      "lastAchievementUnlockAt": "2025-09-29T21:26:27+00:00",
+      "unlockBurstCount": 2
     },
     {
       "username": "zettaivanugen",
@@ -43514,7 +44249,10 @@
       "playtimeSource": "steam-web-api",
       "playtimeVisible": true,
       "gamesVisible": true,
-      "achievementsPlaytimeHours": 11.25
+      "achievementsPlaytimeHours": 11.25,
+      "firstAchievementUnlockAt": "2024-11-24T10:25:38+00:00",
+      "lastAchievementUnlockAt": "2024-12-04T23:04:24+00:00",
+      "unlockBurstCount": 0
     },
     {
       "username": "zettaivanugen",
@@ -43532,7 +44270,10 @@
       "playtimeVisible": true,
       "gamesVisible": true,
       "achievementsPlaytimeHours": 13.17,
-      "popThresholdMetAt": "2026-06-26T07:11:08.801964+00:00"
+      "popThresholdMetAt": "2026-06-26T07:11:08.801964+00:00",
+      "firstAchievementUnlockAt": "2025-01-26T16:48:51+00:00",
+      "lastAchievementUnlockAt": "2025-02-06T23:23:00+00:00",
+      "unlockBurstCount": 2
     },
     {
       "username": "zettaivanugen",
@@ -43606,7 +44347,10 @@
       "playtimeVisible": true,
       "gamesVisible": true,
       "achievementsPlaytimeHours": 43.23,
-      "popThresholdMetAt": "2026-06-26T07:11:08.801971+00:00"
+      "popThresholdMetAt": "2026-06-26T07:11:08.801971+00:00",
+      "firstAchievementUnlockAt": "2025-02-07T10:58:57+00:00",
+      "lastAchievementUnlockAt": "2025-02-12T14:28:36+00:00",
+      "unlockBurstCount": 2
     },
     {
       "username": "zettaivanugen",
@@ -43624,7 +44368,10 @@
       "playtimeVisible": true,
       "gamesVisible": true,
       "achievementsPlaytimeHours": 50.23,
-      "popThresholdMetAt": "2026-06-26T07:11:08.801973+00:00"
+      "popThresholdMetAt": "2026-06-26T07:11:08.801973+00:00",
+      "firstAchievementUnlockAt": "2024-12-09T09:13:11+00:00",
+      "lastAchievementUnlockAt": "2026-08-24T08:14:27+00:00",
+      "unlockBurstCount": 10
     },
     {
       "username": "zettaivanugen",
@@ -43663,7 +44410,10 @@
       "playtimeVisible": true,
       "gamesVisible": true,
       "achievementsPlaytimeHours": 13.15,
-      "popThresholdMetAt": "2026-06-26T07:11:08.801976+00:00"
+      "popThresholdMetAt": "2026-06-26T07:11:08.801976+00:00",
+      "firstAchievementUnlockAt": "2025-07-01T20:49:58+00:00",
+      "lastAchievementUnlockAt": "2025-07-14T17:31:36+00:00",
+      "unlockBurstCount": 0
     },
     {
       "username": "zettaivanugen",
@@ -43681,7 +44431,10 @@
       "playtimeVisible": true,
       "gamesVisible": true,
       "achievementsPlaytimeHours": 6.33,
-      "popThresholdMetAt": "2026-06-26T07:11:08.801979+00:00"
+      "popThresholdMetAt": "2026-06-26T07:11:08.801979+00:00",
+      "firstAchievementUnlockAt": "2025-11-13T14:00:58+00:00",
+      "lastAchievementUnlockAt": "2025-11-13T21:50:28+00:00",
+      "unlockBurstCount": 0
     },
     {
       "username": "zettaivanugen",
@@ -43741,7 +44494,10 @@
       "playtimeVisible": true,
       "gamesVisible": true,
       "achievementsPlaytimeHours": 3.27,
-      "popThresholdMetAt": "2026-06-26T07:11:08.801982+00:00"
+      "popThresholdMetAt": "2026-06-26T07:11:08.801982+00:00",
+      "firstAchievementUnlockAt": "2025-07-21T22:39:57+00:00",
+      "lastAchievementUnlockAt": "2025-07-23T22:22:58+00:00",
+      "unlockBurstCount": 3
     },
     {
       "username": "zettaivanugen",
@@ -72201,27 +72957,27 @@
   "activeOnly": true,
   "refreshedMonth": null,
   "refreshedScope": "all",
-  "libraryUpdatedAt": "2026-11-30T23:15:48.290641+00:00",
+  "libraryUpdatedAt": "2026-12-01T15:59:18.733622+00:00",
   "libraryStats": {
-    "durationSeconds": 7.15,
+    "durationSeconds": 10.31,
     "targetProfiles": 23,
     "refreshedProfiles": 23,
     "errorProfiles": 0,
     "missingApiProfiles": 0,
     "totalProfiles": 23,
-    "totalPlaytimeRows": 14653
+    "totalPlaytimeRows": 14654
   },
   "stats": {
-    "durationSeconds": 103.76,
+    "durationSeconds": 142.32,
     "targetWins": 2427,
     "uniqueProgressTargets": 2422,
     "libraryPlaytimeHits": 2413,
-    "cachedReuses": 2204,
-    "achievementSuccesses": 171,
+    "cachedReuses": 2118,
+    "achievementSuccesses": 257,
     "achievementErrors": 47,
-    "cachedFallbacks": 46,
-    "unlockBackfills": 100,
-    "activityEventsRecorded": 5,
+    "cachedFallbacks": 47,
+    "unlockBackfills": 250,
+    "activityEventsRecorded": 3,
     "hltbTitlesRequested": 1306,
     "hltbResultsAvailable": 4062
   }
