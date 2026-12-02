@@ -8895,7 +8895,7 @@ function buildFocusedClockBarMarkup(gameItem) {
   if (lastPlayedIsExact && effectiveLastPlayedAt) {
     lastPlayedMarkup = `<span class="activity-fclock-item"><span class="activity-fclock-label">Stopped playing:</span> <strong>${escapeHtml(formatStampReadable(effectiveLastPlayedAt))}</strong></span>`;
   } else if (estimatedStopAt) {
-    lastPlayedMarkup = `<span class="activity-fclock-item" title="Estimated earliest stop time based on 1st achievement + hours logged on that day"><span class="activity-fclock-label">Est. stopped:</span> <strong>~${escapeHtml(formatStampReadable(estimatedStopAt))}</strong></span>`;
+    lastPlayedMarkup = `<span class="activity-fclock-item" title="Last 4h snapshot that logged playtime with no new achievement"><span class="activity-fclock-label">Last play seen:</span> <strong>${escapeHtml(formatStampReadable(estimatedStopAt))}</strong></span>`;
   } else if (effectiveLastPlayedAt) {
     lastPlayedMarkup = `<span class="activity-fclock-item"><span class="activity-fclock-label">Last snapshot:</span> <strong>${escapeHtml(formatStampReadable(effectiveLastPlayedAt))}</strong></span>`;
   }
