@@ -9229,6 +9229,76 @@ function renderMonthCalendarGrid(memberBuckets, selectedYear, selectedMonth, isF
   `;
 }
 
+// Estimates when play stopped and how many hours were played after the last achievement.
+// Anchor = the newest snapshot window that unlocked something. Hours in that window are
+// split into (before/during achievements) vs (after last unlock) using the unlock clocks and
+// wall-clock limits. Later windows with NO new achievement only add their own logged hours.
+function estimateAfterLastAch(entries, lastUnlockAt, firstUnlockAt) {
+  const list = (entries || [])
+    .slice()
+    .sort((a, b) => Date.parse(a.at || 0) - Date.parse(b.at || 0));
+  let anchorIdx = -1;
+  for (let i = list.length - 1; i >= 0; i--) {
+    if (Number(list[i].deltaAchievements || 0) > 0) {
+      anchorIdx = i;
+      break;
+    }
+  }
+  if (anchorIdx < 0) {
+    return null;
+  }
+  const anc = list[anchorIdx];
+  const dh = Math.max(0, Number(anc.deltaHours || 0));
+  const atMs = Date.parse(anc.at);
+  const prevMs = anc.prevAt ? Date.parse(anc.prevAt) : NaN;
+  const uLastIso = anc.windowLastUnlockAt || lastUnlockAt;
+  const uLastMs = Date.parse(uLastIso);
+  if (!Number.isFinite(uLastMs)) {
+    return null;
+  }
+  const firstIso = anc.windowFirstUnlockAt || (anchorIdx === 0 ? firstUnlockAt : null);
+  const firstMs = firstIso ? Date.parse(firstIso) : NaN;
+  const maxWallAfterLast = Number.isFinite(atMs) && atMs > uLastMs ? (atMs - uLastMs) / 3600000 : Infinity;
+  const wallFromPrev = Number.isFinite(prevMs) && uLastMs >= prevMs ? (uLastMs - prevMs) / 3600000 : Infinity;
+
+  let anchorAfter;
+  if (Number.isFinite(firstMs) && firstMs < uLastMs && (!Number.isFinite(prevMs) || firstMs >= prevMs - 60000)) {
+    const rem = Math.max(0, dh - (uLastMs - firstMs) / 3600000);
+    const maxBeforeFirst = Number.isFinite(prevMs) ? Math.max(0, (firstMs - prevMs) / 3600000) : Infinity;
+    const leadIn = Math.min(rem * 0.5, 0.25, maxBeforeFirst);
+    anchorAfter = Math.min(rem - leadIn, maxWallAfterLast);
+  } else if (dh > wallFromPrev) {
+    anchorAfter = Math.min(dh - wallFromPrev, maxWallAfterLast);
+  } else {
+    anchorAfter = Math.min(dh - Math.min(dh * 0.5, 0.35, wallFromPrev), maxWallAfterLast);
+  }
+  anchorAfter = Math.max(0, anchorAfter);
+
+  let stopMs = uLastMs + anchorAfter * 3600000;
+  let extraAfter = 0;
+  for (let k = anchorIdx + 1; k < list.length; k++) {
+    const ek = list[k];
+    const ekDh = Number(ek.deltaHours || 0);
+    if (ekDh <= 0) {
+      continue;
+    }
+    extraAfter += ekDh;
+    const ekAt = Date.parse(ek.at);
+    const ekPrev = ek.prevAt ? Date.parse(ek.prevAt) : NaN;
+    if (Number.isFinite(ekPrev) && ekPrev - stopMs <= 0.5 * 3600000) {
+      stopMs = Math.min(ekAt, Math.max(stopMs, ekPrev) + ekDh * 3600000);
+    } else if (Number.isFinite(ekPrev) && ekAt - ekPrev <= 6 * 3600000) {
+      stopMs = Math.round((Math.min(ekAt, ekPrev + ekDh * 3600000) + ekAt) / 2);
+    } else if (Number.isFinite(ekAt)) {
+      stopMs = ekAt;
+    }
+  }
+  return {
+    stopAt: new Date(stopMs).toISOString(),
+    hoursAfter: Math.round((anchorAfter + extraAfter) * 100) / 100,
+  };
+}
+
 function renderActivityPage() {
   if (!elements.activityMembers) {
     return;
@@ -9456,53 +9526,19 @@ function renderActivityPage() {
       let unbackedSingleDayHours = 0;
       let estimatedStopAt = null;
       if (hasRemaining && currentEarnedAch > 0 && lastUnlockAt) {
-        const uMs = Date.parse(lastUnlockAt);
-        if (Number.isFinite(uMs)) {
-          // Only compare wall-clock stop vs unlock when they occurred on the SAME calendar day
-          // (so reopening an old game years later for 2 minutes never produces a bogus multi-year timer!)
-          if (lastPlayedIsExact && effectiveLastPlayedAt && isSameLocalDay(lastUnlockAt, effectiveLastPlayedAt)) {
+        const flatEntries = pg.days.flatMap((d) => d.entries);
+        const est = estimateAfterLastAch(flatEntries, lastUnlockAt, firstUnlockAt);
+        if (est) {
+          let afterHours = est.hoursAfter;
+          estimatedStopAt = est.stopAt;
+          if (lastPlayedIsExact && effectiveLastPlayedAt) {
             const pMs = Date.parse(effectiveLastPlayedAt);
-            if (Number.isFinite(pMs) && pMs > uMs) {
-              const latestDayHrs = pg.days[pg.days.length - 1]?.deltaHours || 0;
-              sameSessionAfterAchHours = Math.round(Math.min(latestDayHrs, (pMs - uMs) / 3600000) * 100) / 100;
+            const uMs = Date.parse(lastUnlockAt);
+            if (Number.isFinite(pMs) && Number.isFinite(uMs) && pMs > uMs) {
+              afterHours = Math.min(afterHours, Math.round(((pMs - uMs) / 3600000) * 100) / 100);
             }
           }
-          // For single-day or per-day play where Steam hides exact rtime_last_played:
-          // compare day's playtime against the achievement span (lastUnlock - firstUnlock) on that day!
-          for (const d of pg.days) {
-            const dFirst = d.dayFirstUnlockAt || (pg.days.length === 1 ? firstUnlockAt : null);
-            const dLast = d.dayLastUnlockAt || (pg.days.length === 1 ? lastUnlockAt : null);
-            if (dFirst && dLast && d.deltaHours >= 1) {
-              const fMs = Date.parse(dFirst);
-              const lMs = Date.parse(dLast);
-              if (Number.isFinite(fMs) && Number.isFinite(lMs) && lMs >= fMs && (lMs - fMs) <= 24 * 3600000) {
-                const achSpanHrs = (lMs - fMs) / 3600000;
-                const excess = Math.max(0, d.deltaHours - achSpanHrs - 0.35);
-                if (excess > unbackedSingleDayHours) {
-                  unbackedSingleDayHours = Math.round(excess * 100) / 100;
-                }
-                if (!lastPlayedIsExact && d === pg.days[pg.days.length - 1]) {
-                  const snapMs = Date.parse(d.sampleIso);
-                  const estMs = fMs + d.deltaHours * 3600000;
-                  estimatedStopAt = new Date(Number.isFinite(snapMs) ? Math.min(snapMs, estMs) : estMs).toISOString();
-                }
-              }
-            }
-          }
-          // Sum actual playtime hours logged in snapshots strictly after lastUnlockAt
-          for (const d of pg.days) {
-            for (const e of d.entries) {
-              const atMs = Date.parse(e.at);
-              const prevMs = e.prevAt ? Date.parse(e.prevAt) : NaN;
-              if (Number(e.deltaHours || 0) <= 0) {
-                continue;
-              }
-              if (Number(e.deltaAchievements || 0) === 0 && ((Number.isFinite(prevMs) && prevMs >= uMs - 60000) || (Number.isFinite(atMs) && atMs > uMs + 3600000))) {
-                hoursLoggedAfterLastAch += Number(e.deltaHours || 0);
-              }
-            }
-          }
-          hoursLoggedAfterLastAch = Math.round(hoursLoggedAfterLastAch * 100) / 100;
+          hoursLoggedAfterLastAch = afterHours;
         }
       }
 
