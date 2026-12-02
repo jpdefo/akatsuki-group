@@ -8877,9 +8877,6 @@ function buildFocusedClockBarMarkup(gameItem) {
     totalAch,
     currentEarnedAch,
     periodAfterHours,
-    sameSessionAfterAchHours,
-    hoursLoggedAfterLastAch,
-    unbackedSingleDayHours,
   } = gameItem;
 
   const firstUnlockMarkup = firstUnlockAt
@@ -8900,19 +8897,11 @@ function buildFocusedClockBarMarkup(gameItem) {
     lastPlayedMarkup = `<span class="activity-fclock-item"><span class="activity-fclock-label">Last snapshot:</span> <strong>${escapeHtml(formatStampReadable(effectiveLastPlayedAt))}</strong></span>`;
   }
 
-  // Reopen-safe difference: measure actual playtime logged after the last achievement
-  // (or excess hours beyond the achievement span within a single-day marathon), never multi-year calendar days!
-  const playedAfterAch = Math.max(hoursLoggedAfterLastAch, sameSessionAfterAchHours, unbackedSingleDayHours);
   let diffBadge = "";
   if (fullyCompleted) {
     diffBadge = `<span class="activity-diff-pill is-complete">★ All ${totalAch || currentEarnedAch} achievements completed</span>`;
   } else if (totalAch > 0 && currentEarnedAch === 0 && periodAfterHours >= 0.5) {
     diffBadge = `<span class="activity-diff-pill is-gap">0 achievements in ${escapeHtml(formatPlayDelta(periodAfterHours))} played</span>`;
-  } else if (lastUnlockAt && playedAfterAch >= 0.25) {
-    const warnClass = playedAfterAch >= 3 ? "is-gap" : "is-neutral";
-    diffBadge = `<span class="activity-diff-pill ${warnClass}">+${escapeHtml(formatPlayDelta(playedAfterAch))} played after last ach</span>`;
-  } else if (lastUnlockAt && effectiveLastPlayedAt) {
-    diffBadge = `<span class="activity-diff-pill is-ok">No extra hours after last ach</span>`;
   }
 
   if (!firstUnlockMarkup && !lastUnlockMarkup && !lastPlayedMarkup && !diffBadge) {
@@ -9229,49 +9218,6 @@ function renderMonthCalendarGrid(memberBuckets, selectedYear, selectedMonth, isF
   `;
 }
 
-// Hours played AFTER the last achievement, using only hard data: later snapshot windows that
-// logged playtime but unlocked nothing. Hours inside the window that contains the last unlock
-// are never guessed (we can't know how much came before/after the unlock), so they count as 0.
-function estimateAfterLastAch(entries, lastUnlockAt) {
-  const list = (entries || [])
-    .slice()
-    .sort((a, b) => Date.parse(a.at || 0) - Date.parse(b.at || 0));
-  let anchorIdx = -1;
-  for (let i = list.length - 1; i >= 0; i--) {
-    if (Number(list[i].deltaAchievements || 0) > 0) {
-      anchorIdx = i;
-      break;
-    }
-  }
-  if (anchorIdx < 0) {
-    return null;
-  }
-  const uLastMs = Date.parse(list[anchorIdx].windowLastUnlockAt || lastUnlockAt);
-  if (!Number.isFinite(uLastMs)) {
-    return null;
-  }
-  let extraAfter = 0;
-  let lastWindowAtMs = NaN;
-  for (let k = anchorIdx + 1; k < list.length; k++) {
-    const dh = Number(list[k].deltaHours || 0);
-    if (dh > 0) {
-      extraAfter += dh;
-      lastWindowAtMs = Date.parse(list[k].at);
-    }
-  }
-  if (extraAfter <= 0) {
-    return { stopAt: null, hoursAfter: 0 };
-  }
-  // Can't have played longer than the wall-clock time between the last unlock and the last window.
-  if (Number.isFinite(lastWindowAtMs) && lastWindowAtMs > uLastMs) {
-    extraAfter = Math.min(extraAfter, (lastWindowAtMs - uLastMs) / 3600000);
-  }
-  return {
-    stopAt: Number.isFinite(lastWindowAtMs) ? new Date(lastWindowAtMs).toISOString() : null,
-    hoursAfter: Math.round(extraAfter * 100) / 100,
-  };
-}
-
 function renderActivityPage() {
   if (!elements.activityMembers) {
     return;
@@ -9494,24 +9440,20 @@ function renderActivityPage() {
       const firstUnlockAt = storedProgress?.firstAchievementUnlockAt || dayFirstFallback;
       const lastUnlockAt = storedProgress?.lastAchievementUnlockAt || dayLastFallback;
 
-      let sameSessionAfterAchHours = 0;
-      let hoursLoggedAfterLastAch = 0;
-      let unbackedSingleDayHours = 0;
       let estimatedStopAt = null;
       if (hasRemaining && currentEarnedAch > 0 && lastUnlockAt) {
         const flatEntries = pg.days.flatMap((d) => d.entries);
-        const est = estimateAfterLastAch(flatEntries, lastUnlockAt);
-        if (est) {
-          let afterHours = est.hoursAfter;
-          estimatedStopAt = est.stopAt;
-          if (lastPlayedIsExact && effectiveLastPlayedAt) {
-            const pMs = Date.parse(effectiveLastPlayedAt);
-            const uMs = Date.parse(lastUnlockAt);
-            if (Number.isFinite(pMs) && Number.isFinite(uMs) && pMs > uMs) {
-              afterHours = Math.min(afterHours, Math.round(((pMs - uMs) / 3600000) * 100) / 100);
-            }
+        const lastUnlockMs = Date.parse(lastUnlockAt);
+        let anchorIdx = -1;
+        for (let i = flatEntries.length - 1; i >= 0; i--) {
+          if (Number(flatEntries[i].deltaAchievements || 0) > 0) {
+            anchorIdx = i;
+            break;
           }
-          hoursLoggedAfterLastAch = afterHours;
+        }
+        const laterPlay = flatEntries.slice(anchorIdx + 1).filter((e) => Number(e.deltaHours || 0) > 0);
+        if (anchorIdx >= 0 && laterPlay.length && Date.parse(laterPlay[laterPlay.length - 1].at) > lastUnlockMs) {
+          estimatedStopAt = laterPlay[laterPlay.length - 1].at;
         }
       }
 
@@ -9564,9 +9506,6 @@ function renderActivityPage() {
         effectiveLastPlayedAt,
         estimatedStopAt,
         lastPlayedIsExact,
-        sameSessionAfterAchHours,
-        hoursLoggedAfterLastAch,
-        unbackedSingleDayHours,
         lastDayMs,
       });
     }
