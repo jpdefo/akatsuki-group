@@ -8871,6 +8871,7 @@ function buildFocusedClockBarMarkup(gameItem) {
     firstUnlockAt,
     lastUnlockAt,
     effectiveLastPlayedAt,
+    estimatedStopAt,
     lastPlayedIsExact,
     fullyCompleted,
     totalAch,
@@ -8878,6 +8879,7 @@ function buildFocusedClockBarMarkup(gameItem) {
     periodAfterHours,
     sameSessionAfterAchHours,
     hoursLoggedAfterLastAch,
+    unbackedSingleDayHours,
   } = gameItem;
 
   const firstUnlockMarkup = firstUnlockAt
@@ -8886,16 +8888,21 @@ function buildFocusedClockBarMarkup(gameItem) {
   const lastUnlockMarkup = lastUnlockAt
     ? `<span class="activity-fclock-item"><span class="activity-fclock-label">Last ach:</span> <strong>${escapeHtml(formatStampReadable(lastUnlockAt))}</strong></span>`
     : totalAch > 0
-      ? `<span class="activity-fclock-item"><span class="activity-fclock-label">Last ach:</span> <span>${currentEarnedAch > 0 ? "Pending sync" : "None yet"}</span></span>`
+      ? `<span class="activity-fclock-item"><span class="activity-fclock-label">Last ach:</span> <span>${currentEarnedAch > 0 ? "Refreshing..." : "None yet"}</span></span>`
       : "";
-  const lastPlayedSuffix = effectiveLastPlayedAt && !lastPlayedIsExact ? " (snapshot)" : "";
-  const lastPlayedMarkup = effectiveLastPlayedAt
-    ? `<span class="activity-fclock-item"><span class="activity-fclock-label">Last played:</span> <strong>${escapeHtml(formatStampReadable(effectiveLastPlayedAt))}</strong><small>${escapeHtml(lastPlayedSuffix)}</small></span>`
-    : "";
+
+  let lastPlayedMarkup = "";
+  if (lastPlayedIsExact && effectiveLastPlayedAt) {
+    lastPlayedMarkup = `<span class="activity-fclock-item"><span class="activity-fclock-label">Stopped playing:</span> <strong>${escapeHtml(formatStampReadable(effectiveLastPlayedAt))}</strong></span>`;
+  } else if (estimatedStopAt) {
+    lastPlayedMarkup = `<span class="activity-fclock-item" title="Estimated earliest stop time based on 1st achievement + hours logged on that day"><span class="activity-fclock-label">Est. stopped:</span> <strong>~${escapeHtml(formatStampReadable(estimatedStopAt))}</strong></span>`;
+  } else if (effectiveLastPlayedAt) {
+    lastPlayedMarkup = `<span class="activity-fclock-item"><span class="activity-fclock-label">Last snapshot:</span> <strong>${escapeHtml(formatStampReadable(effectiveLastPlayedAt))}</strong></span>`;
+  }
 
   // Reopen-safe difference: measure actual playtime logged after the last achievement
-  // (plus same-day post-achievement session time), never multi-year calendar days across reopens!
-  const playedAfterAch = Math.max(hoursLoggedAfterLastAch, sameSessionAfterAchHours);
+  // (or excess hours beyond the achievement span within a single-day marathon), never multi-year calendar days!
+  const playedAfterAch = Math.max(hoursLoggedAfterLastAch, sameSessionAfterAchHours, unbackedSingleDayHours);
   let diffBadge = "";
   if (fullyCompleted) {
     diffBadge = `<span class="activity-diff-pill is-complete">★ All ${totalAch || currentEarnedAch} achievements completed</span>`;
@@ -9439,21 +9446,47 @@ function renderActivityPage() {
       const effectiveLastPlayedAt =
         storedProgress?.lastPlayedAt || storedProgress?.lastPlaytimeChangeAt || latestOverallPlayAt || null;
       const lastPlayedIsExact = Boolean(storedProgress?.lastPlayedAt);
-      const firstUnlockAt = storedProgress?.firstAchievementUnlockAt || null;
-      const lastUnlockAt = storedProgress?.lastAchievementUnlockAt || null;
+      const dayFirstFallback = pg.days.find((d) => d.dayFirstUnlockAt)?.dayFirstUnlockAt || null;
+      const dayLastFallback = [...pg.days].reverse().find((d) => d.dayLastUnlockAt)?.dayLastUnlockAt || null;
+      const firstUnlockAt = storedProgress?.firstAchievementUnlockAt || dayFirstFallback;
+      const lastUnlockAt = storedProgress?.lastAchievementUnlockAt || dayLastFallback;
 
       let sameSessionAfterAchHours = 0;
       let hoursLoggedAfterLastAch = 0;
+      let unbackedSingleDayHours = 0;
+      let estimatedStopAt = null;
       if (hasRemaining && currentEarnedAch > 0 && lastUnlockAt) {
         const uMs = Date.parse(lastUnlockAt);
         if (Number.isFinite(uMs)) {
           // Only compare wall-clock stop vs unlock when they occurred on the SAME calendar day
           // (so reopening an old game years later for 2 minutes never produces a bogus multi-year timer!)
-          if (effectiveLastPlayedAt && isSameLocalDay(lastUnlockAt, effectiveLastPlayedAt)) {
+          if (lastPlayedIsExact && effectiveLastPlayedAt && isSameLocalDay(lastUnlockAt, effectiveLastPlayedAt)) {
             const pMs = Date.parse(effectiveLastPlayedAt);
             if (Number.isFinite(pMs) && pMs > uMs) {
               const latestDayHrs = pg.days[pg.days.length - 1]?.deltaHours || 0;
               sameSessionAfterAchHours = Math.round(Math.min(latestDayHrs, (pMs - uMs) / 3600000) * 100) / 100;
+            }
+          }
+          // For single-day or per-day play where Steam hides exact rtime_last_played:
+          // compare day's playtime against the achievement span (lastUnlock - firstUnlock) on that day!
+          for (const d of pg.days) {
+            const dFirst = d.dayFirstUnlockAt || (pg.days.length === 1 ? firstUnlockAt : null);
+            const dLast = d.dayLastUnlockAt || (pg.days.length === 1 ? lastUnlockAt : null);
+            if (dFirst && dLast && d.deltaHours >= 1) {
+              const fMs = Date.parse(dFirst);
+              const lMs = Date.parse(dLast);
+              if (Number.isFinite(fMs) && Number.isFinite(lMs) && lMs >= fMs && (lMs - fMs) <= 24 * 3600000) {
+                const achSpanHrs = (lMs - fMs) / 3600000;
+                const excess = Math.max(0, d.deltaHours - achSpanHrs - 0.35);
+                if (excess > unbackedSingleDayHours) {
+                  unbackedSingleDayHours = Math.round(excess * 100) / 100;
+                }
+                if (!lastPlayedIsExact && d === pg.days[pg.days.length - 1]) {
+                  const snapMs = Date.parse(d.sampleIso);
+                  const estMs = fMs + d.deltaHours * 3600000;
+                  estimatedStopAt = new Date(Number.isFinite(snapMs) ? Math.min(snapMs, estMs) : estMs).toISOString();
+                }
+              }
             }
           }
           // Sum actual playtime hours logged in snapshots strictly after lastUnlockAt
@@ -9520,9 +9553,11 @@ function renderActivityPage() {
         firstUnlockAt,
         lastUnlockAt,
         effectiveLastPlayedAt,
+        estimatedStopAt,
         lastPlayedIsExact,
         sameSessionAfterAchHours,
         hoursLoggedAfterLastAch,
+        unbackedSingleDayHours,
         lastDayMs,
       });
     }

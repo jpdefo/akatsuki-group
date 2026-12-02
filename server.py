@@ -2860,6 +2860,9 @@ def refresh_steam_progress(
     existing_progress_payload = load_json(PROGRESS_PATH, empty_progress_payload())
     progress_cache = build_progress_cache(existing_progress_payload)
     previous_progress_snapshot = {key: dict(val) for key, val in progress_cache.items()}
+    activity_tracked_keys = set(
+        normalize_activity_payload(load_json(ACTIVITY_PATH, empty_activity_payload())).get("games", {}).keys()
+    )
     steam_api_key = get_steam_api_key()
     steam_id_cache: dict[str, str] = {}
     unlock_times_by_key: dict[tuple[str, int], list[int]] = {}
@@ -2967,11 +2970,14 @@ def refresh_steam_progress(
         )
         last_played_ts = iso_to_unix_ts(api_last_played) if api_last_played else None
         played_last_24h = bool(last_played_ts and (time.time() - last_played_ts) <= 86400)
-        needs_unlock_backfill = (
+        is_activity_game = f"{steam_profile}|{int(app_id)}" in activity_tracked_keys
+        missing_unlock_ts = (
             bool(cached_item)
             and "lastAchievementUnlockAt" not in cached_item
             and parse_int(cached_item.get("earnedAchievements"), 0) > 0
-            and unlock_backfills < UNLOCK_BACKFILL_LIMIT
+        )
+        needs_unlock_backfill = missing_unlock_ts and (
+            is_activity_game or unlock_backfills < UNLOCK_BACKFILL_LIMIT
         )
         if (
             cached_item
@@ -2986,7 +2992,7 @@ def refresh_steam_progress(
             progress_cache[(steam_profile, int(app_id))] = item
             cached_reuses += 1
             continue
-        if needs_unlock_backfill and playtime_unchanged:
+        if needs_unlock_backfill and playtime_unchanged and not is_activity_game:
             unlock_backfills += 1
 
         try:
