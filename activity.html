@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Akatsuki Play Activity</title>
     <link rel="icon" type="image/png" href="akatsuki.png" />
-    <link rel="stylesheet" href="styles.css?v=20261130-complete-clocks" />
+    <link rel="stylesheet" href="styles.css?v=20261202-clean-ux2" />
   </head>
   <body>
     <div class="app-shell">
@@ -33,7 +33,7 @@
             <div>
               <h2>Member play activity</h2>
               <p class="section-copy">
-                Everything each member played during the selected month across all won games — hover any day block in a game's bar for session details.
+                Daily playtime and achievements across won games. Switch between game cards, daily journal, or the full month calendar grid.
               </p>
             </div>
             <div class="activity-heading-pills">
@@ -45,9 +45,10 @@
           <div id="activity-summary-cards" class="summary-grid activity-summary-grid"></div>
 
           <div class="penalties-controls activity-controls-row">
-            <div id="activity-group-mode" class="segmented" role="group" aria-label="Group inside member">
+            <div id="activity-group-mode" class="segmented" role="group" aria-label="Activity layout">
               <button type="button" class="segmented-option is-active" data-activity-group="game">By game</button>
               <button type="button" class="segmented-option" data-activity-group="day">By day</button>
+              <button type="button" class="segmented-option" data-activity-group="grid">Month grid</button>
             </div>
             <div class="penalties-controls-right">
               <label class="inline-filter">
@@ -93,6 +94,6 @@
       </div>
     </template>
 
-    <script type="module" src="app.js?v=20261130-complete-clocks"></script>
+    <script type="module" src="app.js?v=20261202-clean-ux2"></script>
   </body>
 </html>

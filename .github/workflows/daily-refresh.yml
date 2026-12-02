@@ -2,9 +2,15 @@ name: Daily data refresh
 
 on:
   schedule:
-    # 6 times a day (every 4 hours at :15 UTC: 00:15, 04:15, 08:15, 12:15, 16:15, 20:15).
-    # Off-minute :15 avoids GitHub Actions top-of-the-hour cron queue delays.
-    - cron: "15 */4 * * *"
+    # 6 distinct daily cron slots at staggered off-quarter minutes so GitHub
+    # registers independent triggers and avoids :00/:15/:30/:45 queue spikes.
+    # For zero-delay runs, trigger workflow_dispatch from cron-job.org (see Admin).
+    - cron: "17 0 * * *"
+    - cron: "23 4 * * *"
+    - cron: "19 8 * * *"
+    - cron: "29 12 * * *"
+    - cron: "17 16 * * *"
+    - cron: "23 20 * * *"
   workflow_dispatch:
 
 permissions:

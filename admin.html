@@ -73,6 +73,17 @@
               <code>jpdefo/akatsuki-group</code> won't appear for anyone but the owner. (The owner may instead use a
               fine-grained token scoped to this repo with <code>Contents: Read and write</code>.)
             </span>
+            <details class="rule-details" style="margin-top: 8px; width: 100%;">
+              <summary>Exact 4-hour updates via cron-job.org (optional, bypasses GitHub cron delays)</summary>
+              <div class="meta-line sync-hint" style="margin-top: 6px;">
+                GitHub's free <code>schedule</code> queue can delay cron runs by several hours. An external <code>POST</code> to
+                <code>workflow_dispatch</code> starts in ~3 seconds:
+                <br />1. Create a free job at <strong>cron-job.org</strong> every 4 hours (<code>0 */4 * * *</code>).
+                <br />2. <strong>URL:</strong> <code>https://api.github.com/repos/jpdefo/akatsuki-group/actions/workflows/daily-refresh.yml/dispatches</code>
+                <br />3. <strong>Request method:</strong> <code>POST</code> · <strong>Body:</strong> <code>{"ref":"main"}</code>
+                <br />4. <strong>Headers:</strong> <code>Accept: application/vnd.github+json</code>, <code>Content-Type: application/json</code>, and <code>Authorization: Bearer &lt;YOUR_GITHUB_TOKEN&gt;</code> (fine-grained token on <code>jpdefo/akatsuki-group</code> with <code>Actions: Read and write</code>).
+              </div>
+            </details>
           </div>
         </section>
       </main>

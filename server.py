@@ -2571,6 +2571,27 @@ def record_steam_activity(
             }
             continue
 
+        # Retroactively enrich historical entries with exact Steam achievement unlock times
+        # whenever unlockTimes were fetched for this game (including during unlock backfills).
+        if unlock_times_by_key and (steam_profile, app_id) in unlock_times_by_key and gkey in games:
+            raw_unlocks_all = sorted(unlock_times_by_key.get((steam_profile, app_id)) or [])
+            if raw_unlocks_all:
+                for hist_entry in games[gkey].get("entries") or []:
+                    a_pair = hist_entry.get("a") or [0, 0]
+                    if len(a_pair) >= 2 and a_pair[1] > a_pair[0] and not hist_entry.get("u2"):
+                        h_prev_ts = iso_to_unix_ts(hist_entry.get("prevAt"))
+                        h_at_ts = iso_to_unix_ts(hist_entry.get("at"))
+                        if h_at_ts:
+                            matched = [
+                                ts
+                                for ts in raw_unlocks_all
+                                if (h_prev_ts is None or ts > h_prev_ts - 3600) and ts <= h_at_ts + 300
+                            ]
+                            if matched:
+                                hist_entry["u1"] = unix_ts_to_iso(matched[0])
+                                hist_entry["u2"] = unix_ts_to_iso(matched[-1])
+                                recorded += 1
+
         if not prev:
             continue
         old_hours = prev.get("playtimeHours")
@@ -2612,15 +2633,19 @@ def record_steam_activity(
                 window_first_unlock = unix_ts_to_iso(window_ts[0])
                 window_last_unlock = unix_ts_to_iso(window_ts[-1])
 
+        api_stop = item.get("lastPlayedAt")
+        api_stop_ts = iso_to_unix_ts(api_stop) if api_stop else None
+        has_fresh_exact_stop = bool(api_stop and api_stop_ts and (prev_run_ts is None or api_stop_ts >= prev_run_ts - 3600))
+
         entry = {
             "at": run_at,
             "prevAt": prev_run_at,
             "h": [round(float(old_hours), 2), round(float(new_hours), 2)],
             "a": [old_ach, new_ach],
             "t": parse_int(item.get("totalAchievements"), 0),
+            "stop": api_stop if has_fresh_exact_stop else run_at,
+            "stopExact": has_fresh_exact_stop,
         }
-        if item.get("lastPlayedAt"):
-            entry["stop"] = item["lastPlayedAt"]
         if window_first_unlock:
             entry["u1"] = window_first_unlock
         if window_last_unlock:

@@ -8711,6 +8711,21 @@ function buildGameSessionsAndDays(gameEntries) {
     const deltaAchievements = dayEntries.reduce((s, e) => s + Number(e.deltaAchievements || 0), 0);
     const daySessions = chronologicalSessions.filter((s) => s.dayKey === dayKey);
     const sampleIso = last.lastPlayedAt || last.at;
+
+    // Per-day frozen clocks (never overwritten if the player reopens the game on a later date)
+    const dayUnlocksFirst = dayEntries.map((e) => e.windowFirstUnlockAt).filter(Boolean).sort();
+    const dayUnlocksLast = dayEntries.map((e) => e.windowLastUnlockAt).filter(Boolean).sort();
+    const dayFirstUnlockAt = dayUnlocksFirst[0] || null;
+    const dayLastUnlockAt = dayUnlocksLast.length ? dayUnlocksLast[dayUnlocksLast.length - 1] : null;
+    const dayStoppedAt = last.lastPlayedAt || last.at || null;
+    let sameDayAfterAchHours = 0;
+    if (dayLastUnlockAt && dayStoppedAt && isSameLocalDay(dayLastUnlockAt, dayStoppedAt)) {
+      const diffHrs = (Date.parse(dayStoppedAt) - Date.parse(dayLastUnlockAt)) / 3600000;
+      if (Number.isFinite(diffHrs) && diffHrs > 0) {
+        sameDayAfterAchHours = Math.round(Math.min(deltaHours, diffHrs) * 100) / 100;
+      }
+    }
+
     days.push({
       dayIndex: dayIndex++,
       dayKey,
@@ -8721,6 +8736,10 @@ function buildGameSessionsAndDays(gameEntries) {
       achievementsBefore: Number(first.achievementsBefore || 0),
       achievementsAfter: Number(last.achievementsAfter || 0),
       deltaAchievements,
+      dayFirstUnlockAt,
+      dayLastUnlockAt,
+      dayStoppedAt,
+      sameDayAfterAchHours,
       entries: dayEntries,
       sessions: daySessions,
     });
@@ -8737,10 +8756,24 @@ function formatPlayDelta(hours) {
   if (!Number.isFinite(numeric) || numeric <= 0) {
     return "0m";
   }
-  if (numeric < 0.1) {
+  if (numeric < 1) {
     return `${Math.max(1, Math.round(numeric * 60))}m`;
   }
-  return `${numeric.toFixed(1)}h`;
+  const rounded = Math.round(numeric * 10) / 10;
+  return Number.isInteger(rounded) ? `${rounded}h` : `${rounded.toFixed(1)}h`;
+}
+
+function formatStampReadable(isoString) {
+  if (!isoString) {
+    return "—";
+  }
+  const d = new Date(isoString);
+  if (Number.isNaN(d.getTime())) {
+    return "—";
+  }
+  const datePart = d.toLocaleDateString("en-US", { month: "short", day: "numeric", year: "numeric" });
+  const timePart = d.toLocaleTimeString("en-GB", { hour: "2-digit", minute: "2-digit" });
+  return `${datePart}, ${timePart}`;
 }
 
 function populateActivityPlayMonthFilters(playMonths) {
@@ -8843,37 +8876,36 @@ function buildFocusedClockBarMarkup(gameItem) {
     totalAch,
     currentEarnedAch,
     periodAfterHours,
-    clockGapAfterUnlockHours,
+    sameSessionAfterAchHours,
     hoursLoggedAfterLastAch,
   } = gameItem;
 
   const firstUnlockMarkup = firstUnlockAt
-    ? `<span class="activity-fclock-item"><span class="activity-fclock-label">1st ach:</span> <strong>${escapeHtml(formatDateTime(firstUnlockAt))}</strong></span>`
+    ? `<span class="activity-fclock-item"><span class="activity-fclock-label">1st ach:</span> <strong>${escapeHtml(formatStampReadable(firstUnlockAt))}</strong></span>`
     : "";
   const lastUnlockMarkup = lastUnlockAt
-    ? `<span class="activity-fclock-item"><span class="activity-fclock-label">Last ach:</span> <strong>${escapeHtml(formatDateTime(lastUnlockAt))}</strong></span>`
+    ? `<span class="activity-fclock-item"><span class="activity-fclock-label">Last ach:</span> <strong>${escapeHtml(formatStampReadable(lastUnlockAt))}</strong></span>`
     : totalAch > 0
-      ? `<span class="activity-fclock-item"><span class="activity-fclock-label">Last ach:</span> <span>${currentEarnedAch > 0 ? "Pending sync" : "0 unlocked"}</span></span>`
+      ? `<span class="activity-fclock-item"><span class="activity-fclock-label">Last ach:</span> <span>${currentEarnedAch > 0 ? "Pending sync" : "None yet"}</span></span>`
       : "";
   const lastPlayedSuffix = effectiveLastPlayedAt && !lastPlayedIsExact ? " (snapshot)" : "";
   const lastPlayedMarkup = effectiveLastPlayedAt
-    ? `<span class="activity-fclock-item"><span class="activity-fclock-label">Last played:</span> <strong>${escapeHtml(formatDateTime(effectiveLastPlayedAt))}</strong><small>${escapeHtml(lastPlayedSuffix)}</small></span>`
+    ? `<span class="activity-fclock-item"><span class="activity-fclock-label">Last played:</span> <strong>${escapeHtml(formatStampReadable(effectiveLastPlayedAt))}</strong><small>${escapeHtml(lastPlayedSuffix)}</small></span>`
     : "";
 
+  // Reopen-safe difference: measure actual playtime logged after the last achievement
+  // (plus same-day post-achievement session time), never multi-year calendar days across reopens!
+  const playedAfterAch = Math.max(hoursLoggedAfterLastAch, sameSessionAfterAchHours);
   let diffBadge = "";
   if (fullyCompleted) {
-    diffBadge = `<span class="activity-diff-pill is-complete">★ All ${totalAch || currentEarnedAch} achievements earned</span>`;
-  } else if (lastUnlockAt && effectiveLastPlayedAt) {
-    if (clockGapAfterUnlockHours >= 0.5) {
-      const hoursExtra =
-        hoursLoggedAfterLastAch >= 0.1 ? ` · +${formatPlayDelta(hoursLoggedAfterLastAch)} played after` : "";
-      const warnClass = clockGapAfterUnlockHours >= 4 || hoursLoggedAfterLastAch >= 2 ? "is-gap" : "is-neutral";
-      diffBadge = `<span class="activity-diff-pill ${warnClass}">Δ ${escapeHtml(formatDurationGap(clockGapAfterUnlockHours))} between last ach &amp; last played${escapeHtml(hoursExtra)}</span>`;
-    } else {
-      diffBadge = `<span class="activity-diff-pill is-ok">Stopped right around last ach</span>`;
-    }
+    diffBadge = `<span class="activity-diff-pill is-complete">★ All ${totalAch || currentEarnedAch} achievements completed</span>`;
   } else if (totalAch > 0 && currentEarnedAch === 0 && periodAfterHours >= 0.5) {
-    diffBadge = `<span class="activity-diff-pill is-gap">0 achievements in ${escapeHtml(formatHours(periodAfterHours))} played</span>`;
+    diffBadge = `<span class="activity-diff-pill is-gap">0 achievements in ${escapeHtml(formatPlayDelta(periodAfterHours))} played</span>`;
+  } else if (lastUnlockAt && playedAfterAch >= 0.25) {
+    const warnClass = playedAfterAch >= 3 ? "is-gap" : "is-neutral";
+    diffBadge = `<span class="activity-diff-pill ${warnClass}">+${escapeHtml(formatPlayDelta(playedAfterAch))} played after last ach</span>`;
+  } else if (lastUnlockAt && effectiveLastPlayedAt) {
+    diffBadge = `<span class="activity-diff-pill is-ok">No extra hours after last ach</span>`;
   }
 
   if (!firstUnlockMarkup && !lastUnlockMarkup && !lastPlayedMarkup && !diffBadge) {
@@ -8901,11 +8933,9 @@ function renderMemberGameRow(gameItem, isFocusedMember) {
     winMonth,
     periodDays,
     periodDeltaHours,
-    periodBeforeHours,
     periodAfterHours,
     periodDeltaAch,
-    periodBeforeAch,
-    periodAfterAch,
+    currentEarnedAch,
     totalAch,
     fullyCompleted,
     completedInPeriod,
@@ -8913,12 +8943,10 @@ function renderMemberGameRow(gameItem, isFocusedMember) {
     effectiveLastPlayedAt,
   } = gameItem;
 
-  const achTone = fullyCompleted ? "is-complete" : periodDeltaAch > 0 ? "has-ach" : "no-ach";
-  const achTotalSuffix = totalAch > 0 ? ` / ${totalAch}` : "";
-  const achText =
+  const totalText =
     totalAch > 0
-      ? `${periodDeltaAch > 0 ? `+${periodDeltaAch}` : "0"} ach (${periodBeforeAch} → ${periodAfterAch}${achTotalSuffix})`
-      : "No achievements";
+      ? `Total ${formatHours(periodAfterHours)} · ${currentEarnedAch}/${totalAch} ach`
+      : `Total ${formatHours(periodAfterHours)}`;
 
   let statusBadge = "";
   if (fullyCompleted) {
@@ -8935,57 +8963,67 @@ function renderMemberGameRow(gameItem, isFocusedMember) {
     metaBits.push(`Last played ${formatDayShort(effectiveLastPlayedAt)}`);
   }
 
-  const renderCompactDayChip = (day) => {
+  const renderDayTile = (day) => {
     const hitCompleteOnDay =
       totalAch > 0 && day.achievementsAfter >= totalAch && day.achievementsBefore < totalAch;
     const tone = hitCompleteOnDay ? "is-complete-day" : day.deltaAchievements > 0 ? "has-ach" : "no-ach";
-    const achShort = hitCompleteOnDay
-      ? ` · +${day.deltaAchievements}a ★ 100%`
-      : day.deltaAchievements > 0
-        ? ` · +${day.deltaAchievements}a`
+    const valueLine =
+      day.deltaAchievements > 0
+        ? `${formatPlayDelta(day.deltaHours)} · ${day.deltaAchievements} ach`
+        : formatPlayDelta(day.deltaHours);
+    const starMark = hitCompleteOnDay ? " ★" : "";
+    const clockLine =
+      isFocusedMember && day.dayLastUnlockAt && day.dayStoppedAt && isSameLocalDay(day.dayLastUnlockAt, day.dayStoppedAt)
+        ? `<span class="activity-tile-clock">ach ${escapeHtml(formatClockShort(day.dayLastUnlockAt))} → stop ${escapeHtml(formatClockShort(day.dayStoppedAt))}</span>`
         : "";
-    const exactSession = day.sessions.find((s) => s.hasExactClocks);
-    const clockShort =
-      exactSession?.estimatedStartAt
-        ? ` (~${formatClockShort(exactSession.estimatedStartAt)}→${formatClockShort(exactSession.stoppedAt)})`
-        : "";
-    const tip = `${formatDayFull(day.sampleIso)}: +${formatPlayDelta(day.deltaHours)} (${formatHours(day.playtimeBefore)} → ${formatHours(day.playtimeAfter)}) · ${day.deltaAchievements > 0 ? `+${day.deltaAchievements}` : "0"} ach (${day.achievementsBefore} → ${day.achievementsAfter})`;
-    return `<span class="activity-day-chip ${tone}" title="${escapeHtml(tip)}"><strong>${escapeHtml(formatDayShort(day.sampleIso))}</strong> +${escapeHtml(formatPlayDelta(day.deltaHours))}${escapeHtml(achShort)}${escapeHtml(clockShort)}</span>`;
+    const multiLines =
+      day.entries.length > 1
+        ? day.entries.map(
+            (e) =>
+              `${formatClockShort(e.lastPlayedAt || e.at)}: +${formatPlayDelta(e.deltaHours)}${e.deltaAchievements > 0 ? ` · +${e.deltaAchievements} ach` : " · 0 ach"}`,
+          )
+        : [];
+    const tipBase = `${formatDayFull(day.sampleIso)} · Played ${formatPlayDelta(day.deltaHours)} (${formatHours(day.playtimeBefore)} → ${formatHours(day.playtimeAfter)})${totalAch > 0 ? ` · ${day.deltaAchievements > 0 ? `+${day.deltaAchievements}` : "0"} ach (${day.achievementsBefore} → ${day.achievementsAfter}/${totalAch})` : ""}`;
+    const tip = multiLines.length ? `${tipBase}\nUpdates:\n${multiLines.join("\n")}` : tipBase;
+
+    if (day.entries.length > 1) {
+      return `
+        <details class="activity-day-tile ${tone} is-multi" title="${escapeHtml(tip)}">
+          <summary>
+            <span class="activity-tile-date">${escapeHtml(formatDayShort(day.sampleIso))}${escapeHtml(starMark)} <small>· ${day.entries.length}x ▾</small></span>
+            <strong class="activity-tile-val">${escapeHtml(valueLine)}</strong>
+            ${clockLine}
+          </summary>
+          <div class="activity-tile-updates">
+            ${multiLines.map((line) => `<div>${escapeHtml(line)}</div>`).join("")}
+          </div>
+        </details>
+      `;
+    }
+
+    return `
+      <div class="activity-day-tile ${tone}" title="${escapeHtml(tip)}">
+        <span class="activity-tile-date">${escapeHtml(formatDayShort(day.sampleIso))}${escapeHtml(starMark)}</span>
+        <strong class="activity-tile-val">${escapeHtml(valueLine)}</strong>
+        ${clockLine}
+      </div>
+    `;
   };
 
-  const inlineLimit = 6;
+  const inlineLimit = isFocusedMember ? 12 : 7;
   const recentDays = periodDays.length <= inlineLimit ? periodDays : periodDays.slice(-inlineLimit);
   const earlierDays = periodDays.length <= inlineLimit ? [] : periodDays.slice(0, -inlineLimit);
 
-  // Build expandable session breakdown if any day has multiple snapshots or detailed 4h clocks
-  const detailedDays = periodDays.filter((d) => d.entries.length > 1 || d.sessions.some((s) => s.hasExactClocks));
-  const detailsToggle =
-    earlierDays.length || detailedDays.length
-      ? `
-        <details class="activity-inline-details">
-          <summary>${
-            earlierDays.length
-              ? `+${earlierDays.length} earlier day${earlierDays.length === 1 ? "" : "s"} / log`
-              : "Session log"
-          }</summary>
-          <div class="activity-expanded-days">
-            ${periodDays
-              .map((d) => {
-                const exact = d.sessions.find((s) => s.hasExactClocks);
-                const rangeStr = exact?.estimatedStartAt
-                  ? ` · ~${formatClockShort(exact.estimatedStartAt)} → ${formatClockShort(exact.stoppedAt)}${exact.lastUnlockAt ? ` · last ach ${formatClockShort(exact.lastUnlockAt)}` : ""}`
-                  : "";
-                const subSnaps =
-                  d.entries.length > 1
-                    ? ` [${d.entries.map((e) => `${formatClockShort(e.lastPlayedAt || e.at)} +${formatPlayDelta(e.deltaHours)}`).join(", ")}]`
-                    : "";
-                return `<div><strong>Day ${d.dayIndex} · ${escapeHtml(formatDayShort(d.sampleIso))}:</strong> +${escapeHtml(formatPlayDelta(d.deltaHours))} (${escapeHtml(formatHours(d.playtimeBefore))} → ${escapeHtml(formatHours(d.playtimeAfter))}) · ${d.deltaAchievements > 0 ? `+${d.deltaAchievements}` : "0"} ach (${d.achievementsBefore} → ${d.achievementsAfter})${escapeHtml(rangeStr)}${escapeHtml(subSnaps)}</div>`;
-              })
-              .join("")}
-          </div>
-        </details>
-      `
-      : "";
+  const earlierToggle = earlierDays.length
+    ? `
+      <details class="activity-inline-details">
+        <summary>+${earlierDays.length} earlier day${earlierDays.length === 1 ? "" : "s"}</summary>
+        <div class="activity-day-tiles" style="margin-top: 6px;">
+          ${earlierDays.map(renderDayTile).join("")}
+        </div>
+      </details>
+    `
+    : "";
 
   return `
     <div class="activity-game-row${fullyCompleted ? " is-complete" : ""}">
@@ -8998,17 +9036,15 @@ function renderMemberGameRow(gameItem, isFocusedMember) {
             ${metaBits.length ? `<span class="activity-game-meta">${escapeHtml(metaBits.join(" · "))}</span>` : ""}
           </div>
           <div class="activity-game-totals">
-            <span class="activity-hours-badge">+${escapeHtml(formatPlayDelta(periodDeltaHours))} <small>(${escapeHtml(formatHours(periodBeforeHours))} → ${escapeHtml(formatHours(periodAfterHours))})</small></span>
-            <span class="activity-ach-chip ${achTone}">${escapeHtml(achText)}</span>
+            <span class="activity-total-muted">${escapeHtml(totalText)}</span>
+            <span class="activity-stat-pill primary">+${escapeHtml(formatPlayDelta(periodDeltaHours))}</span>
+            ${periodDeltaAch > 0 ? `<span class="activity-stat-pill ${fullyCompleted ? "is-complete" : "has-ach"}">+${periodDeltaAch} ach</span>` : ""}
           </div>
         </div>
         ${isFocusedMember ? buildFocusedClockBarMarkup(gameItem) : ""}
-        <div class="activity-game-line2">
-          ${buildDaySparkstripMarkup(periodDays, totalAch)}
-          <div class="activity-day-chips">
-            ${recentDays.map(renderCompactDayChip).join("")}
-            ${detailsToggle}
-          </div>
+        <div class="activity-day-tiles">
+          ${recentDays.map(renderDayTile).join("")}
+          ${earlierToggle}
         </div>
       </div>
     </div>
@@ -9036,20 +9072,24 @@ function renderMemberByDayRows(gameItems) {
             <div class="activity-byday-row">
               <div class="activity-byday-date">
                 <strong>${escapeHtml(formatDayFull(bucket.sampleIso))}</strong>
-                <span class="meta-line">+${escapeHtml(formatPlayDelta(dayHours))} · ${dayAch > 0 ? `+${dayAch}` : "0"} ach</span>
+                <span class="meta-line">+${escapeHtml(formatPlayDelta(dayHours))}${dayAch > 0 ? ` · +${dayAch} ach` : ""}</span>
               </div>
               <div class="activity-byday-games">
                 ${bucket.plays
                   .map(({ gameItem, day }) => {
-                    const tone = day.deltaAchievements > 0 ? "has-ach" : "no-ach";
-                    const exact = day.sessions.find((s) => s.hasExactClocks);
-                    const clockNote = exact?.estimatedStartAt
-                      ? ` · ~${formatClockShort(exact.estimatedStartAt)}→${formatClockShort(exact.stoppedAt)}`
-                      : "";
+                    const hitComplete =
+                      gameItem.totalAch > 0 &&
+                      day.achievementsAfter >= gameItem.totalAch &&
+                      day.achievementsBefore < gameItem.totalAch;
+                    const tone = hitComplete ? "is-complete-day" : day.deltaAchievements > 0 ? "has-ach" : "no-ach";
+                    const valText =
+                      day.deltaAchievements > 0
+                        ? `${formatPlayDelta(day.deltaHours)} · ${day.deltaAchievements} ach${hitComplete ? " ★" : ""}`
+                        : formatPlayDelta(day.deltaHours);
                     return `
                       <a class="activity-day-chip ${tone} activity-byday-chip" href="${escapeHtml(gameItem.progressUrl)}" target="_blank" rel="noopener noreferrer">
                         <strong>${escapeHtml(gameItem.title)}</strong>
-                        <span>+${escapeHtml(formatPlayDelta(day.deltaHours))} (${escapeHtml(formatHours(day.playtimeBefore))}→${escapeHtml(formatHours(day.playtimeAfter))}) · ${day.deltaAchievements > 0 ? `+${day.deltaAchievements}` : "0"}a${escapeHtml(clockNote)}</span>
+                        <span>${escapeHtml(valText)}</span>
                       </a>
                     `;
                   })
@@ -9059,6 +9099,125 @@ function renderMemberByDayRows(gameItems) {
           `;
         })
         .join("")}
+    </div>
+  `;
+}
+
+function renderMonthCalendarGrid(memberBuckets, selectedYear, selectedMonth, isFocusedMember, fallbackMonthKey) {
+  const targetMonthKey =
+    selectedYear !== "all" && selectedMonth !== "all"
+      ? `${selectedYear}-${selectedMonth}`
+      : fallbackMonthKey;
+  if (!targetMonthKey || targetMonthKey.length < 7) {
+    return `<div class="empty-state"><strong>Select a specific Month to view the calendar grid.</strong></div>`;
+  }
+  const [yr, mo] = targetMonthKey.split("-").map(Number);
+  const daysInMonth = new Date(yr, mo, 0).getDate();
+  const dayNums = Array.from({ length: daysInMonth }, (_, i) => i + 1);
+
+  const headerCells = dayNums
+    .map((n) => `<th class="activity-grid-day-th">${n}</th>`)
+    .join("");
+
+  let bodyRowsHtml = "";
+  if (isFocusedMember && memberBuckets.length === 1) {
+    // Focused member: 1 row per game they played!
+    const bucket = memberBuckets[0];
+    bodyRowsHtml = bucket.games
+      .map((g) => {
+        const dayLookup = new Map();
+        for (const d of g.periodDays) {
+          if (d.dayKey.startsWith(`${targetMonthKey}-`)) {
+            dayLookup.set(Number(d.dayKey.slice(8, 10)), d);
+          }
+        }
+        const cells = dayNums
+          .map((n) => {
+            const d = dayLookup.get(n);
+            if (!d) {
+              return `<td class="activity-grid-cell is-empty">·</td>`;
+            }
+            const hitComplete = g.totalAch > 0 && d.achievementsAfter >= g.totalAch && d.achievementsBefore < g.totalAch;
+            const cls = hitComplete ? "is-complete" : d.deltaAchievements > 0 ? "has-ach" : "no-ach";
+            const tip = `${g.title} — ${formatDayFull(d.sampleIso)}: ${formatPlayDelta(d.deltaHours)}${d.deltaAchievements > 0 ? ` · +${d.deltaAchievements} ach` : ""}`;
+            return `<td class="activity-grid-cell ${cls}" title="${escapeHtml(tip)}">${escapeHtml(formatPlayDelta(d.deltaHours))}</td>`;
+          })
+          .join("");
+        return `
+          <tr>
+            <td class="activity-grid-label-td">
+              <a class="linked-title" href="${escapeHtml(g.progressUrl)}" target="_blank" rel="noopener noreferrer">${escapeHtml(g.title)}</a>
+            </td>
+            <td class="activity-grid-sum-td">+${escapeHtml(formatPlayDelta(g.periodDeltaHours))}</td>
+            ${cells}
+          </tr>
+        `;
+      })
+      .join("");
+  } else {
+    // All members: 1 row per active member!
+    bodyRowsHtml = memberBuckets
+      .map((bucket) => {
+        const dayAgg = new Map();
+        for (const g of bucket.games) {
+          for (const d of g.periodDays) {
+            if (!d.dayKey.startsWith(`${targetMonthKey}-`)) {
+              continue;
+            }
+            const dayNum = Number(d.dayKey.slice(8, 10));
+            if (!dayAgg.has(dayNum)) {
+              dayAgg.set(dayNum, { hours: 0, ach: 0, completed: false, lines: [] });
+            }
+            const cell = dayAgg.get(dayNum);
+            cell.hours = Math.round((cell.hours + d.deltaHours) * 100) / 100;
+            cell.ach += Math.max(0, d.deltaAchievements);
+            if (g.totalAch > 0 && d.achievementsAfter >= g.totalAch && d.achievementsBefore < g.totalAch) {
+              cell.completed = true;
+            }
+            cell.lines.push(`${g.title}: ${formatPlayDelta(d.deltaHours)}${d.deltaAchievements > 0 ? ` (+${d.deltaAchievements} ach)` : ""}`);
+          }
+        }
+        const cells = dayNums
+          .map((n) => {
+            const c = dayAgg.get(n);
+            if (!c) {
+              return `<td class="activity-grid-cell is-empty">·</td>`;
+            }
+            const cls = c.completed ? "is-complete" : c.ach > 0 ? "has-ach" : "no-ach";
+            const tip = `${bucket.member.name} — ${formatMonthName(String(mo).padStart(2, "0"))} ${n}: +${formatPlayDelta(c.hours)}${c.ach > 0 ? ` · +${c.ach} ach` : ""}\n${c.lines.join("\n")}`;
+            return `<td class="activity-grid-cell ${cls}" title="${escapeHtml(tip)}">${escapeHtml(formatPlayDelta(c.hours))}</td>`;
+          })
+          .join("");
+        return `
+          <tr>
+            <td class="activity-grid-label-td">
+              <button type="button" class="inline-action activity-grid-member-btn" data-focus-member="${escapeHtml(bucket.member.id)}">${escapeHtml(bucket.member.name)}</button>
+            </td>
+            <td class="activity-grid-sum-td">+${escapeHtml(formatPlayDelta(bucket.memberHours))}</td>
+            ${cells}
+          </tr>
+        `;
+      })
+      .join("");
+  }
+
+  return `
+    <div class="activity-grid-note meta-line">
+      Showing daily calendar matrix for <strong>${escapeHtml(formatMonthKey(targetMonthKey))}</strong> · Blue = achievements earned, Gold = 100% completed, Gray = playtime only · Hover any cell for game breakdown${!isFocusedMember ? " · Click a member name to expand their per-game grid" : ""}.
+    </div>
+    <div class="table-wrap activity-grid-wrap">
+      <table class="activity-grid-table">
+        <thead>
+          <tr>
+            <th class="activity-grid-label-th">${isFocusedMember ? "Game" : "Member"}</th>
+            <th class="activity-grid-sum-th">Total</th>
+            ${headerCells}
+          </tr>
+        </thead>
+        <tbody>
+          ${bodyRowsHtml}
+        </tbody>
+      </table>
     </div>
   `;
 }
@@ -9283,19 +9442,29 @@ function renderActivityPage() {
       const firstUnlockAt = storedProgress?.firstAchievementUnlockAt || null;
       const lastUnlockAt = storedProgress?.lastAchievementUnlockAt || null;
 
-      let clockGapAfterUnlockHours = 0;
+      let sameSessionAfterAchHours = 0;
       let hoursLoggedAfterLastAch = 0;
-      if (hasRemaining && currentEarnedAch > 0 && effectiveLastPlayedAt && lastUnlockAt) {
-        const pMs = Date.parse(effectiveLastPlayedAt);
+      if (hasRemaining && currentEarnedAch > 0 && lastUnlockAt) {
         const uMs = Date.parse(lastUnlockAt);
-        if (Number.isFinite(pMs) && Number.isFinite(uMs) && pMs > uMs) {
-          clockGapAfterUnlockHours = (pMs - uMs) / 3600000;
-        }
         if (Number.isFinite(uMs)) {
+          // Only compare wall-clock stop vs unlock when they occurred on the SAME calendar day
+          // (so reopening an old game years later for 2 minutes never produces a bogus multi-year timer!)
+          if (effectiveLastPlayedAt && isSameLocalDay(lastUnlockAt, effectiveLastPlayedAt)) {
+            const pMs = Date.parse(effectiveLastPlayedAt);
+            if (Number.isFinite(pMs) && pMs > uMs) {
+              const latestDayHrs = pg.days[pg.days.length - 1]?.deltaHours || 0;
+              sameSessionAfterAchHours = Math.round(Math.min(latestDayHrs, (pMs - uMs) / 3600000) * 100) / 100;
+            }
+          }
+          // Sum actual playtime hours logged in snapshots strictly after lastUnlockAt
           for (const d of pg.days) {
             for (const e of d.entries) {
+              const atMs = Date.parse(e.at);
               const prevMs = e.prevAt ? Date.parse(e.prevAt) : NaN;
-              if (Number.isFinite(prevMs) && prevMs >= uMs && Number(e.deltaHours || 0) > 0 && Number(e.deltaAchievements || 0) === 0) {
+              if (Number(e.deltaHours || 0) <= 0) {
+                continue;
+              }
+              if (Number(e.deltaAchievements || 0) === 0 && ((Number.isFinite(prevMs) && prevMs >= uMs - 60000) || (Number.isFinite(atMs) && atMs > uMs + 3600000))) {
                 hoursLoggedAfterLastAch += Number(e.deltaHours || 0);
               }
             }
@@ -9352,7 +9521,7 @@ function renderActivityPage() {
         lastUnlockAt,
         effectiveLastPlayedAt,
         lastPlayedIsExact,
-        clockGapAfterUnlockHours,
+        sameSessionAfterAchHours,
         hoursLoggedAfterLastAch,
         lastDayMs,
       });
@@ -9484,7 +9653,20 @@ function renderActivityPage() {
     return;
   }
 
-  const groupByDay = runtime.activityGroupMode === "day";
+  const mode = runtime.activityGroupMode || "game";
+  if (mode === "grid") {
+    const latestAvailMonth = Array.from(new Set(allPlayMonths)).sort().reverse()[0] || monthKey(todayISO());
+    elements.activityMembers.innerHTML = renderMonthCalendarGrid(
+      memberBuckets,
+      selectedYear,
+      selectedMonth,
+      isFocusedMember,
+      latestAvailMonth,
+    );
+    return;
+  }
+
+  const groupByDay = mode === "day";
   const cardsHtml = memberBuckets
     .map((bucket) => {
       const { member, games, memberHours, memberAch, memberCompleted, memberPopMet, activeDaysCount } = bucket;
