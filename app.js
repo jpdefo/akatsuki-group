@@ -9229,11 +9229,10 @@ function renderMonthCalendarGrid(memberBuckets, selectedYear, selectedMonth, isF
   `;
 }
 
-// Estimates when play stopped and how many hours were played after the last achievement.
-// Anchor = the newest snapshot window that unlocked something. Hours in that window are
-// split into (before/during achievements) vs (after last unlock) using the unlock clocks and
-// wall-clock limits. Later windows with NO new achievement only add their own logged hours.
-function estimateAfterLastAch(entries, lastUnlockAt, firstUnlockAt) {
+// Hours played AFTER the last achievement, using only hard data: later snapshot windows that
+// logged playtime but unlocked nothing. Hours inside the window that contains the last unlock
+// are never guessed (we can't know how much came before/after the unlock), so they count as 0.
+function estimateAfterLastAch(entries, lastUnlockAt) {
   const list = (entries || [])
     .slice()
     .sort((a, b) => Date.parse(a.at || 0) - Date.parse(b.at || 0));
@@ -9247,55 +9246,29 @@ function estimateAfterLastAch(entries, lastUnlockAt, firstUnlockAt) {
   if (anchorIdx < 0) {
     return null;
   }
-  const anc = list[anchorIdx];
-  const dh = Math.max(0, Number(anc.deltaHours || 0));
-  const atMs = Date.parse(anc.at);
-  const prevMs = anc.prevAt ? Date.parse(anc.prevAt) : NaN;
-  const uLastIso = anc.windowLastUnlockAt || lastUnlockAt;
-  const uLastMs = Date.parse(uLastIso);
+  const uLastMs = Date.parse(list[anchorIdx].windowLastUnlockAt || lastUnlockAt);
   if (!Number.isFinite(uLastMs)) {
     return null;
   }
-  const firstIso = anc.windowFirstUnlockAt || (anchorIdx === 0 ? firstUnlockAt : null);
-  const firstMs = firstIso ? Date.parse(firstIso) : NaN;
-  const maxWallAfterLast = Number.isFinite(atMs) && atMs > uLastMs ? (atMs - uLastMs) / 3600000 : Infinity;
-  const wallFromPrev = Number.isFinite(prevMs) && uLastMs >= prevMs ? (uLastMs - prevMs) / 3600000 : Infinity;
-
-  let anchorAfter;
-  if (Number.isFinite(firstMs) && firstMs < uLastMs && (!Number.isFinite(prevMs) || firstMs >= prevMs - 60000)) {
-    const rem = Math.max(0, dh - (uLastMs - firstMs) / 3600000);
-    const maxBeforeFirst = Number.isFinite(prevMs) ? Math.max(0, (firstMs - prevMs) / 3600000) : Infinity;
-    const leadIn = Math.min(rem * 0.5, 0.25, maxBeforeFirst);
-    anchorAfter = Math.min(rem - leadIn, maxWallAfterLast);
-  } else if (dh > wallFromPrev) {
-    anchorAfter = Math.min(dh - wallFromPrev, maxWallAfterLast);
-  } else {
-    anchorAfter = Math.min(dh - Math.min(dh * 0.5, 0.35, wallFromPrev), maxWallAfterLast);
-  }
-  anchorAfter = Math.max(0, anchorAfter);
-
-  let stopMs = uLastMs + anchorAfter * 3600000;
   let extraAfter = 0;
+  let lastWindowAtMs = NaN;
   for (let k = anchorIdx + 1; k < list.length; k++) {
-    const ek = list[k];
-    const ekDh = Number(ek.deltaHours || 0);
-    if (ekDh <= 0) {
-      continue;
+    const dh = Number(list[k].deltaHours || 0);
+    if (dh > 0) {
+      extraAfter += dh;
+      lastWindowAtMs = Date.parse(list[k].at);
     }
-    extraAfter += ekDh;
-    const ekAt = Date.parse(ek.at);
-    const ekPrev = ek.prevAt ? Date.parse(ek.prevAt) : NaN;
-    if (Number.isFinite(ekPrev) && ekPrev - stopMs <= 0.5 * 3600000) {
-      stopMs = Math.min(ekAt, Math.max(stopMs, ekPrev) + ekDh * 3600000);
-    } else if (Number.isFinite(ekPrev) && ekAt - ekPrev <= 6 * 3600000) {
-      stopMs = Math.round((Math.min(ekAt, ekPrev + ekDh * 3600000) + ekAt) / 2);
-    } else if (Number.isFinite(ekAt)) {
-      stopMs = ekAt;
-    }
+  }
+  if (extraAfter <= 0) {
+    return { stopAt: null, hoursAfter: 0 };
+  }
+  // Can't have played longer than the wall-clock time between the last unlock and the last window.
+  if (Number.isFinite(lastWindowAtMs) && lastWindowAtMs > uLastMs) {
+    extraAfter = Math.min(extraAfter, (lastWindowAtMs - uLastMs) / 3600000);
   }
   return {
-    stopAt: new Date(stopMs).toISOString(),
-    hoursAfter: Math.round((anchorAfter + extraAfter) * 100) / 100,
+    stopAt: Number.isFinite(lastWindowAtMs) ? new Date(lastWindowAtMs).toISOString() : null,
+    hoursAfter: Math.round(extraAfter * 100) / 100,
   };
 }
 
@@ -9527,7 +9500,7 @@ function renderActivityPage() {
       let estimatedStopAt = null;
       if (hasRemaining && currentEarnedAch > 0 && lastUnlockAt) {
         const flatEntries = pg.days.flatMap((d) => d.entries);
-        const est = estimateAfterLastAch(flatEntries, lastUnlockAt, firstUnlockAt);
+        const est = estimateAfterLastAch(flatEntries, lastUnlockAt);
         if (est) {
           let afterHours = est.hoursAfter;
           estimatedStopAt = est.stopAt;
