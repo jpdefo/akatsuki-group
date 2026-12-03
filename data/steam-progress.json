@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T19:08:36.492711+00:00",
+  "updatedAt": "2026-12-03T20:38:01.506364+00:00",
   "progress": [
     {
       "username": "BojanNS987",
@@ -31665,7 +31665,7 @@
       "appId": 3280350,
       "title": "DEATH STRANDING 2: ON THE BEACH",
       "progressUrl": "https://steamcommunity.com/profiles/76561198092676316/stats/3280350/achievements/",
-      "playtimeHours": 42.63,
+      "playtimeHours": 44.13,
       "visible": true,
       "earnedAchievements": 21,
       "totalAchievements": 55,
@@ -31674,12 +31674,12 @@
       "playtimeVisible": true,
       "gamesVisible": true,
       "error": null,
-      "achievementsPlaytimeHours": 42.63,
+      "achievementsPlaytimeHours": 44.13,
       "popThresholdMetAt": "2026-11-13T13:30:51.155849+00:00",
       "firstAchievementUnlockAt": "2026-11-11T09:45:53+00:00",
       "lastAchievementUnlockAt": "2026-12-03T17:27:04+00:00",
       "unlockBurstCount": 2,
-      "lastPlaytimeChangeAt": "2026-12-03T19:08:35.208339+00:00"
+      "lastPlaytimeChangeAt": "2026-12-03T20:38:00.511241+00:00"
     },
     {
       "username": "leniu",
@@ -78049,9 +78049,9 @@
   "activeOnly": true,
   "refreshedMonth": null,
   "refreshedScope": "all",
-  "libraryUpdatedAt": "2026-12-03T19:07:28.205054+00:00",
+  "libraryUpdatedAt": "2026-12-03T20:37:01.784021+00:00",
   "libraryStats": {
-    "durationSeconds": 10.49,
+    "durationSeconds": 8.57,
     "targetProfiles": 23,
     "refreshedProfiles": 23,
     "errorProfiles": 0,
@@ -78060,16 +78060,16 @@
     "totalPlaytimeRows": 14664
   },
   "stats": {
-    "durationSeconds": 78.8,
+    "durationSeconds": 68.32,
     "targetWins": 2427,
     "uniqueProgressTargets": 2422,
     "libraryPlaytimeHits": 2413,
-    "cachedReuses": 2369,
-    "achievementSuccesses": 7,
+    "cachedReuses": 2371,
+    "achievementSuccesses": 5,
     "achievementErrors": 46,
     "cachedFallbacks": 46,
     "unlockBackfills": 0,
-    "activityEventsRecorded": 3,
+    "activityEventsRecorded": 1,
     "hltbTitlesRequested": 1306,
     "hltbResultsAvailable": 4062
   }
