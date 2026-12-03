@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T11:08:36.213093+00:00",
+  "updatedAt": "2026-12-03T15:08:30.776775+00:00",
   "progress": [
     {
       "username": "BojanNS987",
@@ -31665,7 +31665,7 @@
       "appId": 3280350,
       "title": "DEATH STRANDING 2: ON THE BEACH",
       "progressUrl": "https://steamcommunity.com/profiles/76561198092676316/stats/3280350/achievements/",
-      "playtimeHours": 38.13,
+      "playtimeHours": 38.63,
       "visible": true,
       "earnedAchievements": 20,
       "totalAchievements": 55,
@@ -31674,12 +31674,12 @@
       "playtimeVisible": true,
       "gamesVisible": true,
       "error": null,
-      "achievementsPlaytimeHours": 38.13,
+      "achievementsPlaytimeHours": 38.63,
       "popThresholdMetAt": "2026-11-13T13:30:51.155849+00:00",
       "firstAchievementUnlockAt": "2026-11-11T09:45:53+00:00",
       "lastAchievementUnlockAt": "2026-12-02T14:30:54+00:00",
       "unlockBurstCount": 2,
-      "lastPlaytimeChangeAt": "2026-12-03T03:09:04.673573+00:00"
+      "lastPlaytimeChangeAt": "2026-12-03T15:08:28.951018+00:00"
     },
     {
       "username": "leniu",
@@ -32782,7 +32782,7 @@
       "appId": 3681010,
       "title": "Nioh 3",
       "progressUrl": "https://steamcommunity.com/profiles/76561198075996214/stats/3681010/achievements/",
-      "playtimeHours": 42.18,
+      "playtimeHours": 42.9,
       "visible": true,
       "earnedAchievements": 29,
       "totalAchievements": 76,
@@ -32791,12 +32791,12 @@
       "playtimeVisible": true,
       "gamesVisible": true,
       "error": null,
-      "achievementsPlaytimeHours": 42.18,
+      "achievementsPlaytimeHours": 42.9,
       "popThresholdMetAt": "2026-11-23T16:38:58.921572+00:00",
       "firstAchievementUnlockAt": "2026-11-22T20:25:56+00:00",
       "lastAchievementUnlockAt": "2026-11-30T19:53:46+00:00",
       "unlockBurstCount": 0,
-      "lastPlaytimeChangeAt": "2026-12-03T11:08:35.390099+00:00"
+      "lastPlaytimeChangeAt": "2026-12-03T15:08:29.217507+00:00"
     },
     {
       "username": "Oozyyy",
@@ -41052,20 +41052,20 @@
       "appId": 2133760,
       "title": "Tiny Bookshop",
       "progressUrl": "https://steamcommunity.com/profiles/76561198039764534/stats/2133760/achievements/",
-      "playtimeHours": 10.87,
+      "playtimeHours": 12.9,
       "visible": true,
-      "earnedAchievements": 15,
+      "earnedAchievements": 20,
       "totalAchievements": 56,
-      "achievementPercent": 27,
+      "achievementPercent": 36,
       "playtimeSource": "steam-web-api",
       "playtimeVisible": true,
       "gamesVisible": true,
       "error": null,
       "firstAchievementUnlockAt": "2026-11-30T18:41:44+00:00",
-      "lastAchievementUnlockAt": "2026-12-02T21:20:00+00:00",
+      "lastAchievementUnlockAt": "2026-12-03T14:46:37+00:00",
       "unlockBurstCount": 0,
-      "achievementsPlaytimeHours": 10.87,
-      "lastPlaytimeChangeAt": "2026-12-02T23:09:34.467111+00:00"
+      "achievementsPlaytimeHours": 12.9,
+      "lastPlaytimeChangeAt": "2026-12-03T15:08:30.120486+00:00"
     },
     {
       "username": "Wintermute101",
@@ -78044,27 +78044,27 @@
   "activeOnly": true,
   "refreshedMonth": null,
   "refreshedScope": "all",
-  "libraryUpdatedAt": "2026-12-03T11:07:24.943542+00:00",
+  "libraryUpdatedAt": "2026-12-03T15:07:27.528427+00:00",
   "libraryStats": {
-    "durationSeconds": 7.4,
+    "durationSeconds": 7.67,
     "targetProfiles": 23,
     "refreshedProfiles": 23,
     "errorProfiles": 0,
     "missingApiProfiles": 0,
     "totalProfiles": 23,
-    "totalPlaytimeRows": 14663
+    "totalPlaytimeRows": 14664
   },
   "stats": {
-    "durationSeconds": 78.7,
+    "durationSeconds": 70.94,
     "targetWins": 2427,
     "uniqueProgressTargets": 2422,
     "libraryPlaytimeHits": 2413,
-    "cachedReuses": 2303,
-    "achievementSuccesses": 72,
+    "cachedReuses": 2368,
+    "achievementSuccesses": 7,
     "achievementErrors": 47,
     "cachedFallbacks": 47,
-    "unlockBackfills": 67,
-    "activityEventsRecorded": 1,
+    "unlockBackfills": 0,
+    "activityEventsRecorded": 3,
     "hltbTitlesRequested": 1306,
     "hltbResultsAvailable": 4062
   }
