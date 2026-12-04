@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T17:03:02.724690+00:00",
+  "updatedAt": "2026-12-04T19:08:29.624322+00:00",
   "progress": [
     {
       "username": "BojanNS987",
@@ -31701,7 +31701,7 @@
       "appId": 3280350,
       "title": "DEATH STRANDING 2: ON THE BEACH",
       "progressUrl": "https://steamcommunity.com/profiles/76561198092676316/stats/3280350/achievements/",
-      "playtimeHours": 51.9,
+      "playtimeHours": 52.35,
       "visible": true,
       "earnedAchievements": 27,
       "totalAchievements": 55,
@@ -31710,12 +31710,12 @@
       "playtimeVisible": true,
       "gamesVisible": true,
       "error": null,
-      "achievementsPlaytimeHours": 51.9,
+      "achievementsPlaytimeHours": 52.35,
       "popThresholdMetAt": "2026-11-13T13:30:51.155849+00:00",
       "firstAchievementUnlockAt": "2026-11-11T09:45:53+00:00",
       "lastAchievementUnlockAt": "2026-12-04T15:26:43+00:00",
       "unlockBurstCount": 2,
-      "lastPlaytimeChangeAt": "2026-12-04T17:03:01.307793+00:00"
+      "lastPlaytimeChangeAt": "2026-12-04T19:08:28.497005+00:00"
     },
     {
       "username": "leniu",
@@ -32818,21 +32818,21 @@
       "appId": 3681010,
       "title": "Nioh 3",
       "progressUrl": "https://steamcommunity.com/profiles/76561198075996214/stats/3681010/achievements/",
-      "playtimeHours": 45.33,
+      "playtimeHours": 46.98,
       "visible": true,
-      "earnedAchievements": 30,
+      "earnedAchievements": 32,
       "totalAchievements": 76,
-      "achievementPercent": 39,
+      "achievementPercent": 42,
       "playtimeSource": "steam-web-api",
       "playtimeVisible": true,
       "gamesVisible": true,
       "error": null,
-      "achievementsPlaytimeHours": 45.33,
+      "achievementsPlaytimeHours": 46.98,
       "popThresholdMetAt": "2026-11-23T16:38:58.921572+00:00",
       "firstAchievementUnlockAt": "2026-11-22T20:25:56+00:00",
-      "lastAchievementUnlockAt": "2026-12-04T12:43:58+00:00",
+      "lastAchievementUnlockAt": "2026-12-04T18:25:32+00:00",
       "unlockBurstCount": 0,
-      "lastPlaytimeChangeAt": "2026-12-04T17:03:01.665916+00:00"
+      "lastPlaytimeChangeAt": "2026-12-04T19:08:28.632990+00:00"
     },
     {
       "username": "Oozyyy",
@@ -41213,20 +41213,20 @@
       "appId": 2272360,
       "title": "Warhammer 40,000: Dawn of War IV",
       "progressUrl": "https://steamcommunity.com/profiles/76561198039764534/stats/2272360/achievements/",
-      "playtimeHours": 5.65,
+      "playtimeHours": 6.62,
       "visible": true,
-      "earnedAchievements": 5,
+      "earnedAchievements": 6,
       "totalAchievements": 43,
-      "achievementPercent": 12,
+      "achievementPercent": 14,
       "playtimeSource": "steam-web-api",
       "playtimeVisible": true,
       "gamesVisible": true,
       "error": null,
-      "lastPlaytimeChangeAt": "2026-12-04T17:03:01.114285+00:00",
+      "lastPlaytimeChangeAt": "2026-12-04T19:08:28.338025+00:00",
       "firstAchievementUnlockAt": "2026-12-03T21:13:31+00:00",
-      "lastAchievementUnlockAt": "2026-12-04T15:32:47+00:00",
+      "lastAchievementUnlockAt": "2026-12-04T18:43:43+00:00",
       "unlockBurstCount": 3,
-      "achievementsPlaytimeHours": 5.65
+      "achievementsPlaytimeHours": 6.62
     },
     {
       "username": "Wintermute101",
@@ -41489,7 +41489,7 @@
       "earnedAchievements": 0,
       "totalAchievements": 0,
       "achievementPercent": 0,
-      "playtimeHours": 188.68,
+      "playtimeHours": 189.22,
       "error": "HTTP Error 500: Internal Server Error",
       "playtimeSource": "steam-web-api",
       "playtimeVisible": true,
@@ -78126,9 +78126,9 @@
   "activeOnly": true,
   "refreshedMonth": null,
   "refreshedScope": "all",
-  "libraryUpdatedAt": "2026-12-04T17:02:00.113340+00:00",
+  "libraryUpdatedAt": "2026-12-04T19:07:31.226491+00:00",
   "libraryStats": {
-    "durationSeconds": 8.61,
+    "durationSeconds": 8.0,
     "targetProfiles": 23,
     "refreshedProfiles": 23,
     "errorProfiles": 0,
@@ -78137,7 +78137,7 @@
     "totalPlaytimeRows": 14664
   },
   "stats": {
-    "durationSeconds": 71.25,
+    "durationSeconds": 66.42,
     "targetWins": 2430,
     "uniqueProgressTargets": 2425,
     "libraryPlaytimeHits": 2416,
@@ -78146,7 +78146,7 @@
     "achievementErrors": 47,
     "cachedFallbacks": 47,
     "unlockBackfills": 0,
-    "activityEventsRecorded": 3,
+    "activityEventsRecorded": 4,
     "hltbTitlesRequested": 1308,
     "hltbResultsAvailable": 4065
   }
