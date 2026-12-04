@@ -12,6 +12,7 @@ test("synced giveaway labels survive classification without manual overrides", (
   assert.equal(derive.getGiveawayKind({ type: "penalty" }), "penalty")
   assert.equal(derive.getGiveawayKind({ title: "Penalty GA" }), "penalty")
   assert.equal(derive.getGiveawayKind({ notes: "Summer event" }), "summer_event")
+  assert.equal(derive.getGiveawayKind({ notes: "AKATSUKI Advent Calendar" }), "extra")
   assert.equal(derive.getGiveawayKind({ type: "sync" }), "cycle")
 })
 

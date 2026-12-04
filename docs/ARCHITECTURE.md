@@ -76,7 +76,7 @@ The same underlying SteamGifts giveaway appears in two shapes:
 ### Classification (set by collectors from description text)
 `detectGiveawayKindFromDescription` (in `akatsuki-steamgifts-sync.user.js`):
 1. `\bsummer event\b` → `summer_event` (wins outright).
-2. else earliest of `\bextra\b` / `\bpenalty\b` (→ `extra`) or `\bmonthly\b` (→ `cycle`).
+2. else earliest of `\bpop free\b` (→ `pop_free`), `\bpenalty\b` (→ `penalty`), `\bextra\b` / `\badvent calendar\b` (→ `extra`), or `\bmonthly\b` (→ `cycle`).
 3. For `cycle`, `detectGiveawayMonthOverride` reads a **single** month name from the description → that month; 0 or ≥2 names ⇒ no override (use end date).
 
 Members can override the kind in the UI (`giveawayKindOverride`).

@@ -12,7 +12,7 @@ function collector() {
   const context = vm.createContext({ window: { location: { pathname: "/group/7Ypot/akatsukigamessteamgifts", origin: "https://www.steamgifts.com" } } })
   const exposed = source.replace("  addPanel();", "").replace(/\}\)\(\);\s*$/, `
     globalThis.collector = {
-      needsGiveawayDetails, detectGiveawayMonthOverride, mergeGiveawayWithExisting,
+      needsGiveawayDetails, detectGiveawayKindFromDescription, detectGiveawayMonthOverride, mergeGiveawayWithExisting,
       candidates: getGiveawaysForDetailRefresh,
     }
   })()`)
@@ -71,4 +71,12 @@ test("explicit non-cycle kinds do not need a cycle month", () => {
 
 test("verified Olden Era snapshot counts toward April", () => {
   assert.equal(getGiveawayMonth({ ...oldenEra, createdAt: oldenEra.endDate }), "2026-04")
+})
+
+test("Advent Calendar descriptions classify as extra", () => {
+  const api = collector()
+  assert.equal(api.detectGiveawayKindFromDescription("AKATSUKI Advent Calendar - Day 4"), "extra")
+  assert.equal(api.detectGiveawayKindFromDescription("Welcome to the advent calendar!\nEnjoy!"), "extra")
+  assert.equal(api.detectGiveawayKindFromDescription("Advent\nCalendar giveaway"), "extra")
+  assert.equal(api.detectGiveawayKindFromDescription("Summer Event & Advent Calendar"), "summer_event")
 })

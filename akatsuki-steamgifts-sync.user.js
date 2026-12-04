@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         Akatsuki SteamGifts Sync
 // @namespace    akatsuki-monitor
-// @version      1.13.3
+// @version      1.13.4
 // @author       Koalala
 // @description  Collect Akatsuki members, giveaways, entries and winners from the logged-in SteamGifts session and publish them straight to GitHub.
 // @match        https://www.steamgifts.com/group/7Ypot/akatsukigamessteamgifts
@@ -939,6 +939,7 @@
       { kind: "pop_free", index: text.search(/\bpop free\b/i) },
       { kind: "penalty", index: text.search(/\bpenalty\b/i) },
       { kind: "extra", index: text.search(/\bextra\b/i) },
+      { kind: "extra", index: text.search(/\badvent calendar\b/i) },
       { kind: "cycle", index: text.search(/\bmonthly\b/i) },
     ].filter((match) => match.index >= 0);
 

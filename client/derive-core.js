@@ -610,6 +610,9 @@ export function getBaseGiveawayKind(giveaway) {
   if (/\bsummer event\b/i.test(penaltyText)) {
     return "summer_event";
   }
+  if (/\badvent calendar\b/i.test(penaltyText)) {
+    return "extra";
+  }
   return "cycle";
 }
 
