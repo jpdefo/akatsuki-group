@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T15:08:34.575002+00:00",
+  "updatedAt": "2026-12-04T17:03:02.724690+00:00",
   "progress": [
     {
       "username": "BojanNS987",
@@ -31701,21 +31701,21 @@
       "appId": 3280350,
       "title": "DEATH STRANDING 2: ON THE BEACH",
       "progressUrl": "https://steamcommunity.com/profiles/76561198092676316/stats/3280350/achievements/",
-      "playtimeHours": 49.9,
+      "playtimeHours": 51.9,
       "visible": true,
-      "earnedAchievements": 26,
+      "earnedAchievements": 27,
       "totalAchievements": 55,
-      "achievementPercent": 47,
+      "achievementPercent": 49,
       "playtimeSource": "steam-web-api",
       "playtimeVisible": true,
       "gamesVisible": true,
       "error": null,
-      "achievementsPlaytimeHours": 49.9,
+      "achievementsPlaytimeHours": 51.9,
       "popThresholdMetAt": "2026-11-13T13:30:51.155849+00:00",
       "firstAchievementUnlockAt": "2026-11-11T09:45:53+00:00",
-      "lastAchievementUnlockAt": "2026-12-04T12:34:24+00:00",
+      "lastAchievementUnlockAt": "2026-12-04T15:26:43+00:00",
       "unlockBurstCount": 2,
-      "lastPlaytimeChangeAt": "2026-12-04T15:08:33.453940+00:00"
+      "lastPlaytimeChangeAt": "2026-12-04T17:03:01.307793+00:00"
     },
     {
       "username": "leniu",
@@ -32818,7 +32818,7 @@
       "appId": 3681010,
       "title": "Nioh 3",
       "progressUrl": "https://steamcommunity.com/profiles/76561198075996214/stats/3681010/achievements/",
-      "playtimeHours": 44.83,
+      "playtimeHours": 45.33,
       "visible": true,
       "earnedAchievements": 30,
       "totalAchievements": 76,
@@ -32827,12 +32827,12 @@
       "playtimeVisible": true,
       "gamesVisible": true,
       "error": null,
-      "achievementsPlaytimeHours": 44.83,
+      "achievementsPlaytimeHours": 45.33,
       "popThresholdMetAt": "2026-11-23T16:38:58.921572+00:00",
       "firstAchievementUnlockAt": "2026-11-22T20:25:56+00:00",
       "lastAchievementUnlockAt": "2026-12-04T12:43:58+00:00",
       "unlockBurstCount": 0,
-      "lastPlaytimeChangeAt": "2026-12-04T15:08:33.633173+00:00"
+      "lastPlaytimeChangeAt": "2026-12-04T17:03:01.665916+00:00"
     },
     {
       "username": "Oozyyy",
@@ -41213,20 +41213,20 @@
       "appId": 2272360,
       "title": "Warhammer 40,000: Dawn of War IV",
       "progressUrl": "https://steamcommunity.com/profiles/76561198039764534/stats/2272360/achievements/",
-      "playtimeHours": 4.47,
+      "playtimeHours": 5.65,
       "visible": true,
-      "earnedAchievements": 4,
+      "earnedAchievements": 5,
       "totalAchievements": 43,
-      "achievementPercent": 9,
+      "achievementPercent": 12,
       "playtimeSource": "steam-web-api",
       "playtimeVisible": true,
       "gamesVisible": true,
       "error": null,
-      "lastPlaytimeChangeAt": "2026-12-04T15:08:33.309191+00:00",
+      "lastPlaytimeChangeAt": "2026-12-04T17:03:01.114285+00:00",
       "firstAchievementUnlockAt": "2026-12-03T21:13:31+00:00",
-      "lastAchievementUnlockAt": "2026-12-03T22:21:50+00:00",
+      "lastAchievementUnlockAt": "2026-12-04T15:32:47+00:00",
       "unlockBurstCount": 3,
-      "achievementsPlaytimeHours": 4.47
+      "achievementsPlaytimeHours": 5.65
     },
     {
       "username": "Wintermute101",
@@ -78126,9 +78126,9 @@
   "activeOnly": true,
   "refreshedMonth": null,
   "refreshedScope": "all",
-  "libraryUpdatedAt": "2026-12-04T15:07:37.278251+00:00",
+  "libraryUpdatedAt": "2026-12-04T17:02:00.113340+00:00",
   "libraryStats": {
-    "durationSeconds": 7.26,
+    "durationSeconds": 8.61,
     "targetProfiles": 23,
     "refreshedProfiles": 23,
     "errorProfiles": 0,
@@ -78137,16 +78137,16 @@
     "totalPlaytimeRows": 14664
   },
   "stats": {
-    "durationSeconds": 64.58,
+    "durationSeconds": 71.25,
     "targetWins": 2430,
     "uniqueProgressTargets": 2425,
     "libraryPlaytimeHits": 2416,
-    "cachedReuses": 2370,
-    "achievementSuccesses": 8,
+    "cachedReuses": 2371,
+    "achievementSuccesses": 7,
     "achievementErrors": 47,
     "cachedFallbacks": 47,
     "unlockBackfills": 0,
-    "activityEventsRecorded": 4,
+    "activityEventsRecorded": 3,
     "hltbTitlesRequested": 1308,
     "hltbResultsAvailable": 4065
   }
