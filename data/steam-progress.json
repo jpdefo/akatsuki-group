@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T21:08:09.210245+00:00",
+  "updatedAt": "2026-12-04T23:08:22.032433+00:00",
   "progress": [
     {
       "username": "BojanNS987",
@@ -32818,21 +32818,21 @@
       "appId": 3681010,
       "title": "Nioh 3",
       "progressUrl": "https://steamcommunity.com/profiles/76561198075996214/stats/3681010/achievements/",
-      "playtimeHours": 46.98,
+      "playtimeHours": 48.78,
       "visible": true,
-      "earnedAchievements": 32,
+      "earnedAchievements": 40,
       "totalAchievements": 76,
-      "achievementPercent": 42,
+      "achievementPercent": 53,
       "playtimeSource": "steam-web-api",
       "playtimeVisible": true,
       "gamesVisible": true,
       "error": null,
-      "achievementsPlaytimeHours": 46.98,
+      "achievementsPlaytimeHours": 48.78,
       "popThresholdMetAt": "2026-11-23T16:38:58.921572+00:00",
       "firstAchievementUnlockAt": "2026-11-22T20:25:56+00:00",
-      "lastAchievementUnlockAt": "2026-12-04T18:25:32+00:00",
+      "lastAchievementUnlockAt": "2026-12-04T22:44:07+00:00",
       "unlockBurstCount": 0,
-      "lastPlaytimeChangeAt": "2026-12-04T19:08:28.632990+00:00"
+      "lastPlaytimeChangeAt": "2026-12-04T23:08:21.006982+00:00"
     },
     {
       "username": "Oozyyy",
@@ -41489,7 +41489,7 @@
       "earnedAchievements": 0,
       "totalAchievements": 0,
       "achievementPercent": 0,
-      "playtimeHours": 189.22,
+      "playtimeHours": 190.5,
       "error": "HTTP Error 500: Internal Server Error",
       "playtimeSource": "steam-web-api",
       "playtimeVisible": true,
@@ -78126,9 +78126,9 @@
   "activeOnly": true,
   "refreshedMonth": null,
   "refreshedScope": "all",
-  "libraryUpdatedAt": "2026-12-04T21:07:08.096256+00:00",
+  "libraryUpdatedAt": "2026-12-04T23:07:23.386050+00:00",
   "libraryStats": {
-    "durationSeconds": 8.2,
+    "durationSeconds": 6.61,
     "targetProfiles": 23,
     "refreshedProfiles": 23,
     "errorProfiles": 0,
@@ -78137,7 +78137,7 @@
     "totalPlaytimeRows": 14664
   },
   "stats": {
-    "durationSeconds": 69.33,
+    "durationSeconds": 65.28,
     "targetWins": 2430,
     "uniqueProgressTargets": 2425,
     "libraryPlaytimeHits": 2416,
@@ -78146,7 +78146,7 @@
     "achievementErrors": 47,
     "cachedFallbacks": 47,
     "unlockBackfills": 0,
-    "activityEventsRecorded": 1,
+    "activityEventsRecorded": 2,
     "hltbTitlesRequested": 1308,
     "hltbResultsAvailable": 4065
   }
