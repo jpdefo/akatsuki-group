@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T11:08:22.368667+00:00",
+  "updatedAt": "2026-12-05T13:33:29.109823+00:00",
   "progress": [
     {
       "username": "BojanNS987",
@@ -32819,21 +32819,21 @@
       "appId": 3681010,
       "title": "Nioh 3",
       "progressUrl": "https://steamcommunity.com/profiles/76561198075996214/stats/3681010/achievements/",
-      "playtimeHours": 48.78,
+      "playtimeHours": 50.35,
       "visible": true,
-      "earnedAchievements": 40,
+      "earnedAchievements": 45,
       "totalAchievements": 76,
-      "achievementPercent": 53,
+      "achievementPercent": 59,
       "playtimeSource": "steam-web-api",
       "playtimeVisible": true,
       "gamesVisible": true,
       "error": null,
-      "achievementsPlaytimeHours": 48.78,
+      "achievementsPlaytimeHours": 50.35,
       "popThresholdMetAt": "2026-11-23T16:38:58.921572+00:00",
       "firstAchievementUnlockAt": "2026-11-22T20:25:56+00:00",
-      "lastAchievementUnlockAt": "2026-12-04T22:44:07+00:00",
+      "lastAchievementUnlockAt": "2026-12-05T12:49:44+00:00",
       "unlockBurstCount": 0,
-      "lastPlaytimeChangeAt": "2026-12-04T23:08:21.006982+00:00"
+      "lastPlaytimeChangeAt": "2026-12-05T13:33:28.067092+00:00"
     },
     {
       "username": "Oozyyy",
@@ -78127,9 +78127,9 @@
   "activeOnly": true,
   "refreshedMonth": null,
   "refreshedScope": "all",
-  "libraryUpdatedAt": "2026-12-05T11:07:22.795116+00:00",
+  "libraryUpdatedAt": "2026-12-05T13:32:31.184374+00:00",
   "libraryStats": {
-    "durationSeconds": 8.09,
+    "durationSeconds": 7.62,
     "targetProfiles": 23,
     "refreshedProfiles": 23,
     "errorProfiles": 0,
@@ -78138,16 +78138,16 @@
     "totalPlaytimeRows": 14667
   },
   "stats": {
-    "durationSeconds": 67.69,
+    "durationSeconds": 65.57,
     "targetWins": 2430,
     "uniqueProgressTargets": 2425,
     "libraryPlaytimeHits": 2416,
-    "cachedReuses": 2373,
-    "achievementSuccesses": 5,
+    "cachedReuses": 2372,
+    "achievementSuccesses": 6,
     "achievementErrors": 47,
     "cachedFallbacks": 47,
     "unlockBackfills": 0,
-    "activityEventsRecorded": 2,
+    "activityEventsRecorded": 1,
     "hltbTitlesRequested": 1308,
     "hltbResultsAvailable": 4065
   }
