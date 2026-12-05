@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T07:08:26.119359+00:00",
+  "updatedAt": "2026-12-05T07:55:54.457776+00:00",
   "progress": [
     {
       "username": "BojanNS987",
@@ -24337,7 +24337,7 @@
       "appId": 2680010,
       "title": "The First Berserker: Khazan",
       "progressUrl": "https://steamcommunity.com/profiles/76561198065466175/stats/2680010/achievements/",
-      "playtimeHours": 32.92,
+      "playtimeHours": 33.23,
       "visible": true,
       "earnedAchievements": 37,
       "totalAchievements": 57,
@@ -24346,12 +24346,13 @@
       "playtimeVisible": true,
       "gamesVisible": true,
       "error": null,
-      "achievementsPlaytimeHours": 32.92,
+      "achievementsPlaytimeHours": 33.23,
       "popThresholdMetAt": "2026-11-11T13:02:35.134518+00:00",
-      "lastPlayedAt": "2026-12-05T07:00:46+00:00",
+      "lastPlayedAt": "2026-12-05T07:19:37+00:00",
       "firstAchievementUnlockAt": "2026-11-09T20:20:14+00:00",
       "lastAchievementUnlockAt": "2026-11-23T10:48:39+00:00",
-      "unlockBurstCount": 2
+      "unlockBurstCount": 2,
+      "lastPlaytimeChangeAt": "2026-12-05T07:55:53.727564+00:00"
     },
     {
       "username": "Koalala",
@@ -78126,9 +78127,9 @@
   "activeOnly": true,
   "refreshedMonth": null,
   "refreshedScope": "all",
-  "libraryUpdatedAt": "2026-12-05T07:07:25.661664+00:00",
+  "libraryUpdatedAt": "2026-12-05T07:55:00.466191+00:00",
   "libraryStats": {
-    "durationSeconds": 7.88,
+    "durationSeconds": 4.52,
     "targetProfiles": 23,
     "refreshedProfiles": 23,
     "errorProfiles": 0,
@@ -78137,7 +78138,7 @@
     "totalPlaytimeRows": 14666
   },
   "stats": {
-    "durationSeconds": 68.36,
+    "durationSeconds": 58.54,
     "targetWins": 2430,
     "uniqueProgressTargets": 2425,
     "libraryPlaytimeHits": 2416,
@@ -78146,7 +78147,7 @@
     "achievementErrors": 47,
     "cachedFallbacks": 47,
     "unlockBackfills": 0,
-    "activityEventsRecorded": 5,
+    "activityEventsRecorded": 1,
     "hltbTitlesRequested": 1308,
     "hltbResultsAvailable": 4065
   }
