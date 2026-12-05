@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T15:08:19.573270+00:00",
+  "updatedAt": "2026-12-05T17:16:18.231949+00:00",
   "progress": [
     {
       "username": "BojanNS987",
@@ -32819,7 +32819,7 @@
       "appId": 3681010,
       "title": "Nioh 3",
       "progressUrl": "https://steamcommunity.com/profiles/76561198075996214/stats/3681010/achievements/",
-      "playtimeHours": 50.35,
+      "playtimeHours": 50.67,
       "visible": true,
       "earnedAchievements": 45,
       "totalAchievements": 76,
@@ -32828,12 +32828,12 @@
       "playtimeVisible": true,
       "gamesVisible": true,
       "error": null,
-      "achievementsPlaytimeHours": 50.35,
+      "achievementsPlaytimeHours": 50.67,
       "popThresholdMetAt": "2026-11-23T16:38:58.921572+00:00",
       "firstAchievementUnlockAt": "2026-11-22T20:25:56+00:00",
       "lastAchievementUnlockAt": "2026-12-05T12:49:44+00:00",
       "unlockBurstCount": 0,
-      "lastPlaytimeChangeAt": "2026-12-05T13:33:28.067092+00:00"
+      "lastPlaytimeChangeAt": "2026-12-05T17:16:17.125925+00:00"
     },
     {
       "username": "Oozyyy",
@@ -78127,9 +78127,9 @@
   "activeOnly": true,
   "refreshedMonth": null,
   "refreshedScope": "all",
-  "libraryUpdatedAt": "2026-12-05T15:07:21.297757+00:00",
+  "libraryUpdatedAt": "2026-12-05T17:15:18.062661+00:00",
   "libraryStats": {
-    "durationSeconds": 6.68,
+    "durationSeconds": 7.84,
     "targetProfiles": 23,
     "refreshedProfiles": 23,
     "errorProfiles": 0,
@@ -78138,12 +78138,12 @@
     "totalPlaytimeRows": 14668
   },
   "stats": {
-    "durationSeconds": 64.98,
+    "durationSeconds": 68.04,
     "targetWins": 2430,
     "uniqueProgressTargets": 2425,
     "libraryPlaytimeHits": 2416,
-    "cachedReuses": 2373,
-    "achievementSuccesses": 5,
+    "cachedReuses": 2372,
+    "achievementSuccesses": 6,
     "achievementErrors": 47,
     "cachedFallbacks": 47,
     "unlockBackfills": 0,
