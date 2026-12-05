@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T19:08:27.352320+00:00",
+  "updatedAt": "2026-12-05T20:49:56.670769+00:00",
   "progress": [
     {
       "username": "BojanNS987",
@@ -24357,22 +24357,22 @@
       "appId": 2680010,
       "title": "The First Berserker: Khazan",
       "progressUrl": "https://steamcommunity.com/profiles/76561198065466175/stats/2680010/achievements/",
-      "playtimeHours": 34.33,
+      "playtimeHours": 35.72,
       "visible": true,
-      "earnedAchievements": 38,
+      "earnedAchievements": 41,
       "totalAchievements": 57,
-      "achievementPercent": 67,
+      "achievementPercent": 72,
       "playtimeSource": "steam-web-api",
       "playtimeVisible": true,
       "gamesVisible": true,
       "error": null,
-      "achievementsPlaytimeHours": 34.33,
+      "achievementsPlaytimeHours": 35.72,
       "popThresholdMetAt": "2026-11-11T13:02:35.134518+00:00",
-      "lastPlayedAt": "2026-12-05T18:50:35+00:00",
+      "lastPlayedAt": "2026-12-05T20:32:40+00:00",
       "firstAchievementUnlockAt": "2026-11-09T20:20:14+00:00",
-      "lastAchievementUnlockAt": "2026-12-05T09:08:55+00:00",
+      "lastAchievementUnlockAt": "2026-12-05T20:46:44+00:00",
       "unlockBurstCount": 2,
-      "lastPlaytimeChangeAt": "2026-12-05T11:08:21.255122+00:00"
+      "lastPlaytimeChangeAt": "2026-12-05T20:49:55.510225+00:00"
     },
     {
       "username": "Koalala",
@@ -78154,9 +78154,9 @@
   "activeOnly": true,
   "refreshedMonth": null,
   "refreshedScope": "all",
-  "libraryUpdatedAt": "2026-12-05T19:07:24.058996+00:00",
+  "libraryUpdatedAt": "2026-12-05T20:48:50.825071+00:00",
   "libraryStats": {
-    "durationSeconds": 9.97,
+    "durationSeconds": 9.7,
     "targetProfiles": 23,
     "refreshedProfiles": 23,
     "errorProfiles": 0,
@@ -78165,16 +78165,16 @@
     "totalPlaytimeRows": 14668
   },
   "stats": {
-    "durationSeconds": 73.28,
+    "durationSeconds": 75.57,
     "targetWins": 2431,
     "uniqueProgressTargets": 2426,
     "libraryPlaytimeHits": 2417,
-    "cachedReuses": 2372,
-    "achievementSuccesses": 7,
+    "cachedReuses": 2374,
+    "achievementSuccesses": 5,
     "achievementErrors": 47,
     "cachedFallbacks": 47,
     "unlockBackfills": 0,
-    "activityEventsRecorded": 2,
+    "activityEventsRecorded": 1,
     "hltbTitlesRequested": 1308,
     "hltbResultsAvailable": 4066
   }

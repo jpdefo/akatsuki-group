@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T19:07:24.058996+00:00",
+  "updatedAt": "2026-12-05T20:48:50.825071+00:00",
   "apiEnabled": true,
   "refreshedScope": "all",
   "refreshedMonth": null,
@@ -19,7 +19,7 @@
       "steamId": "76561198073410742",
       "gamesVisible": true,
       "playtimeVisible": true,
-      "gameCount": 10522,
+      "gameCount": 10524,
       "error": null
     },
     {
@@ -28,7 +28,7 @@
       "steamId": "76561198106145311",
       "gamesVisible": true,
       "playtimeVisible": true,
-      "gameCount": 18348,
+      "gameCount": 18349,
       "error": null
     },
     {
@@ -208,7 +208,7 @@
       "steamId": "76561197975039366",
       "gamesVisible": true,
       "playtimeVisible": true,
-      "gameCount": 4189,
+      "gameCount": 4190,
       "error": null
     }
   ],
@@ -72208,9 +72208,9 @@
       "username": "Koalala",
       "steamProfile": "https://steamcommunity.com/profiles/76561198065466175",
       "appId": 2680010,
-      "playtimeMinutes": 2060,
-      "playtimeHours": 34.33,
-      "lastPlayedAt": "2026-12-05T18:50:35+00:00",
+      "playtimeMinutes": 2143,
+      "playtimeHours": 35.72,
+      "lastPlayedAt": "2026-12-05T20:32:40+00:00",
       "source": "steam-web-api"
     },
     {
@@ -132228,7 +132228,7 @@
   ],
   "source": "steam-web-api",
   "stats": {
-    "durationSeconds": 9.97,
+    "durationSeconds": 9.7,
     "targetProfiles": 23,
     "refreshedProfiles": 23,
     "errorProfiles": 0,
