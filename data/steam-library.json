@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T03:07:24.733406+00:00",
+  "updatedAt": "2026-12-05T07:07:25.661664+00:00",
   "apiEnabled": true,
   "refreshedScope": "all",
   "refreshedMonth": null,
@@ -72192,7 +72192,7 @@
       "appId": 2680010,
       "playtimeMinutes": 1975,
       "playtimeHours": 32.92,
-      "lastPlayedAt": "2026-11-23T11:34:19+00:00",
+      "lastPlayedAt": "2026-12-05T07:00:46+00:00",
       "source": "steam-web-api"
     },
     {
@@ -132210,7 +132210,7 @@
   ],
   "source": "steam-web-api",
   "stats": {
-    "durationSeconds": 5.4,
+    "durationSeconds": 7.88,
     "targetProfiles": 23,
     "refreshedProfiles": 23,
     "errorProfiles": 0,
