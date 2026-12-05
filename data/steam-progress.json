@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T20:49:56.670769+00:00",
+  "updatedAt": "2026-12-05T22:44:33.970809+00:00",
   "progress": [
     {
       "username": "BojanNS987",
@@ -7597,7 +7597,7 @@
       "appId": 1771300,
       "title": "Kingdom Come: Deliverance II",
       "progressUrl": "https://steamcommunity.com/profiles/76561198106145311/stats/1771300/achievements/",
-      "playtimeHours": 53.15,
+      "playtimeHours": 53.98,
       "visible": true,
       "earnedAchievements": 7,
       "totalAchievements": 83,
@@ -7606,11 +7606,11 @@
       "playtimeVisible": true,
       "gamesVisible": true,
       "error": null,
-      "achievementsPlaytimeHours": 53.15,
+      "achievementsPlaytimeHours": 53.98,
       "firstAchievementUnlockAt": "2026-11-23T16:37:21+00:00",
       "lastAchievementUnlockAt": "2026-11-29T15:40:06+00:00",
       "unlockBurstCount": 0,
-      "lastPlaytimeChangeAt": "2026-12-02T23:09:33.854722+00:00"
+      "lastPlaytimeChangeAt": "2026-12-05T22:44:33.239323+00:00"
     },
     {
       "username": "burntreynolds444",
@@ -24357,7 +24357,7 @@
       "appId": 2680010,
       "title": "The First Berserker: Khazan",
       "progressUrl": "https://steamcommunity.com/profiles/76561198065466175/stats/2680010/achievements/",
-      "playtimeHours": 35.72,
+      "playtimeHours": 36.83,
       "visible": true,
       "earnedAchievements": 41,
       "totalAchievements": 57,
@@ -24366,13 +24366,13 @@
       "playtimeVisible": true,
       "gamesVisible": true,
       "error": null,
-      "achievementsPlaytimeHours": 35.72,
+      "achievementsPlaytimeHours": 36.83,
       "popThresholdMetAt": "2026-11-11T13:02:35.134518+00:00",
-      "lastPlayedAt": "2026-12-05T20:32:40+00:00",
+      "lastPlayedAt": "2026-12-05T22:35:04+00:00",
       "firstAchievementUnlockAt": "2026-11-09T20:20:14+00:00",
       "lastAchievementUnlockAt": "2026-12-05T20:46:44+00:00",
       "unlockBurstCount": 2,
-      "lastPlaytimeChangeAt": "2026-12-05T20:49:55.510225+00:00"
+      "lastPlaytimeChangeAt": "2026-12-05T22:44:33.053668+00:00"
     },
     {
       "username": "Koalala",
@@ -78154,9 +78154,9 @@
   "activeOnly": true,
   "refreshedMonth": null,
   "refreshedScope": "all",
-  "libraryUpdatedAt": "2026-12-05T20:48:50.825071+00:00",
+  "libraryUpdatedAt": "2026-12-05T22:43:37.608681+00:00",
   "libraryStats": {
-    "durationSeconds": 9.7,
+    "durationSeconds": 4.92,
     "targetProfiles": 23,
     "refreshedProfiles": 23,
     "errorProfiles": 0,
@@ -78165,16 +78165,16 @@
     "totalPlaytimeRows": 14668
   },
   "stats": {
-    "durationSeconds": 75.57,
+    "durationSeconds": 61.3,
     "targetWins": 2431,
     "uniqueProgressTargets": 2426,
     "libraryPlaytimeHits": 2417,
-    "cachedReuses": 2374,
-    "achievementSuccesses": 5,
+    "cachedReuses": 2373,
+    "achievementSuccesses": 6,
     "achievementErrors": 47,
     "cachedFallbacks": 47,
     "unlockBackfills": 0,
-    "activityEventsRecorded": 1,
+    "activityEventsRecorded": 2,
     "hltbTitlesRequested": 1308,
     "hltbResultsAvailable": 4066
   }
