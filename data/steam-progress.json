@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T17:16:18.231949+00:00",
+  "updatedAt": "2026-12-05T19:08:27.352320+00:00",
   "progress": [
     {
       "username": "BojanNS987",
@@ -8286,6 +8286,26 @@
       "gamesVisible": true,
       "error": null,
       "achievementsPlaytimeHours": 2.52
+    },
+    {
+      "username": "burntreynolds444",
+      "steamProfile": "https://steamcommunity.com/profiles/76561198106145311",
+      "appId": 3764200,
+      "title": "Resident Evil Requiem",
+      "progressUrl": "https://steamcommunity.com/profiles/76561198106145311/stats/3764200/achievements/",
+      "playtimeHours": 0.0,
+      "visible": true,
+      "earnedAchievements": 0,
+      "totalAchievements": 49,
+      "achievementPercent": 0,
+      "playtimeSource": "steam-web-api",
+      "playtimeVisible": true,
+      "gamesVisible": true,
+      "error": null,
+      "firstAchievementUnlockAt": null,
+      "lastAchievementUnlockAt": null,
+      "unlockBurstCount": 0,
+      "achievementsPlaytimeHours": 0.0
     },
     {
       "username": "burntreynolds444",
@@ -24348,7 +24368,7 @@
       "error": null,
       "achievementsPlaytimeHours": 34.33,
       "popThresholdMetAt": "2026-11-11T13:02:35.134518+00:00",
-      "lastPlayedAt": "2026-12-05T10:45:23+00:00",
+      "lastPlayedAt": "2026-12-05T18:50:35+00:00",
       "firstAchievementUnlockAt": "2026-11-09T20:20:14+00:00",
       "lastAchievementUnlockAt": "2026-12-05T09:08:55+00:00",
       "unlockBurstCount": 2,
@@ -32819,21 +32839,21 @@
       "appId": 3681010,
       "title": "Nioh 3",
       "progressUrl": "https://steamcommunity.com/profiles/76561198075996214/stats/3681010/achievements/",
-      "playtimeHours": 50.67,
+      "playtimeHours": 52.35,
       "visible": true,
-      "earnedAchievements": 45,
+      "earnedAchievements": 51,
       "totalAchievements": 76,
-      "achievementPercent": 59,
+      "achievementPercent": 67,
       "playtimeSource": "steam-web-api",
       "playtimeVisible": true,
       "gamesVisible": true,
       "error": null,
-      "achievementsPlaytimeHours": 50.67,
+      "achievementsPlaytimeHours": 52.35,
       "popThresholdMetAt": "2026-11-23T16:38:58.921572+00:00",
       "firstAchievementUnlockAt": "2026-11-22T20:25:56+00:00",
-      "lastAchievementUnlockAt": "2026-12-05T12:49:44+00:00",
-      "unlockBurstCount": 0,
-      "lastPlaytimeChangeAt": "2026-12-05T17:16:17.125925+00:00"
+      "lastAchievementUnlockAt": "2026-12-05T18:42:22+00:00",
+      "unlockBurstCount": 2,
+      "lastPlaytimeChangeAt": "2026-12-05T19:08:25.462588+00:00"
     },
     {
       "username": "Oozyyy",
@@ -41490,7 +41510,7 @@
       "earnedAchievements": 0,
       "totalAchievements": 0,
       "achievementPercent": 0,
-      "playtimeHours": 191.1,
+      "playtimeHours": 191.53,
       "error": "HTTP Error 500: Internal Server Error",
       "playtimeSource": "steam-web-api",
       "playtimeVisible": true,
@@ -78121,15 +78141,22 @@
       "hltbHours": null,
       "matchedTitle": "",
       "url": ""
+    },
+    {
+      "title": "Castlevania: Belmont's Curse",
+      "appId": 4231820,
+      "hltbHours": null,
+      "matchedTitle": "",
+      "url": ""
     }
   ],
   "steamApiEnabled": true,
   "activeOnly": true,
   "refreshedMonth": null,
   "refreshedScope": "all",
-  "libraryUpdatedAt": "2026-12-05T17:15:18.062661+00:00",
+  "libraryUpdatedAt": "2026-12-05T19:07:24.058996+00:00",
   "libraryStats": {
-    "durationSeconds": 7.84,
+    "durationSeconds": 9.97,
     "targetProfiles": 23,
     "refreshedProfiles": 23,
     "errorProfiles": 0,
@@ -78138,17 +78165,17 @@
     "totalPlaytimeRows": 14668
   },
   "stats": {
-    "durationSeconds": 68.04,
-    "targetWins": 2430,
-    "uniqueProgressTargets": 2425,
-    "libraryPlaytimeHits": 2416,
+    "durationSeconds": 73.28,
+    "targetWins": 2431,
+    "uniqueProgressTargets": 2426,
+    "libraryPlaytimeHits": 2417,
     "cachedReuses": 2372,
-    "achievementSuccesses": 6,
+    "achievementSuccesses": 7,
     "achievementErrors": 47,
     "cachedFallbacks": 47,
     "unlockBackfills": 0,
-    "activityEventsRecorded": 1,
+    "activityEventsRecorded": 2,
     "hltbTitlesRequested": 1308,
-    "hltbResultsAvailable": 4065
+    "hltbResultsAvailable": 4066
   }
 }
