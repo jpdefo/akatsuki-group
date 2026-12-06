@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T19:08:29.825911+00:00",
+  "updatedAt": "2026-12-06T20:51:13.489788+00:00",
   "progress": [
     {
       "username": "BojanNS987",
@@ -24359,7 +24359,7 @@
       "appId": 2680010,
       "title": "The First Berserker: Khazan",
       "progressUrl": "https://steamcommunity.com/profiles/76561198065466175/stats/2680010/achievements/",
-      "playtimeHours": 42.18,
+      "playtimeHours": 42.32,
       "visible": true,
       "earnedAchievements": 50,
       "totalAchievements": 57,
@@ -24368,13 +24368,13 @@
       "playtimeVisible": true,
       "gamesVisible": true,
       "error": null,
-      "achievementsPlaytimeHours": 42.18,
+      "achievementsPlaytimeHours": 42.32,
       "popThresholdMetAt": "2026-11-11T13:02:35.134518+00:00",
-      "lastPlayedAt": "2026-12-06T19:01:37+00:00",
+      "lastPlayedAt": "2026-12-06T19:09:48+00:00",
       "firstAchievementUnlockAt": "2026-11-09T20:20:14+00:00",
       "lastAchievementUnlockAt": "2026-12-06T06:04:28+00:00",
       "unlockBurstCount": 2,
-      "lastPlaytimeChangeAt": "2026-12-06T07:08:22.252552+00:00"
+      "lastPlaytimeChangeAt": "2026-12-06T20:51:12.791752+00:00"
     },
     {
       "username": "Koalala",
@@ -41513,7 +41513,7 @@
       "earnedAchievements": 0,
       "totalAchievements": 0,
       "achievementPercent": 0,
-      "playtimeHours": 193.13,
+      "playtimeHours": 193.63,
       "error": "HTTP Error 500: Internal Server Error",
       "playtimeSource": "steam-web-api",
       "playtimeVisible": true,
@@ -46870,7 +46870,7 @@
       "appId": 2401970,
       "title": "Ace Attorney Investigations Collection",
       "progressUrl": "https://steamcommunity.com/profiles/76561198121640255/stats/2401970/achievements/",
-      "playtimeHours": 14.52,
+      "playtimeHours": 15.2,
       "visible": true,
       "earnedAchievements": 4,
       "totalAchievements": 30,
@@ -46879,11 +46879,12 @@
       "playtimeVisible": true,
       "gamesVisible": true,
       "error": null,
-      "achievementsPlaytimeHours": 14.52,
+      "achievementsPlaytimeHours": 15.2,
       "popThresholdMetAt": "2026-11-30T08:21:05.823718+00:00",
       "firstAchievementUnlockAt": "2026-11-29T07:21:11+00:00",
       "lastAchievementUnlockAt": "2026-11-30T06:22:25+00:00",
-      "unlockBurstCount": 0
+      "unlockBurstCount": 0,
+      "lastPlaytimeChangeAt": "2026-12-06T20:51:12.295846+00:00"
     },
     {
       "username": "Youdontknow",
@@ -78157,9 +78158,9 @@
   "activeOnly": true,
   "refreshedMonth": null,
   "refreshedScope": "all",
-  "libraryUpdatedAt": "2026-12-06T19:07:24.351459+00:00",
+  "libraryUpdatedAt": "2026-12-06T20:50:15.740293+00:00",
   "libraryStats": {
-    "durationSeconds": 10.13,
+    "durationSeconds": 4.92,
     "targetProfiles": 23,
     "refreshedProfiles": 23,
     "errorProfiles": 0,
@@ -78168,7 +78169,7 @@
     "totalPlaytimeRows": 14669
   },
   "stats": {
-    "durationSeconds": 75.63,
+    "durationSeconds": 62.69,
     "targetWins": 2431,
     "uniqueProgressTargets": 2426,
     "libraryPlaytimeHits": 2417,
@@ -78177,7 +78178,7 @@
     "achievementErrors": 47,
     "cachedFallbacks": 47,
     "unlockBackfills": 0,
-    "activityEventsRecorded": 2,
+    "activityEventsRecorded": 3,
     "hltbTitlesRequested": 1308,
     "hltbResultsAvailable": 4066
   }
