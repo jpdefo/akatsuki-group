@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T07:41:32.231061+00:00",
+  "updatedAt": "2026-12-06T11:08:24.364962+00:00",
   "progress": [
     {
       "username": "BojanNS987",
@@ -3477,21 +3477,21 @@
       "appId": 3017860,
       "title": "DOOM: The Dark Ages",
       "progressUrl": "https://steamcommunity.com/profiles/76561198295302795/stats/3017860/achievements/",
-      "playtimeHours": 4.27,
+      "playtimeHours": 5.08,
       "visible": true,
-      "earnedAchievements": 7,
+      "earnedAchievements": 8,
       "totalAchievements": 38,
-      "achievementPercent": 18,
+      "achievementPercent": 21,
       "playtimeSource": "steam-web-api",
       "playtimeVisible": true,
       "gamesVisible": true,
       "error": null,
-      "achievementsPlaytimeHours": 4.27,
+      "achievementsPlaytimeHours": 5.08,
       "popThresholdMetAt": "2026-11-30T17:33:50.779819+00:00",
       "firstAchievementUnlockAt": "2026-11-16T17:58:39+00:00",
-      "lastAchievementUnlockAt": "2026-12-06T07:34:13+00:00",
+      "lastAchievementUnlockAt": "2026-12-06T09:37:27+00:00",
       "unlockBurstCount": 0,
-      "lastPlaytimeChangeAt": "2026-12-06T07:41:31.095960+00:00"
+      "lastPlaytimeChangeAt": "2026-12-06T11:08:22.846787+00:00"
     },
     {
       "username": "BojanNS987",
@@ -8194,7 +8194,7 @@
       "appId": 3259780,
       "title": "FINAL FANTASY RESONANCE",
       "progressUrl": "https://steamcommunity.com/profiles/76561198106145311/stats/3259780/achievements/",
-      "playtimeHours": 0.77,
+      "playtimeHours": 1.03,
       "visible": true,
       "earnedAchievements": 0,
       "totalAchievements": 40,
@@ -8203,8 +8203,8 @@
       "playtimeVisible": true,
       "gamesVisible": true,
       "error": null,
-      "achievementsPlaytimeHours": 0.77,
-      "lastPlaytimeChangeAt": "2026-12-02T03:37:57.773090+00:00",
+      "achievementsPlaytimeHours": 1.03,
+      "lastPlaytimeChangeAt": "2026-12-06T11:08:23.714620+00:00",
       "firstAchievementUnlockAt": null,
       "lastAchievementUnlockAt": null,
       "unlockBurstCount": 0
@@ -32550,7 +32550,7 @@
       "appId": 1888160,
       "title": "ARMORED CORE VI FIRES OF RUBICON",
       "progressUrl": "https://steamcommunity.com/profiles/76561198075996214/stats/1888160/achievements/",
-      "playtimeHours": 34.53,
+      "playtimeHours": 34.63,
       "visible": true,
       "earnedAchievements": 21,
       "totalAchievements": 30,
@@ -32559,11 +32559,12 @@
       "playtimeVisible": true,
       "gamesVisible": true,
       "error": null,
-      "achievementsPlaytimeHours": 34.53,
+      "achievementsPlaytimeHours": 34.63,
       "popThresholdMetAt": "2026-07-31T08:28:37.889064+00:00",
       "firstAchievementUnlockAt": "2026-07-29T15:23:41+00:00",
       "lastAchievementUnlockAt": "2026-09-18T09:26:48+00:00",
-      "unlockBurstCount": 2
+      "unlockBurstCount": 2,
+      "lastPlaytimeChangeAt": "2026-12-06T11:08:23.310329+00:00"
     },
     {
       "username": "Millsshogun",
@@ -78155,27 +78156,27 @@
   "activeOnly": true,
   "refreshedMonth": null,
   "refreshedScope": "all",
-  "libraryUpdatedAt": "2026-12-06T07:40:33.834458+00:00",
+  "libraryUpdatedAt": "2026-12-06T11:07:23.463943+00:00",
   "libraryStats": {
-    "durationSeconds": 6.69,
+    "durationSeconds": 9.93,
     "targetProfiles": 23,
     "refreshedProfiles": 23,
     "errorProfiles": 0,
     "missingApiProfiles": 0,
     "totalProfiles": 23,
-    "totalPlaytimeRows": 14668
+    "totalPlaytimeRows": 14669
   },
   "stats": {
-    "durationSeconds": 65.1,
+    "durationSeconds": 70.85,
     "targetWins": 2431,
     "uniqueProgressTargets": 2426,
     "libraryPlaytimeHits": 2417,
-    "cachedReuses": 2373,
-    "achievementSuccesses": 6,
+    "cachedReuses": 2371,
+    "achievementSuccesses": 8,
     "achievementErrors": 47,
     "cachedFallbacks": 47,
     "unlockBackfills": 0,
-    "activityEventsRecorded": 1,
+    "activityEventsRecorded": 3,
     "hltbTitlesRequested": 1308,
     "hltbResultsAvailable": 4066
   }

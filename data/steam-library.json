@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T07:40:33.834458+00:00",
+  "updatedAt": "2026-12-06T11:07:23.463943+00:00",
   "apiEnabled": true,
   "refreshedScope": "all",
   "refreshedMonth": null,
@@ -118,7 +118,7 @@
       "steamId": "76561198075996214",
       "gamesVisible": true,
       "playtimeVisible": true,
-      "gameCount": 664,
+      "gameCount": 666,
       "error": null
     },
     {
@@ -5041,8 +5041,8 @@
       "username": "BojanNS987",
       "steamProfile": "https://steamcommunity.com/profiles/76561198295302795",
       "appId": 3017860,
-      "playtimeMinutes": 256,
-      "playtimeHours": 4.27,
+      "playtimeMinutes": 305,
+      "playtimeHours": 5.08,
       "lastPlayedAt": null,
       "source": "steam-web-api"
     },
@@ -22330,8 +22330,8 @@
       "username": "burntreynolds444",
       "steamProfile": "https://steamcommunity.com/profiles/76561198106145311",
       "appId": 990630,
-      "playtimeMinutes": 0,
-      "playtimeHours": 0.0,
+      "playtimeMinutes": 16,
+      "playtimeHours": 0.27,
       "lastPlayedAt": null,
       "source": "steam-web-api"
     },
@@ -23338,8 +23338,8 @@
       "username": "burntreynolds444",
       "steamProfile": "https://steamcommunity.com/profiles/76561198106145311",
       "appId": 1157390,
-      "playtimeMinutes": 47,
-      "playtimeHours": 0.78,
+      "playtimeMinutes": 63,
+      "playtimeHours": 1.05,
       "lastPlayedAt": null,
       "source": "steam-web-api"
     },
@@ -24733,8 +24733,8 @@
       "username": "burntreynolds444",
       "steamProfile": "https://steamcommunity.com/profiles/76561198106145311",
       "appId": 1462040,
-      "playtimeMinutes": 46,
-      "playtimeHours": 0.77,
+      "playtimeMinutes": 62,
+      "playtimeHours": 1.03,
       "lastPlayedAt": null,
       "source": "steam-web-api"
     },
@@ -26335,8 +26335,8 @@
       "username": "burntreynolds444",
       "steamProfile": "https://steamcommunity.com/profiles/76561198106145311",
       "appId": 2909400,
-      "playtimeMinutes": 46,
-      "playtimeHours": 0.77,
+      "playtimeMinutes": 62,
+      "playtimeHours": 1.03,
       "lastPlayedAt": null,
       "source": "steam-web-api"
     },
@@ -26434,8 +26434,8 @@
       "username": "burntreynolds444",
       "steamProfile": "https://steamcommunity.com/profiles/76561198106145311",
       "appId": 3259780,
-      "playtimeMinutes": 46,
-      "playtimeHours": 0.77,
+      "playtimeMinutes": 62,
+      "playtimeHours": 1.03,
       "lastPlayedAt": null,
       "source": "steam-web-api"
     },
@@ -87337,8 +87337,8 @@
       "username": "Millsshogun",
       "steamProfile": "https://steamcommunity.com/profiles/76561198075996214",
       "appId": 473950,
-      "playtimeMinutes": 33,
-      "playtimeHours": 0.55,
+      "playtimeMinutes": 92,
+      "playtimeHours": 1.53,
       "lastPlayedAt": null,
       "source": "steam-web-api"
     },
@@ -88236,6 +88236,15 @@
     {
       "username": "Millsshogun",
       "steamProfile": "https://steamcommunity.com/profiles/76561198075996214",
+      "appId": 960990,
+      "playtimeMinutes": 0,
+      "playtimeHours": 0.0,
+      "lastPlayedAt": null,
+      "source": "steam-web-api"
+    },
+    {
+      "username": "Millsshogun",
+      "steamProfile": "https://steamcommunity.com/profiles/76561198075996214",
       "appId": 963000,
       "playtimeMinutes": 30,
       "playtimeHours": 0.5,
@@ -88903,8 +88912,8 @@
       "username": "Millsshogun",
       "steamProfile": "https://steamcommunity.com/profiles/76561198075996214",
       "appId": 1888160,
-      "playtimeMinutes": 2072,
-      "playtimeHours": 34.53,
+      "playtimeMinutes": 2078,
+      "playtimeHours": 34.63,
       "lastPlayedAt": null,
       "source": "steam-web-api"
     },
@@ -132228,12 +132237,12 @@
   ],
   "source": "steam-web-api",
   "stats": {
-    "durationSeconds": 6.69,
+    "durationSeconds": 9.93,
     "targetProfiles": 23,
     "refreshedProfiles": 23,
     "errorProfiles": 0,
     "missingApiProfiles": 0,
     "totalProfiles": 23,
-    "totalPlaytimeRows": 14668
+    "totalPlaytimeRows": 14669
   }
 }
