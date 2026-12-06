@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T07:08:22.970200+00:00",
+  "updatedAt": "2026-12-06T07:41:32.231061+00:00",
   "progress": [
     {
       "username": "BojanNS987",
@@ -3477,20 +3477,21 @@
       "appId": 3017860,
       "title": "DOOM: The Dark Ages",
       "progressUrl": "https://steamcommunity.com/profiles/76561198295302795/stats/3017860/achievements/",
-      "playtimeHours": 3.57,
+      "playtimeHours": 4.27,
       "visible": true,
-      "earnedAchievements": 6,
+      "earnedAchievements": 7,
       "totalAchievements": 38,
-      "achievementPercent": 16,
+      "achievementPercent": 18,
       "playtimeSource": "steam-web-api",
       "playtimeVisible": true,
       "gamesVisible": true,
       "error": null,
-      "achievementsPlaytimeHours": 3.57,
+      "achievementsPlaytimeHours": 4.27,
       "popThresholdMetAt": "2026-11-30T17:33:50.779819+00:00",
       "firstAchievementUnlockAt": "2026-11-16T17:58:39+00:00",
-      "lastAchievementUnlockAt": "2026-11-23T14:54:42+00:00",
-      "unlockBurstCount": 0
+      "lastAchievementUnlockAt": "2026-12-06T07:34:13+00:00",
+      "unlockBurstCount": 0,
+      "lastPlaytimeChangeAt": "2026-12-06T07:41:31.095960+00:00"
     },
     {
       "username": "BojanNS987",
@@ -78154,9 +78155,9 @@
   "activeOnly": true,
   "refreshedMonth": null,
   "refreshedScope": "all",
-  "libraryUpdatedAt": "2026-12-06T07:07:27.983913+00:00",
+  "libraryUpdatedAt": "2026-12-06T07:40:33.834458+00:00",
   "libraryStats": {
-    "durationSeconds": 3.87,
+    "durationSeconds": 6.69,
     "targetProfiles": 23,
     "refreshedProfiles": 23,
     "errorProfiles": 0,
@@ -78165,12 +78166,12 @@
     "totalPlaytimeRows": 14668
   },
   "stats": {
-    "durationSeconds": 58.87,
+    "durationSeconds": 65.1,
     "targetWins": 2431,
     "uniqueProgressTargets": 2426,
     "libraryPlaytimeHits": 2417,
-    "cachedReuses": 2374,
-    "achievementSuccesses": 5,
+    "cachedReuses": 2373,
+    "achievementSuccesses": 6,
     "achievementErrors": 47,
     "cachedFallbacks": 47,
     "unlockBackfills": 0,
