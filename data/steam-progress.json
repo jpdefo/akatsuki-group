@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T23:08:27.206875+00:00",
+  "updatedAt": "2026-12-06T01:49:14.111832+00:00",
   "progress": [
     {
       "username": "BojanNS987",
@@ -24357,7 +24357,7 @@
       "appId": 2680010,
       "title": "The First Berserker: Khazan",
       "progressUrl": "https://steamcommunity.com/profiles/76561198065466175/stats/2680010/achievements/",
-      "playtimeHours": 37.2,
+      "playtimeHours": 37.58,
       "visible": true,
       "earnedAchievements": 42,
       "totalAchievements": 57,
@@ -24366,13 +24366,13 @@
       "playtimeVisible": true,
       "gamesVisible": true,
       "error": null,
-      "achievementsPlaytimeHours": 37.2,
+      "achievementsPlaytimeHours": 37.58,
       "popThresholdMetAt": "2026-11-11T13:02:35.134518+00:00",
-      "lastPlayedAt": "2026-12-05T22:57:24+00:00",
+      "lastPlayedAt": "2026-12-06T00:42:10+00:00",
       "firstAchievementUnlockAt": "2026-11-09T20:20:14+00:00",
       "lastAchievementUnlockAt": "2026-12-05T22:56:12+00:00",
       "unlockBurstCount": 2,
-      "lastPlaytimeChangeAt": "2026-12-05T23:08:25.881866+00:00"
+      "lastPlaytimeChangeAt": "2026-12-06T01:49:13.305987+00:00"
     },
     {
       "username": "Koalala",
@@ -78154,9 +78154,9 @@
   "activeOnly": true,
   "refreshedMonth": null,
   "refreshedScope": "all",
-  "libraryUpdatedAt": "2026-12-05T23:07:23.971245+00:00",
+  "libraryUpdatedAt": "2026-12-06T01:48:14.403951+00:00",
   "libraryStats": {
-    "durationSeconds": 10.28,
+    "durationSeconds": 6.38,
     "targetProfiles": 23,
     "refreshedProfiles": 23,
     "errorProfiles": 0,
@@ -78165,7 +78165,7 @@
     "totalPlaytimeRows": 14668
   },
   "stats": {
-    "durationSeconds": 73.54,
+    "durationSeconds": 66.11,
     "targetWins": 2431,
     "uniqueProgressTargets": 2426,
     "libraryPlaytimeHits": 2417,
