@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T11:08:24.364962+00:00",
+  "updatedAt": "2026-12-06T13:47:08.789647+00:00",
   "progress": [
     {
       "username": "BojanNS987",
@@ -3194,7 +3194,7 @@
       "appId": 2668510,
       "title": "Red Dead Redemption",
       "progressUrl": "https://steamcommunity.com/profiles/76561198295302795/stats/2668510/achievements/",
-      "playtimeHours": 7.23,
+      "playtimeHours": 7.6,
       "visible": true,
       "earnedAchievements": 3,
       "totalAchievements": 51,
@@ -3203,10 +3203,11 @@
       "playtimeVisible": true,
       "gamesVisible": true,
       "error": null,
-      "achievementsPlaytimeHours": 7.23,
+      "achievementsPlaytimeHours": 7.6,
       "firstAchievementUnlockAt": "2026-08-30T09:49:14+00:00",
       "lastAchievementUnlockAt": "2026-08-31T15:52:42+00:00",
-      "unlockBurstCount": 0
+      "unlockBurstCount": 0,
+      "lastPlaytimeChangeAt": "2026-12-06T13:47:08.044750+00:00"
     },
     {
       "username": "BojanNS987",
@@ -3477,7 +3478,7 @@
       "appId": 3017860,
       "title": "DOOM: The Dark Ages",
       "progressUrl": "https://steamcommunity.com/profiles/76561198295302795/stats/3017860/achievements/",
-      "playtimeHours": 5.08,
+      "playtimeHours": 5.8,
       "visible": true,
       "earnedAchievements": 8,
       "totalAchievements": 38,
@@ -3486,12 +3487,12 @@
       "playtimeVisible": true,
       "gamesVisible": true,
       "error": null,
-      "achievementsPlaytimeHours": 5.08,
+      "achievementsPlaytimeHours": 5.8,
       "popThresholdMetAt": "2026-11-30T17:33:50.779819+00:00",
       "firstAchievementUnlockAt": "2026-11-16T17:58:39+00:00",
       "lastAchievementUnlockAt": "2026-12-06T09:37:27+00:00",
       "unlockBurstCount": 0,
-      "lastPlaytimeChangeAt": "2026-12-06T11:08:22.846787+00:00"
+      "lastPlaytimeChangeAt": "2026-12-06T13:47:07.969647+00:00"
     },
     {
       "username": "BojanNS987",
@@ -41512,7 +41513,7 @@
       "earnedAchievements": 0,
       "totalAchievements": 0,
       "achievementPercent": 0,
-      "playtimeHours": 191.53,
+      "playtimeHours": 192.5,
       "error": "HTTP Error 500: Internal Server Error",
       "playtimeSource": "steam-web-api",
       "playtimeVisible": true,
@@ -78156,9 +78157,9 @@
   "activeOnly": true,
   "refreshedMonth": null,
   "refreshedScope": "all",
-  "libraryUpdatedAt": "2026-12-06T11:07:23.463943+00:00",
+  "libraryUpdatedAt": "2026-12-06T13:46:13.789220+00:00",
   "libraryStats": {
-    "durationSeconds": 9.93,
+    "durationSeconds": 4.09,
     "targetProfiles": 23,
     "refreshedProfiles": 23,
     "errorProfiles": 0,
@@ -78167,12 +78168,12 @@
     "totalPlaytimeRows": 14669
   },
   "stats": {
-    "durationSeconds": 70.85,
+    "durationSeconds": 59.11,
     "targetWins": 2431,
     "uniqueProgressTargets": 2426,
     "libraryPlaytimeHits": 2417,
-    "cachedReuses": 2371,
-    "achievementSuccesses": 8,
+    "cachedReuses": 2372,
+    "achievementSuccesses": 7,
     "achievementErrors": 47,
     "cachedFallbacks": 47,
     "unlockBackfills": 0,
