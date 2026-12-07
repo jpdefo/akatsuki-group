@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T23:15:40.742104+00:00",
+  "updatedAt": "2026-12-07T21:55:32.534526+00:00",
   "apps": {
     "3288210": {
       "headerImageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3288210/2e13226847bb546625411aed75e74471f6705b18/header.jpg?t=1777969480",
@@ -5447,6 +5447,15 @@
       "capsuleImageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1551980/c8642c8c08272cb8646e851aa464a2e627438d19/capsule_231x87.jpg?t=1796037896",
       "capsuleSmallUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1551980/c8642c8c08272cb8646e851aa464a2e627438d19/capsule_184x69.jpg?t=1796037896",
       "releaseDate": "2026-10-08",
+      "comingSoon": false
+    },
+    "3115160": {
+      "appId": 3115160,
+      "name": "Warhammer 40,000: Boltgun 2",
+      "headerImageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3115160/c99bc374ca10d0335fe5e8f37942aea35419e4d4/header.jpg?t=1794851099",
+      "capsuleImageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3115160/a41870d91ff8f8e27b95c9f8aec1b2bfc357f1e3/capsule_231x87.jpg?t=1794851099",
+      "capsuleSmallUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3115160/a41870d91ff8f8e27b95c9f8aec1b2bfc357f1e3/capsule_184x69.jpg?t=1794851099",
+      "releaseDate": "2026-10-14",
       "comingSoon": false
     }
   }

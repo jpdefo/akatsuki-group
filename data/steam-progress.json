@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T19:08:26.255871+00:00",
+  "updatedAt": "2026-12-07T21:56:50.259359+00:00",
   "progress": [
     {
       "username": "BojanNS987",
@@ -49688,6 +49688,26 @@
       "firstAchievementUnlockAt": "2026-09-03T14:31:31+00:00",
       "lastAchievementUnlockAt": "2026-09-14T13:52:35+00:00",
       "unlockBurstCount": 2
+    },
+    {
+      "username": "zettaivanugen",
+      "steamProfile": "https://steamcommunity.com/profiles/76561197975039366",
+      "appId": 4231820,
+      "title": "Castlevania: Belmont's Curse",
+      "progressUrl": "https://steamcommunity.com/profiles/76561197975039366/stats/4231820/achievements/",
+      "playtimeHours": 0.0,
+      "visible": true,
+      "earnedAchievements": 0,
+      "totalAchievements": 29,
+      "achievementPercent": 0,
+      "playtimeSource": "steam-web-api",
+      "playtimeVisible": true,
+      "gamesVisible": true,
+      "error": null,
+      "firstAchievementUnlockAt": null,
+      "lastAchievementUnlockAt": null,
+      "unlockBurstCount": 0,
+      "achievementsPlaytimeHours": 0.0
     }
   ],
   "hltb": [
@@ -78158,27 +78178,27 @@
   "activeOnly": true,
   "refreshedMonth": null,
   "refreshedScope": "all",
-  "libraryUpdatedAt": "2026-12-07T19:07:25.116489+00:00",
+  "libraryUpdatedAt": "2026-12-07T21:55:43.186940+00:00",
   "libraryStats": {
-    "durationSeconds": 8.94,
+    "durationSeconds": 10.25,
     "targetProfiles": 23,
     "refreshedProfiles": 23,
     "errorProfiles": 0,
     "missingApiProfiles": 0,
     "totalProfiles": 23,
-    "totalPlaytimeRows": 14669
+    "totalPlaytimeRows": 14670
   },
   "stats": {
-    "durationSeconds": 70.1,
-    "targetWins": 2431,
-    "uniqueProgressTargets": 2426,
-    "libraryPlaytimeHits": 2417,
-    "cachedReuses": 2371,
-    "achievementSuccesses": 8,
+    "durationSeconds": 77.34,
+    "targetWins": 2432,
+    "uniqueProgressTargets": 2427,
+    "libraryPlaytimeHits": 2418,
+    "cachedReuses": 2374,
+    "achievementSuccesses": 6,
     "achievementErrors": 47,
     "cachedFallbacks": 47,
     "unlockBackfills": 0,
-    "activityEventsRecorded": 3,
+    "activityEventsRecorded": 0,
     "hltbTitlesRequested": 1308,
     "hltbResultsAvailable": 4066
   }
