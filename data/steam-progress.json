@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T03:08:45.675784+00:00",
+  "updatedAt": "2026-12-07T07:08:24.202367+00:00",
   "progress": [
     {
       "username": "BojanNS987",
@@ -3478,21 +3478,21 @@
       "appId": 3017860,
       "title": "DOOM: The Dark Ages",
       "progressUrl": "https://steamcommunity.com/profiles/76561198295302795/stats/3017860/achievements/",
-      "playtimeHours": 7.23,
+      "playtimeHours": 7.42,
       "visible": true,
-      "earnedAchievements": 8,
+      "earnedAchievements": 9,
       "totalAchievements": 38,
-      "achievementPercent": 21,
+      "achievementPercent": 24,
       "playtimeSource": "steam-web-api",
       "playtimeVisible": true,
       "gamesVisible": true,
       "error": null,
-      "achievementsPlaytimeHours": 7.23,
+      "achievementsPlaytimeHours": 7.42,
       "popThresholdMetAt": "2026-11-30T17:33:50.779819+00:00",
       "firstAchievementUnlockAt": "2026-11-16T17:58:39+00:00",
-      "lastAchievementUnlockAt": "2026-12-06T09:37:27+00:00",
+      "lastAchievementUnlockAt": "2026-12-07T06:39:44+00:00",
       "unlockBurstCount": 0,
-      "lastPlaytimeChangeAt": "2026-12-06T19:08:28.074631+00:00"
+      "lastPlaytimeChangeAt": "2026-12-07T07:08:22.782722+00:00"
     },
     {
       "username": "BojanNS987",
@@ -24359,22 +24359,22 @@
       "appId": 2680010,
       "title": "The First Berserker: Khazan",
       "progressUrl": "https://steamcommunity.com/profiles/76561198065466175/stats/2680010/achievements/",
-      "playtimeHours": 43.58,
+      "playtimeHours": 44.35,
       "visible": true,
-      "earnedAchievements": 52,
+      "earnedAchievements": 57,
       "totalAchievements": 57,
-      "achievementPercent": 91,
+      "achievementPercent": 100,
       "playtimeSource": "steam-web-api",
       "playtimeVisible": true,
       "gamesVisible": true,
       "error": null,
-      "achievementsPlaytimeHours": 43.58,
+      "achievementsPlaytimeHours": 44.35,
       "popThresholdMetAt": "2026-11-11T13:02:35.134518+00:00",
-      "lastPlayedAt": "2026-12-07T02:49:14+00:00",
+      "lastPlayedAt": "2026-12-07T03:34:45+00:00",
       "firstAchievementUnlockAt": "2026-11-09T20:20:14+00:00",
-      "lastAchievementUnlockAt": "2026-12-07T01:15:11+00:00",
-      "unlockBurstCount": 2,
-      "lastPlaytimeChangeAt": "2026-12-07T03:08:44.613806+00:00"
+      "lastAchievementUnlockAt": "2026-12-07T03:27:02+00:00",
+      "unlockBurstCount": 3,
+      "lastPlaytimeChangeAt": "2026-12-07T07:08:23.009968+00:00"
     },
     {
       "username": "Koalala",
@@ -78158,9 +78158,9 @@
   "activeOnly": true,
   "refreshedMonth": null,
   "refreshedScope": "all",
-  "libraryUpdatedAt": "2026-12-07T03:07:24.763125+00:00",
+  "libraryUpdatedAt": "2026-12-07T07:07:24.231785+00:00",
   "libraryStats": {
-    "durationSeconds": 5.7,
+    "durationSeconds": 9.73,
     "targetProfiles": 23,
     "refreshedProfiles": 23,
     "errorProfiles": 0,
@@ -78169,16 +78169,16 @@
     "totalPlaytimeRows": 14669
   },
   "stats": {
-    "durationSeconds": 86.64,
+    "durationSeconds": 69.74,
     "targetWins": 2431,
     "uniqueProgressTargets": 2426,
     "libraryPlaytimeHits": 2417,
-    "cachedReuses": 2374,
-    "achievementSuccesses": 5,
+    "cachedReuses": 2373,
+    "achievementSuccesses": 6,
     "achievementErrors": 47,
     "cachedFallbacks": 47,
     "unlockBackfills": 0,
-    "activityEventsRecorded": 1,
+    "activityEventsRecorded": 2,
     "hltbTitlesRequested": 1308,
     "hltbResultsAvailable": 4066
   }
