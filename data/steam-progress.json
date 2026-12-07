@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T08:23:09.523277+00:00",
+  "updatedAt": "2026-12-07T11:08:31.134669+00:00",
   "progress": [
     {
       "username": "BojanNS987",
@@ -3478,21 +3478,21 @@
       "appId": 3017860,
       "title": "DOOM: The Dark Ages",
       "progressUrl": "https://steamcommunity.com/profiles/76561198295302795/stats/3017860/achievements/",
-      "playtimeHours": 7.42,
+      "playtimeHours": 7.83,
       "visible": true,
-      "earnedAchievements": 9,
+      "earnedAchievements": 10,
       "totalAchievements": 38,
-      "achievementPercent": 24,
+      "achievementPercent": 26,
       "playtimeSource": "steam-web-api",
       "playtimeVisible": true,
       "gamesVisible": true,
       "error": null,
-      "achievementsPlaytimeHours": 7.42,
+      "achievementsPlaytimeHours": 7.83,
       "popThresholdMetAt": "2026-11-30T17:33:50.779819+00:00",
       "firstAchievementUnlockAt": "2026-11-16T17:58:39+00:00",
-      "lastAchievementUnlockAt": "2026-12-07T06:39:44+00:00",
+      "lastAchievementUnlockAt": "2026-12-07T11:01:23+00:00",
       "unlockBurstCount": 0,
-      "lastPlaytimeChangeAt": "2026-12-07T07:08:22.782722+00:00"
+      "lastPlaytimeChangeAt": "2026-12-07T11:08:30.159683+00:00"
     },
     {
       "username": "BojanNS987",
@@ -78158,9 +78158,9 @@
   "activeOnly": true,
   "refreshedMonth": null,
   "refreshedScope": "all",
-  "libraryUpdatedAt": "2026-12-07T08:22:09.297196+00:00",
+  "libraryUpdatedAt": "2026-12-07T11:07:34.143314+00:00",
   "libraryStats": {
-    "durationSeconds": 7.62,
+    "durationSeconds": 6.93,
     "targetProfiles": 23,
     "refreshedProfiles": 23,
     "errorProfiles": 0,
@@ -78169,16 +78169,16 @@
     "totalPlaytimeRows": 14669
   },
   "stats": {
-    "durationSeconds": 67.87,
+    "durationSeconds": 63.94,
     "targetWins": 2431,
     "uniqueProgressTargets": 2426,
     "libraryPlaytimeHits": 2417,
-    "cachedReuses": 2374,
-    "achievementSuccesses": 5,
+    "cachedReuses": 2373,
+    "achievementSuccesses": 6,
     "achievementErrors": 47,
     "cachedFallbacks": 47,
     "unlockBackfills": 0,
-    "activityEventsRecorded": 0,
+    "activityEventsRecorded": 1,
     "hltbTitlesRequested": 1308,
     "hltbResultsAvailable": 4066
   }
