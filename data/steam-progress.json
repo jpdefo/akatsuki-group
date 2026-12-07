@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T11:08:31.134669+00:00",
+  "updatedAt": "2026-12-07T15:08:33.120480+00:00",
   "progress": [
     {
       "username": "BojanNS987",
@@ -3478,21 +3478,21 @@
       "appId": 3017860,
       "title": "DOOM: The Dark Ages",
       "progressUrl": "https://steamcommunity.com/profiles/76561198295302795/stats/3017860/achievements/",
-      "playtimeHours": 7.83,
+      "playtimeHours": 8.13,
       "visible": true,
-      "earnedAchievements": 10,
+      "earnedAchievements": 11,
       "totalAchievements": 38,
-      "achievementPercent": 26,
+      "achievementPercent": 29,
       "playtimeSource": "steam-web-api",
       "playtimeVisible": true,
       "gamesVisible": true,
       "error": null,
-      "achievementsPlaytimeHours": 7.83,
+      "achievementsPlaytimeHours": 8.13,
       "popThresholdMetAt": "2026-11-30T17:33:50.779819+00:00",
       "firstAchievementUnlockAt": "2026-11-16T17:58:39+00:00",
-      "lastAchievementUnlockAt": "2026-12-07T11:01:23+00:00",
+      "lastAchievementUnlockAt": "2026-12-07T11:49:48+00:00",
       "unlockBurstCount": 0,
-      "lastPlaytimeChangeAt": "2026-12-07T11:08:30.159683+00:00"
+      "lastPlaytimeChangeAt": "2026-12-07T15:08:31.551702+00:00"
     },
     {
       "username": "BojanNS987",
@@ -41513,7 +41513,7 @@
       "earnedAchievements": 0,
       "totalAchievements": 0,
       "achievementPercent": 0,
-      "playtimeHours": 193.63,
+      "playtimeHours": 193.85,
       "error": "HTTP Error 500: Internal Server Error",
       "playtimeSource": "steam-web-api",
       "playtimeVisible": true,
@@ -78158,9 +78158,9 @@
   "activeOnly": true,
   "refreshedMonth": null,
   "refreshedScope": "all",
-  "libraryUpdatedAt": "2026-12-07T11:07:34.143314+00:00",
+  "libraryUpdatedAt": "2026-12-07T15:07:27.607398+00:00",
   "libraryStats": {
-    "durationSeconds": 6.93,
+    "durationSeconds": 11.61,
     "targetProfiles": 23,
     "refreshedProfiles": 23,
     "errorProfiles": 0,
@@ -78169,7 +78169,7 @@
     "totalPlaytimeRows": 14669
   },
   "stats": {
-    "durationSeconds": 63.94,
+    "durationSeconds": 77.14,
     "targetWins": 2431,
     "uniqueProgressTargets": 2426,
     "libraryPlaytimeHits": 2417,
@@ -78178,7 +78178,7 @@
     "achievementErrors": 47,
     "cachedFallbacks": 47,
     "unlockBackfills": 0,
-    "activityEventsRecorded": 1,
+    "activityEventsRecorded": 2,
     "hltbTitlesRequested": 1308,
     "hltbResultsAvailable": 4066
   }
