@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T07:08:31.054413+00:00",
+  "updatedAt": "2026-12-08T10:59:43.716408+00:00",
   "progress": [
     {
       "username": "BojanNS987",
@@ -7599,7 +7599,7 @@
       "appId": 1771300,
       "title": "Kingdom Come: Deliverance II",
       "progressUrl": "https://steamcommunity.com/profiles/76561198106145311/stats/1771300/achievements/",
-      "playtimeHours": 53.98,
+      "playtimeHours": 54.98,
       "visible": true,
       "earnedAchievements": 7,
       "totalAchievements": 83,
@@ -7608,11 +7608,11 @@
       "playtimeVisible": true,
       "gamesVisible": true,
       "error": null,
-      "achievementsPlaytimeHours": 53.98,
+      "achievementsPlaytimeHours": 54.98,
       "firstAchievementUnlockAt": "2026-11-23T16:37:21+00:00",
       "lastAchievementUnlockAt": "2026-11-29T15:40:06+00:00",
       "unlockBurstCount": 0,
-      "lastPlaytimeChangeAt": "2026-12-05T22:44:33.239323+00:00"
+      "lastPlaytimeChangeAt": "2026-12-08T10:59:42.771736+00:00"
     },
     {
       "username": "burntreynolds444",
@@ -78178,9 +78178,9 @@
   "activeOnly": true,
   "refreshedMonth": null,
   "refreshedScope": "all",
-  "libraryUpdatedAt": "2026-12-08T07:07:35.727075+00:00",
+  "libraryUpdatedAt": "2026-12-08T10:58:45.950026+00:00",
   "libraryStats": {
-    "durationSeconds": 5.06,
+    "durationSeconds": 7.79,
     "targetProfiles": 23,
     "refreshedProfiles": 23,
     "errorProfiles": 0,
@@ -78189,16 +78189,16 @@
     "totalPlaytimeRows": 14671
   },
   "stats": {
-    "durationSeconds": 60.4,
+    "durationSeconds": 65.59,
     "targetWins": 2432,
     "uniqueProgressTargets": 2427,
     "libraryPlaytimeHits": 2418,
-    "cachedReuses": 2376,
-    "achievementSuccesses": 4,
+    "cachedReuses": 2375,
+    "achievementSuccesses": 5,
     "achievementErrors": 47,
     "cachedFallbacks": 47,
     "unlockBackfills": 0,
-    "activityEventsRecorded": 0,
+    "activityEventsRecorded": 1,
     "hltbTitlesRequested": 1308,
     "hltbResultsAvailable": 4066
   }
