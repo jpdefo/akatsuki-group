@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T23:10:07.207073+00:00",
+  "updatedAt": "2026-12-08T23:43:07.748549+00:00",
   "apiEnabled": true,
   "refreshedScope": "all",
   "refreshedMonth": null,
@@ -20,7 +20,7 @@
       "gamesVisible": true,
       "playtimeVisible": true,
       "gameCount": 10548,
-      "error": "The read operation timed out"
+      "error": null
     },
     {
       "username": "burntreynolds444",
@@ -89029,8 +89029,8 @@
       "username": "Millsshogun",
       "steamProfile": "https://steamcommunity.com/profiles/76561198075996214",
       "appId": 2218750,
-      "playtimeMinutes": 5463,
-      "playtimeHours": 91.05,
+      "playtimeMinutes": 5502,
+      "playtimeHours": 91.7,
       "lastPlayedAt": null,
       "source": "steam-web-api"
     },
@@ -132264,10 +132264,10 @@
   ],
   "source": "steam-web-api",
   "stats": {
-    "durationSeconds": 167.94,
+    "durationSeconds": 12.33,
     "targetProfiles": 23,
-    "refreshedProfiles": 22,
-    "errorProfiles": 1,
+    "refreshedProfiles": 23,
+    "errorProfiles": 0,
     "missingApiProfiles": 0,
     "totalProfiles": 23,
     "totalPlaytimeRows": 14672
