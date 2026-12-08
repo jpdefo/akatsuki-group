@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T19:08:28.605484+00:00",
+  "updatedAt": "2026-12-08T20:30:33.546930+00:00",
   "progress": [
     {
       "username": "BojanNS987",
@@ -28231,19 +28231,19 @@
       "appId": 2277560,
       "title": "WUCHANG: Fallen Feathers",
       "progressUrl": "https://steamcommunity.com/profiles/76561198010348380/stats/2277560/achievements/",
-      "playtimeHours": 3.9,
+      "playtimeHours": 5.4,
       "visible": true,
-      "earnedAchievements": 4,
+      "earnedAchievements": 5,
       "totalAchievements": 40,
-      "achievementPercent": 10,
+      "achievementPercent": 12,
       "playtimeSource": "steam-web-api",
       "playtimeVisible": true,
       "gamesVisible": true,
       "error": null,
-      "achievementsPlaytimeHours": 3.9,
-      "lastPlaytimeChangeAt": "2026-12-08T19:08:27.319428+00:00",
+      "achievementsPlaytimeHours": 5.4,
+      "lastPlaytimeChangeAt": "2026-12-08T20:30:32.409491+00:00",
       "firstAchievementUnlockAt": "2026-12-08T13:04:49+00:00",
-      "lastAchievementUnlockAt": "2026-12-08T15:40:03+00:00",
+      "lastAchievementUnlockAt": "2026-12-08T19:21:54+00:00",
       "unlockBurstCount": 0
     },
     {
@@ -78186,9 +78186,9 @@
   "activeOnly": true,
   "refreshedMonth": null,
   "refreshedScope": "all",
-  "libraryUpdatedAt": "2026-12-08T19:07:23.504599+00:00",
+  "libraryUpdatedAt": "2026-12-08T20:29:26.696165+00:00",
   "libraryStats": {
-    "durationSeconds": 9.16,
+    "durationSeconds": 11.09,
     "targetProfiles": 23,
     "refreshedProfiles": 23,
     "errorProfiles": 0,
@@ -78197,16 +78197,16 @@
     "totalPlaytimeRows": 14672
   },
   "stats": {
-    "durationSeconds": 74.27,
+    "durationSeconds": 77.97,
     "targetWins": 2432,
     "uniqueProgressTargets": 2427,
     "libraryPlaytimeHits": 2418,
-    "cachedReuses": 2372,
-    "achievementSuccesses": 8,
+    "cachedReuses": 2375,
+    "achievementSuccesses": 5,
     "achievementErrors": 47,
     "cachedFallbacks": 47,
     "unlockBackfills": 0,
-    "activityEventsRecorded": 4,
+    "activityEventsRecorded": 1,
     "hltbTitlesRequested": 1308,
     "hltbResultsAvailable": 4066
   }
