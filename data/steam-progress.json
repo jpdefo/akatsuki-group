@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T11:08:16.268160+00:00",
+  "updatedAt": "2026-12-08T15:08:31.321606+00:00",
   "progress": [
     {
       "username": "BojanNS987",
@@ -7599,7 +7599,7 @@
       "appId": 1771300,
       "title": "Kingdom Come: Deliverance II",
       "progressUrl": "https://steamcommunity.com/profiles/76561198106145311/stats/1771300/achievements/",
-      "playtimeHours": 54.98,
+      "playtimeHours": 57.7,
       "visible": true,
       "earnedAchievements": 7,
       "totalAchievements": 83,
@@ -7608,11 +7608,11 @@
       "playtimeVisible": true,
       "gamesVisible": true,
       "error": null,
-      "achievementsPlaytimeHours": 54.98,
+      "achievementsPlaytimeHours": 57.7,
       "firstAchievementUnlockAt": "2026-11-23T16:37:21+00:00",
       "lastAchievementUnlockAt": "2026-11-29T15:40:06+00:00",
       "unlockBurstCount": 0,
-      "lastPlaytimeChangeAt": "2026-12-08T10:59:42.771736+00:00"
+      "lastPlaytimeChangeAt": "2026-12-08T15:08:30.419104+00:00"
     },
     {
       "username": "burntreynolds444",
@@ -28227,16 +28227,20 @@
       "appId": 2277560,
       "title": "WUCHANG: Fallen Feathers",
       "progressUrl": "https://steamcommunity.com/profiles/76561198010348380/stats/2277560/achievements/",
-      "playtimeHours": 0.0,
+      "playtimeHours": 2.0,
       "visible": true,
-      "earnedAchievements": 0,
+      "earnedAchievements": 3,
       "totalAchievements": 40,
-      "achievementPercent": 0,
+      "achievementPercent": 8,
       "playtimeSource": "steam-web-api",
       "playtimeVisible": true,
       "gamesVisible": true,
       "error": null,
-      "achievementsPlaytimeHours": 0.0
+      "achievementsPlaytimeHours": 2.0,
+      "lastPlaytimeChangeAt": "2026-12-08T15:08:30.790970+00:00",
+      "firstAchievementUnlockAt": "2026-12-08T13:04:49+00:00",
+      "lastAchievementUnlockAt": "2026-12-08T14:30:58+00:00",
+      "unlockBurstCount": 0
     },
     {
       "username": "Krlesnik",
@@ -78178,9 +78182,9 @@
   "activeOnly": true,
   "refreshedMonth": null,
   "refreshedScope": "all",
-  "libraryUpdatedAt": "2026-12-08T11:07:19.561067+00:00",
+  "libraryUpdatedAt": "2026-12-08T15:07:35.410730+00:00",
   "libraryStats": {
-    "durationSeconds": 3.88,
+    "durationSeconds": 5.07,
     "targetProfiles": 23,
     "refreshedProfiles": 23,
     "errorProfiles": 0,
@@ -78189,16 +78193,16 @@
     "totalPlaytimeRows": 14671
   },
   "stats": {
-    "durationSeconds": 60.61,
+    "durationSeconds": 61.01,
     "targetWins": 2432,
     "uniqueProgressTargets": 2427,
     "libraryPlaytimeHits": 2418,
-    "cachedReuses": 2376,
-    "achievementSuccesses": 4,
+    "cachedReuses": 2374,
+    "achievementSuccesses": 6,
     "achievementErrors": 47,
     "cachedFallbacks": 47,
     "unlockBackfills": 0,
-    "activityEventsRecorded": 0,
+    "activityEventsRecorded": 2,
     "hltbTitlesRequested": 1308,
     "hltbResultsAvailable": 4066
   }
