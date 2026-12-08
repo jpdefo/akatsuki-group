@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T15:45:09.793423+00:00",
+  "updatedAt": "2026-12-08T19:08:28.605484+00:00",
   "progress": [
     {
       "username": "BojanNS987",
@@ -3478,7 +3478,7 @@
       "appId": 3017860,
       "title": "DOOM: The Dark Ages",
       "progressUrl": "https://steamcommunity.com/profiles/76561198295302795/stats/3017860/achievements/",
-      "playtimeHours": 8.38,
+      "playtimeHours": 8.73,
       "visible": true,
       "earnedAchievements": 12,
       "totalAchievements": 38,
@@ -3487,12 +3487,12 @@
       "playtimeVisible": true,
       "gamesVisible": true,
       "error": null,
-      "achievementsPlaytimeHours": 8.38,
+      "achievementsPlaytimeHours": 8.73,
       "popThresholdMetAt": "2026-11-30T17:33:50.779819+00:00",
       "firstAchievementUnlockAt": "2026-11-16T17:58:39+00:00",
       "lastAchievementUnlockAt": "2026-12-07T17:51:35+00:00",
       "unlockBurstCount": 0,
-      "lastPlaytimeChangeAt": "2026-12-07T19:08:24.978141+00:00"
+      "lastPlaytimeChangeAt": "2026-12-08T19:08:26.490196+00:00"
     },
     {
       "username": "BojanNS987",
@@ -20467,16 +20467,20 @@
       "appId": 4358690,
       "title": "Graveyard Keeper 2",
       "progressUrl": "https://steamcommunity.com/profiles/76561197971221929/stats/4358690/achievements/",
-      "playtimeHours": 0.0,
+      "playtimeHours": 0.47,
       "visible": true,
-      "earnedAchievements": 0,
+      "earnedAchievements": 1,
       "totalAchievements": 38,
-      "achievementPercent": 0,
+      "achievementPercent": 3,
       "playtimeSource": "steam-web-api",
       "playtimeVisible": true,
       "gamesVisible": true,
       "error": null,
-      "achievementsPlaytimeHours": 0.0
+      "achievementsPlaytimeHours": 0.47,
+      "lastPlaytimeChangeAt": "2026-12-08T19:08:27.545473+00:00",
+      "firstAchievementUnlockAt": "2026-12-08T15:50:42+00:00",
+      "lastAchievementUnlockAt": "2026-12-08T15:50:42+00:00",
+      "unlockBurstCount": 0
     },
     {
       "username": "kasztoix",
@@ -28227,7 +28231,7 @@
       "appId": 2277560,
       "title": "WUCHANG: Fallen Feathers",
       "progressUrl": "https://steamcommunity.com/profiles/76561198010348380/stats/2277560/achievements/",
-      "playtimeHours": 2.5,
+      "playtimeHours": 3.9,
       "visible": true,
       "earnedAchievements": 4,
       "totalAchievements": 40,
@@ -28236,8 +28240,8 @@
       "playtimeVisible": true,
       "gamesVisible": true,
       "error": null,
-      "achievementsPlaytimeHours": 2.5,
-      "lastPlaytimeChangeAt": "2026-12-08T15:45:09.289356+00:00",
+      "achievementsPlaytimeHours": 3.9,
+      "lastPlaytimeChangeAt": "2026-12-08T19:08:27.319428+00:00",
       "firstAchievementUnlockAt": "2026-12-08T13:04:49+00:00",
       "lastAchievementUnlockAt": "2026-12-08T15:40:03+00:00",
       "unlockBurstCount": 0
@@ -31728,7 +31732,7 @@
       "appId": 3280350,
       "title": "DEATH STRANDING 2: ON THE BEACH",
       "progressUrl": "https://steamcommunity.com/profiles/76561198092676316/stats/3280350/achievements/",
-      "playtimeHours": 52.35,
+      "playtimeHours": 54.07,
       "visible": true,
       "earnedAchievements": 27,
       "totalAchievements": 55,
@@ -31737,12 +31741,12 @@
       "playtimeVisible": true,
       "gamesVisible": true,
       "error": null,
-      "achievementsPlaytimeHours": 52.35,
+      "achievementsPlaytimeHours": 54.07,
       "popThresholdMetAt": "2026-11-13T13:30:51.155849+00:00",
       "firstAchievementUnlockAt": "2026-11-11T09:45:53+00:00",
       "lastAchievementUnlockAt": "2026-12-04T15:26:43+00:00",
       "unlockBurstCount": 2,
-      "lastPlaytimeChangeAt": "2026-12-04T19:08:28.497005+00:00"
+      "lastPlaytimeChangeAt": "2026-12-08T19:08:26.673143+00:00"
     },
     {
       "username": "leniu",
@@ -78182,27 +78186,27 @@
   "activeOnly": true,
   "refreshedMonth": null,
   "refreshedScope": "all",
-  "libraryUpdatedAt": "2026-12-08T15:44:13.375019+00:00",
+  "libraryUpdatedAt": "2026-12-08T19:07:23.504599+00:00",
   "libraryStats": {
-    "durationSeconds": 4.32,
+    "durationSeconds": 9.16,
     "targetProfiles": 23,
     "refreshedProfiles": 23,
     "errorProfiles": 0,
     "missingApiProfiles": 0,
     "totalProfiles": 23,
-    "totalPlaytimeRows": 14671
+    "totalPlaytimeRows": 14672
   },
   "stats": {
-    "durationSeconds": 60.76,
+    "durationSeconds": 74.27,
     "targetWins": 2432,
     "uniqueProgressTargets": 2427,
     "libraryPlaytimeHits": 2418,
-    "cachedReuses": 2375,
-    "achievementSuccesses": 5,
+    "cachedReuses": 2372,
+    "achievementSuccesses": 8,
     "achievementErrors": 47,
     "cachedFallbacks": 47,
     "unlockBackfills": 0,
-    "activityEventsRecorded": 1,
+    "activityEventsRecorded": 4,
     "hltbTitlesRequested": 1308,
     "hltbResultsAvailable": 4066
   }
