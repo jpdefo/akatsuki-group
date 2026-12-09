@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T23:43:07.748549+00:00",
+  "updatedAt": "2026-12-09T01:54:12.798551+00:00",
   "apiEnabled": true,
   "refreshedScope": "all",
   "refreshedMonth": null,
@@ -89029,8 +89029,8 @@
       "username": "Millsshogun",
       "steamProfile": "https://steamcommunity.com/profiles/76561198075996214",
       "appId": 2218750,
-      "playtimeMinutes": 5502,
-      "playtimeHours": 91.7,
+      "playtimeMinutes": 5511,
+      "playtimeHours": 91.85,
       "lastPlayedAt": null,
       "source": "steam-web-api"
     },
@@ -132264,7 +132264,7 @@
   ],
   "source": "steam-web-api",
   "stats": {
-    "durationSeconds": 12.33,
+    "durationSeconds": 9.44,
     "targetProfiles": 23,
     "refreshedProfiles": 23,
     "errorProfiles": 0,
