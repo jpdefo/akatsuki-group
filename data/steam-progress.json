@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T14:33:37.406153+00:00",
+  "updatedAt": "2026-12-10T15:08:36.985229+00:00",
   "progress": [
     {
       "username": "BojanNS987",
@@ -7459,7 +7459,7 @@
       "appId": 1663850,
       "title": "REPLACED",
       "progressUrl": "https://steamcommunity.com/profiles/76561198106145311/stats/1663850/achievements/",
-      "playtimeHours": 0.0,
+      "playtimeHours": 0.18,
       "visible": true,
       "earnedAchievements": 0,
       "totalAchievements": 34,
@@ -7471,7 +7471,8 @@
       "firstAchievementUnlockAt": null,
       "lastAchievementUnlockAt": null,
       "unlockBurstCount": 0,
-      "achievementsPlaytimeHours": 0.0
+      "achievementsPlaytimeHours": 0.18,
+      "lastPlaytimeChangeAt": "2026-12-10T15:08:36.568818+00:00"
     },
     {
       "username": "burntreynolds444",
@@ -78194,9 +78195,9 @@
   "activeOnly": true,
   "refreshedMonth": null,
   "refreshedScope": "all",
-  "libraryUpdatedAt": "2026-12-10T14:32:33.002669+00:00",
+  "libraryUpdatedAt": "2026-12-10T15:07:38.428357+00:00",
   "libraryStats": {
-    "durationSeconds": 9.89,
+    "durationSeconds": 7.72,
     "targetProfiles": 23,
     "refreshedProfiles": 23,
     "errorProfiles": 0,
@@ -78205,12 +78206,12 @@
     "totalPlaytimeRows": 14674
   },
   "stats": {
-    "durationSeconds": 74.31,
+    "durationSeconds": 66.3,
     "targetWins": 2432,
     "uniqueProgressTargets": 2427,
     "libraryPlaytimeHits": 2418,
-    "cachedReuses": 2376,
-    "achievementSuccesses": 4,
+    "cachedReuses": 2375,
+    "achievementSuccesses": 5,
     "achievementErrors": 47,
     "cachedFallbacks": 47,
     "unlockBackfills": 0,
