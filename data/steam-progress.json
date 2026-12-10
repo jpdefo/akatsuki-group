@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T08:56:59.357472+00:00",
+  "updatedAt": "2026-12-10T11:08:21.791238+00:00",
   "progress": [
     {
       "username": "BojanNS987",
@@ -28231,7 +28231,7 @@
       "appId": 2277560,
       "title": "WUCHANG: Fallen Feathers",
       "progressUrl": "https://steamcommunity.com/profiles/76561198010348380/stats/2277560/achievements/",
-      "playtimeHours": 10.67,
+      "playtimeHours": 12.42,
       "visible": true,
       "earnedAchievements": 8,
       "totalAchievements": 40,
@@ -28240,8 +28240,8 @@
       "playtimeVisible": true,
       "gamesVisible": true,
       "error": null,
-      "achievementsPlaytimeHours": 10.67,
-      "lastPlaytimeChangeAt": "2026-12-09T23:08:26.071584+00:00",
+      "achievementsPlaytimeHours": 12.42,
+      "lastPlaytimeChangeAt": "2026-12-10T11:08:21.101789+00:00",
       "firstAchievementUnlockAt": "2026-12-08T13:04:49+00:00",
       "lastAchievementUnlockAt": "2026-12-09T19:33:26+00:00",
       "unlockBurstCount": 0,
@@ -78187,9 +78187,9 @@
   "activeOnly": true,
   "refreshedMonth": null,
   "refreshedScope": "all",
-  "libraryUpdatedAt": "2026-12-10T08:56:00.207774+00:00",
+  "libraryUpdatedAt": "2026-12-10T11:07:23.974546+00:00",
   "libraryStats": {
-    "durationSeconds": 7.84,
+    "durationSeconds": 5.82,
     "targetProfiles": 23,
     "refreshedProfiles": 23,
     "errorProfiles": 0,
@@ -78198,16 +78198,16 @@
     "totalPlaytimeRows": 14673
   },
   "stats": {
-    "durationSeconds": 67.02,
+    "durationSeconds": 63.66,
     "targetWins": 2432,
     "uniqueProgressTargets": 2427,
     "libraryPlaytimeHits": 2418,
-    "cachedReuses": 2376,
-    "achievementSuccesses": 4,
+    "cachedReuses": 2375,
+    "achievementSuccesses": 5,
     "achievementErrors": 47,
     "cachedFallbacks": 47,
     "unlockBackfills": 0,
-    "activityEventsRecorded": 0,
+    "activityEventsRecorded": 1,
     "hltbTitlesRequested": 1308,
     "hltbResultsAvailable": 4066
   }
