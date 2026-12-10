@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T19:57:27.764386+00:00",
+  "updatedAt": "2026-12-10T23:08:33.017515+00:00",
   "progress": [
     {
       "username": "BojanNS987",
@@ -7600,7 +7600,7 @@
       "appId": 1771300,
       "title": "Kingdom Come: Deliverance II",
       "progressUrl": "https://steamcommunity.com/profiles/76561198106145311/stats/1771300/achievements/",
-      "playtimeHours": 58.68,
+      "playtimeHours": 60.0,
       "visible": true,
       "earnedAchievements": 7,
       "totalAchievements": 83,
@@ -7609,11 +7609,11 @@
       "playtimeVisible": true,
       "gamesVisible": true,
       "error": null,
-      "achievementsPlaytimeHours": 58.68,
+      "achievementsPlaytimeHours": 60.0,
       "firstAchievementUnlockAt": "2026-11-23T16:37:21+00:00",
       "lastAchievementUnlockAt": "2026-11-29T15:40:06+00:00",
       "unlockBurstCount": 0,
-      "lastPlaytimeChangeAt": "2026-12-08T23:11:05.962457+00:00"
+      "lastPlaytimeChangeAt": "2026-12-10T23:08:31.529396+00:00"
     },
     {
       "username": "burntreynolds444",
@@ -31754,7 +31754,7 @@
       "appId": 3280350,
       "title": "DEATH STRANDING 2: ON THE BEACH",
       "progressUrl": "https://steamcommunity.com/profiles/76561198092676316/stats/3280350/achievements/",
-      "playtimeHours": 59.68,
+      "playtimeHours": 59.85,
       "visible": true,
       "earnedAchievements": 30,
       "totalAchievements": 55,
@@ -31763,12 +31763,12 @@
       "playtimeVisible": true,
       "gamesVisible": true,
       "error": null,
-      "achievementsPlaytimeHours": 59.68,
+      "achievementsPlaytimeHours": 59.85,
       "popThresholdMetAt": "2026-11-13T13:30:51.155849+00:00",
       "firstAchievementUnlockAt": "2026-11-11T09:45:53+00:00",
       "lastAchievementUnlockAt": "2026-12-10T19:03:56+00:00",
       "unlockBurstCount": 2,
-      "lastPlaytimeChangeAt": "2026-12-10T19:57:26.440971+00:00"
+      "lastPlaytimeChangeAt": "2026-12-10T23:08:31.131588+00:00"
     },
     {
       "username": "leniu",
@@ -78222,9 +78222,9 @@
   "activeOnly": true,
   "refreshedMonth": null,
   "refreshedScope": "all",
-  "libraryUpdatedAt": "2026-12-10T19:56:25.290715+00:00",
+  "libraryUpdatedAt": "2026-12-10T23:07:27.497695+00:00",
   "libraryStats": {
-    "durationSeconds": 7.77,
+    "durationSeconds": 9.84,
     "targetProfiles": 23,
     "refreshedProfiles": 23,
     "errorProfiles": 0,
@@ -78233,16 +78233,16 @@
     "totalPlaytimeRows": 14674
   },
   "stats": {
-    "durationSeconds": 70.27,
+    "durationSeconds": 75.39,
     "targetWins": 2433,
     "uniqueProgressTargets": 2428,
     "libraryPlaytimeHits": 2419,
-    "cachedReuses": 2376,
-    "achievementSuccesses": 5,
+    "cachedReuses": 2375,
+    "achievementSuccesses": 6,
     "achievementErrors": 47,
     "cachedFallbacks": 47,
     "unlockBackfills": 0,
-    "activityEventsRecorded": 1,
+    "activityEventsRecorded": 2,
     "hltbTitlesRequested": 1309,
     "hltbResultsAvailable": 4068
   }
