@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T15:15:38.270424+00:00",
+  "updatedAt": "2026-12-11T19:08:22.172005+00:00",
   "progress": [
     {
       "username": "BojanNS987",
@@ -3478,21 +3478,21 @@
       "appId": 3017860,
       "title": "DOOM: The Dark Ages",
       "progressUrl": "https://steamcommunity.com/profiles/76561198295302795/stats/3017860/achievements/",
-      "playtimeHours": 9.98,
+      "playtimeHours": 11.7,
       "visible": true,
-      "earnedAchievements": 12,
+      "earnedAchievements": 14,
       "totalAchievements": 38,
-      "achievementPercent": 32,
+      "achievementPercent": 37,
       "playtimeSource": "steam-web-api",
       "playtimeVisible": true,
       "gamesVisible": true,
       "error": null,
-      "achievementsPlaytimeHours": 9.98,
+      "achievementsPlaytimeHours": 11.7,
       "popThresholdMetAt": "2026-11-30T17:33:50.779819+00:00",
       "firstAchievementUnlockAt": "2026-11-16T17:58:39+00:00",
-      "lastAchievementUnlockAt": "2026-12-07T17:51:35+00:00",
+      "lastAchievementUnlockAt": "2026-12-11T18:28:00+00:00",
       "unlockBurstCount": 0,
-      "lastPlaytimeChangeAt": "2026-12-09T18:07:59.455175+00:00"
+      "lastPlaytimeChangeAt": "2026-12-11T19:08:20.373096+00:00"
     },
     {
       "username": "BojanNS987",
@@ -31754,7 +31754,7 @@
       "appId": 3280350,
       "title": "DEATH STRANDING 2: ON THE BEACH",
       "progressUrl": "https://steamcommunity.com/profiles/76561198092676316/stats/3280350/achievements/",
-      "playtimeHours": 59.85,
+      "playtimeHours": 60.43,
       "visible": true,
       "earnedAchievements": 30,
       "totalAchievements": 55,
@@ -31763,12 +31763,12 @@
       "playtimeVisible": true,
       "gamesVisible": true,
       "error": null,
-      "achievementsPlaytimeHours": 59.85,
+      "achievementsPlaytimeHours": 60.43,
       "popThresholdMetAt": "2026-11-13T13:30:51.155849+00:00",
       "firstAchievementUnlockAt": "2026-11-11T09:45:53+00:00",
       "lastAchievementUnlockAt": "2026-12-10T19:03:56+00:00",
       "unlockBurstCount": 2,
-      "lastPlaytimeChangeAt": "2026-12-10T23:08:31.131588+00:00"
+      "lastPlaytimeChangeAt": "2026-12-11T19:08:20.517517+00:00"
     },
     {
       "username": "leniu",
@@ -41142,20 +41142,20 @@
       "appId": 2133760,
       "title": "Tiny Bookshop",
       "progressUrl": "https://steamcommunity.com/profiles/76561198039764534/stats/2133760/achievements/",
-      "playtimeHours": 12.9,
+      "playtimeHours": 14.08,
       "visible": true,
-      "earnedAchievements": 20,
+      "earnedAchievements": 22,
       "totalAchievements": 56,
-      "achievementPercent": 36,
+      "achievementPercent": 39,
       "playtimeSource": "steam-web-api",
       "playtimeVisible": true,
       "gamesVisible": true,
       "error": null,
       "firstAchievementUnlockAt": "2026-11-30T18:41:44+00:00",
-      "lastAchievementUnlockAt": "2026-12-03T14:46:37+00:00",
+      "lastAchievementUnlockAt": "2026-12-11T18:43:55+00:00",
       "unlockBurstCount": 0,
-      "achievementsPlaytimeHours": 12.9,
-      "lastPlaytimeChangeAt": "2026-12-03T15:08:30.120486+00:00"
+      "achievementsPlaytimeHours": 14.08,
+      "lastPlaytimeChangeAt": "2026-12-11T19:08:20.982950+00:00"
     },
     {
       "username": "Wintermute101",
@@ -78222,9 +78222,9 @@
   "activeOnly": true,
   "refreshedMonth": null,
   "refreshedScope": "all",
-  "libraryUpdatedAt": "2026-12-11T15:14:33.831950+00:00",
+  "libraryUpdatedAt": "2026-12-11T19:07:26.203183+00:00",
   "libraryStats": {
-    "durationSeconds": 9.71,
+    "durationSeconds": 5.28,
     "targetProfiles": 23,
     "refreshedProfiles": 23,
     "errorProfiles": 0,
@@ -78233,16 +78233,16 @@
     "totalPlaytimeRows": 14675
   },
   "stats": {
-    "durationSeconds": 74.18,
+    "durationSeconds": 61.27,
     "targetWins": 2433,
     "uniqueProgressTargets": 2428,
     "libraryPlaytimeHits": 2419,
-    "cachedReuses": 2377,
-    "achievementSuccesses": 4,
+    "cachedReuses": 2374,
+    "achievementSuccesses": 7,
     "achievementErrors": 47,
     "cachedFallbacks": 47,
     "unlockBackfills": 0,
-    "activityEventsRecorded": 1,
+    "activityEventsRecorded": 3,
     "hltbTitlesRequested": 1309,
     "hltbResultsAvailable": 4068
   }
