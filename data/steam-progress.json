@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T19:08:22.172005+00:00",
+  "updatedAt": "2026-12-11T21:09:36.424480+00:00",
   "progress": [
     {
       "username": "BojanNS987",
@@ -31754,7 +31754,7 @@
       "appId": 3280350,
       "title": "DEATH STRANDING 2: ON THE BEACH",
       "progressUrl": "https://steamcommunity.com/profiles/76561198092676316/stats/3280350/achievements/",
-      "playtimeHours": 60.43,
+      "playtimeHours": 62.43,
       "visible": true,
       "earnedAchievements": 30,
       "totalAchievements": 55,
@@ -31763,12 +31763,12 @@
       "playtimeVisible": true,
       "gamesVisible": true,
       "error": null,
-      "achievementsPlaytimeHours": 60.43,
+      "achievementsPlaytimeHours": 62.43,
       "popThresholdMetAt": "2026-11-13T13:30:51.155849+00:00",
       "firstAchievementUnlockAt": "2026-11-11T09:45:53+00:00",
       "lastAchievementUnlockAt": "2026-12-10T19:03:56+00:00",
       "unlockBurstCount": 2,
-      "lastPlaytimeChangeAt": "2026-12-11T19:08:20.517517+00:00"
+      "lastPlaytimeChangeAt": "2026-12-11T21:09:35.072312+00:00"
     },
     {
       "username": "leniu",
@@ -41142,20 +41142,20 @@
       "appId": 2133760,
       "title": "Tiny Bookshop",
       "progressUrl": "https://steamcommunity.com/profiles/76561198039764534/stats/2133760/achievements/",
-      "playtimeHours": 14.08,
+      "playtimeHours": 15.55,
       "visible": true,
-      "earnedAchievements": 22,
+      "earnedAchievements": 26,
       "totalAchievements": 56,
-      "achievementPercent": 39,
+      "achievementPercent": 46,
       "playtimeSource": "steam-web-api",
       "playtimeVisible": true,
       "gamesVisible": true,
       "error": null,
       "firstAchievementUnlockAt": "2026-11-30T18:41:44+00:00",
-      "lastAchievementUnlockAt": "2026-12-11T18:43:55+00:00",
+      "lastAchievementUnlockAt": "2026-12-11T20:34:05+00:00",
       "unlockBurstCount": 0,
-      "achievementsPlaytimeHours": 14.08,
-      "lastPlaytimeChangeAt": "2026-12-11T19:08:20.982950+00:00"
+      "achievementsPlaytimeHours": 15.55,
+      "lastPlaytimeChangeAt": "2026-12-11T21:09:35.740583+00:00"
     },
     {
       "username": "Wintermute101",
@@ -78222,9 +78222,9 @@
   "activeOnly": true,
   "refreshedMonth": null,
   "refreshedScope": "all",
-  "libraryUpdatedAt": "2026-12-11T19:07:26.203183+00:00",
+  "libraryUpdatedAt": "2026-12-11T21:08:35.154509+00:00",
   "libraryStats": {
-    "durationSeconds": 5.28,
+    "durationSeconds": 8.81,
     "targetProfiles": 23,
     "refreshedProfiles": 23,
     "errorProfiles": 0,
@@ -78233,16 +78233,16 @@
     "totalPlaytimeRows": 14675
   },
   "stats": {
-    "durationSeconds": 61.27,
+    "durationSeconds": 70.1,
     "targetWins": 2433,
     "uniqueProgressTargets": 2428,
     "libraryPlaytimeHits": 2419,
-    "cachedReuses": 2374,
-    "achievementSuccesses": 7,
+    "cachedReuses": 2375,
+    "achievementSuccesses": 6,
     "achievementErrors": 47,
     "cachedFallbacks": 47,
     "unlockBackfills": 0,
-    "activityEventsRecorded": 3,
+    "activityEventsRecorded": 2,
     "hltbTitlesRequested": 1309,
     "hltbResultsAvailable": 4068
   }
