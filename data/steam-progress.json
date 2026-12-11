@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T21:09:36.424480+00:00",
+  "updatedAt": "2026-12-11T23:08:42.366247+00:00",
   "progress": [
     {
       "username": "BojanNS987",
@@ -31754,21 +31754,21 @@
       "appId": 3280350,
       "title": "DEATH STRANDING 2: ON THE BEACH",
       "progressUrl": "https://steamcommunity.com/profiles/76561198092676316/stats/3280350/achievements/",
-      "playtimeHours": 62.43,
+      "playtimeHours": 63.83,
       "visible": true,
-      "earnedAchievements": 30,
+      "earnedAchievements": 31,
       "totalAchievements": 55,
-      "achievementPercent": 55,
+      "achievementPercent": 56,
       "playtimeSource": "steam-web-api",
       "playtimeVisible": true,
       "gamesVisible": true,
       "error": null,
-      "achievementsPlaytimeHours": 62.43,
+      "achievementsPlaytimeHours": 63.83,
       "popThresholdMetAt": "2026-11-13T13:30:51.155849+00:00",
       "firstAchievementUnlockAt": "2026-11-11T09:45:53+00:00",
-      "lastAchievementUnlockAt": "2026-12-10T19:03:56+00:00",
+      "lastAchievementUnlockAt": "2026-12-11T21:17:07+00:00",
       "unlockBurstCount": 2,
-      "lastPlaytimeChangeAt": "2026-12-11T21:09:35.072312+00:00"
+      "lastPlaytimeChangeAt": "2026-12-11T23:08:40.736329+00:00"
     },
     {
       "username": "leniu",
@@ -78222,9 +78222,9 @@
   "activeOnly": true,
   "refreshedMonth": null,
   "refreshedScope": "all",
-  "libraryUpdatedAt": "2026-12-11T21:08:35.154509+00:00",
+  "libraryUpdatedAt": "2026-12-11T23:07:34.462331+00:00",
   "libraryStats": {
-    "durationSeconds": 8.81,
+    "durationSeconds": 10.67,
     "targetProfiles": 23,
     "refreshedProfiles": 23,
     "errorProfiles": 0,
@@ -78233,16 +78233,16 @@
     "totalPlaytimeRows": 14675
   },
   "stats": {
-    "durationSeconds": 70.1,
+    "durationSeconds": 78.6,
     "targetWins": 2433,
     "uniqueProgressTargets": 2428,
     "libraryPlaytimeHits": 2419,
-    "cachedReuses": 2375,
-    "achievementSuccesses": 6,
+    "cachedReuses": 2376,
+    "achievementSuccesses": 5,
     "achievementErrors": 47,
     "cachedFallbacks": 47,
     "unlockBackfills": 0,
-    "activityEventsRecorded": 2,
+    "activityEventsRecorded": 1,
     "hltbTitlesRequested": 1309,
     "hltbResultsAvailable": 4068
   }
