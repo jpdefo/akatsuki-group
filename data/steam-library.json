@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T14:52:08.295698+00:00",
+  "updatedAt": "2026-12-12T15:07:23.057770+00:00",
   "apiEnabled": true,
   "refreshedScope": "all",
   "refreshedMonth": null,
@@ -86257,8 +86257,8 @@
       "username": "leniu",
       "steamProfile": "https://steamcommunity.com/profiles/76561198092676316",
       "appId": 3280350,
-      "playtimeMinutes": 4092,
-      "playtimeHours": 68.2,
+      "playtimeMinutes": 4121,
+      "playtimeHours": 68.68,
       "lastPlayedAt": null,
       "source": "steam-web-api"
     },
@@ -132300,7 +132300,7 @@
   ],
   "source": "steam-web-api",
   "stats": {
-    "durationSeconds": 8.26,
+    "durationSeconds": 8.39,
     "targetProfiles": 23,
     "refreshedProfiles": 23,
     "errorProfiles": 0,
