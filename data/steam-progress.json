@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T07:08:24.164485+00:00",
+  "updatedAt": "2026-12-12T08:17:01.405765+00:00",
   "progress": [
     {
       "username": "BojanNS987",
@@ -3478,21 +3478,21 @@
       "appId": 3017860,
       "title": "DOOM: The Dark Ages",
       "progressUrl": "https://steamcommunity.com/profiles/76561198295302795/stats/3017860/achievements/",
-      "playtimeHours": 12.43,
+      "playtimeHours": 13.0,
       "visible": true,
-      "earnedAchievements": 15,
+      "earnedAchievements": 16,
       "totalAchievements": 38,
-      "achievementPercent": 39,
+      "achievementPercent": 42,
       "playtimeSource": "steam-web-api",
       "playtimeVisible": true,
       "gamesVisible": true,
       "error": null,
-      "achievementsPlaytimeHours": 12.43,
+      "achievementsPlaytimeHours": 13.0,
       "popThresholdMetAt": "2026-11-30T17:33:50.779819+00:00",
       "firstAchievementUnlockAt": "2026-11-16T17:58:39+00:00",
-      "lastAchievementUnlockAt": "2026-12-12T05:52:01+00:00",
+      "lastAchievementUnlockAt": "2026-12-12T07:33:27+00:00",
       "unlockBurstCount": 0,
-      "lastPlaytimeChangeAt": "2026-12-12T07:08:23.181171+00:00"
+      "lastPlaytimeChangeAt": "2026-12-12T08:17:00.359589+00:00"
     },
     {
       "username": "BojanNS987",
@@ -78222,9 +78222,9 @@
   "activeOnly": true,
   "refreshedMonth": null,
   "refreshedScope": "all",
-  "libraryUpdatedAt": "2026-12-12T07:07:25.075002+00:00",
+  "libraryUpdatedAt": "2026-12-12T08:15:58.203176+00:00",
   "libraryStats": {
-    "durationSeconds": 5.89,
+    "durationSeconds": 8.66,
     "targetProfiles": 23,
     "refreshedProfiles": 23,
     "errorProfiles": 0,
@@ -78233,7 +78233,7 @@
     "totalPlaytimeRows": 14676
   },
   "stats": {
-    "durationSeconds": 64.99,
+    "durationSeconds": 71.88,
     "targetWins": 2433,
     "uniqueProgressTargets": 2428,
     "libraryPlaytimeHits": 2419,
