@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T06:02:32.471403+00:00",
+  "updatedAt": "2026-12-12T07:07:25.075002+00:00",
   "apiEnabled": true,
   "refreshedScope": "all",
   "refreshedMonth": null,
@@ -5041,8 +5041,8 @@
       "username": "BojanNS987",
       "steamProfile": "https://steamcommunity.com/profiles/76561198295302795",
       "appId": 3017860,
-      "playtimeMinutes": 732,
-      "playtimeHours": 12.2,
+      "playtimeMinutes": 746,
+      "playtimeHours": 12.43,
       "lastPlayedAt": null,
       "source": "steam-web-api"
     },
@@ -132300,7 +132300,7 @@
   ],
   "source": "steam-web-api",
   "stats": {
-    "durationSeconds": 7.53,
+    "durationSeconds": 5.89,
     "targetProfiles": 23,
     "refreshedProfiles": 23,
     "errorProfiles": 0,
