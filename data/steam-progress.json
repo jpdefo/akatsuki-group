@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T01:34:29.161897+00:00",
+  "updatedAt": "2026-12-12T03:08:33.165095+00:00",
   "progress": [
     {
       "username": "BojanNS987",
@@ -7459,20 +7459,20 @@
       "appId": 1663850,
       "title": "REPLACED",
       "progressUrl": "https://steamcommunity.com/profiles/76561198106145311/stats/1663850/achievements/",
-      "playtimeHours": 0.87,
+      "playtimeHours": 1.78,
       "visible": true,
-      "earnedAchievements": 1,
+      "earnedAchievements": 4,
       "totalAchievements": 34,
-      "achievementPercent": 3,
+      "achievementPercent": 12,
       "playtimeSource": "steam-web-api",
       "playtimeVisible": true,
       "gamesVisible": true,
       "error": null,
       "firstAchievementUnlockAt": "2026-12-12T01:02:03+00:00",
-      "lastAchievementUnlockAt": "2026-12-12T01:02:03+00:00",
+      "lastAchievementUnlockAt": "2026-12-12T03:06:36+00:00",
       "unlockBurstCount": 0,
-      "achievementsPlaytimeHours": 0.87,
-      "lastPlaytimeChangeAt": "2026-12-12T01:34:28.424954+00:00"
+      "achievementsPlaytimeHours": 1.78,
+      "lastPlaytimeChangeAt": "2026-12-12T03:08:32.712191+00:00"
     },
     {
       "username": "burntreynolds444",
@@ -78222,9 +78222,9 @@
   "activeOnly": true,
   "refreshedMonth": null,
   "refreshedScope": "all",
-  "libraryUpdatedAt": "2026-12-12T01:33:22.724517+00:00",
+  "libraryUpdatedAt": "2026-12-12T03:07:31.490672+00:00",
   "libraryStats": {
-    "durationSeconds": 11.43,
+    "durationSeconds": 7.03,
     "targetProfiles": 23,
     "refreshedProfiles": 23,
     "errorProfiles": 0,
@@ -78233,16 +78233,16 @@
     "totalPlaytimeRows": 14676
   },
   "stats": {
-    "durationSeconds": 77.9,
+    "durationSeconds": 68.73,
     "targetWins": 2433,
     "uniqueProgressTargets": 2428,
     "libraryPlaytimeHits": 2419,
-    "cachedReuses": 2375,
-    "achievementSuccesses": 6,
+    "cachedReuses": 2376,
+    "achievementSuccesses": 5,
     "achievementErrors": 47,
     "cachedFallbacks": 47,
     "unlockBackfills": 0,
-    "activityEventsRecorded": 2,
+    "activityEventsRecorded": 1,
     "hltbTitlesRequested": 1309,
     "hltbResultsAvailable": 4068
   }
