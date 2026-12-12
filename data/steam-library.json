@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T15:07:23.057770+00:00",
+  "updatedAt": "2026-12-12T19:07:31.740516+00:00",
   "apiEnabled": true,
   "refreshedScope": "all",
   "refreshedMonth": null,
@@ -19,7 +19,7 @@
       "steamId": "76561198073410742",
       "gamesVisible": true,
       "playtimeVisible": true,
-      "gameCount": 10577,
+      "gameCount": 10578,
       "error": null
     },
     {
@@ -28,7 +28,7 @@
       "steamId": "76561198106145311",
       "gamesVisible": true,
       "playtimeVisible": true,
-      "gameCount": 18379,
+      "gameCount": 18387,
       "error": null
     },
     {
@@ -55720,8 +55720,8 @@
       "username": "Horseflesh",
       "steamProfile": "https://steamcommunity.com/profiles/76561197971221929",
       "appId": 4358690,
-      "playtimeMinutes": 280,
-      "playtimeHours": 4.67,
+      "playtimeMinutes": 419,
+      "playtimeHours": 6.98,
       "lastPlayedAt": null,
       "source": "steam-web-api"
     },
@@ -77932,8 +77932,8 @@
       "username": "Krlesnik",
       "steamProfile": "https://steamcommunity.com/profiles/76561198010348380",
       "appId": 2277560,
-      "playtimeMinutes": 1030,
-      "playtimeHours": 17.17,
+      "playtimeMinutes": 1125,
+      "playtimeHours": 18.75,
       "lastPlayedAt": null,
       "source": "steam-web-api"
     },
@@ -80569,8 +80569,8 @@
       "username": "leniu",
       "steamProfile": "https://steamcommunity.com/profiles/76561198092676316",
       "appId": 488790,
-      "playtimeMinutes": 260,
-      "playtimeHours": 4.33,
+      "playtimeMinutes": 290,
+      "playtimeHours": 4.83,
       "lastPlayedAt": null,
       "source": "steam-web-api"
     },
@@ -113788,8 +113788,8 @@
       "username": "Wintermute101",
       "steamProfile": "https://steamcommunity.com/profiles/76561198039764534",
       "appId": 2868840,
-      "playtimeMinutes": 11786,
-      "playtimeHours": 196.43,
+      "playtimeMinutes": 11815,
+      "playtimeHours": 196.92,
       "lastPlayedAt": null,
       "source": "steam-web-api"
     },
@@ -132300,7 +132300,7 @@
   ],
   "source": "steam-web-api",
   "stats": {
-    "durationSeconds": 8.39,
+    "durationSeconds": 11.33,
     "targetProfiles": 23,
     "refreshedProfiles": 23,
     "errorProfiles": 0,
