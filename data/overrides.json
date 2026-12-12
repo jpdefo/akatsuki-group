@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-12-03T22:09:00.077Z",
+  "savedAt": "2026-12-12T15:31:24.631Z",
   "overrides": {
     "games": {
       "app:534380": {
@@ -49,6 +49,9 @@
       },
       "sg-win-1ioqU-Ernesttico": {
         "monthOverride": "2026-02"
+      },
+      "sg-win-ocGj1-BojanNS987": {
+        "completionOverride": true
       }
     },
     "giveaways": {
