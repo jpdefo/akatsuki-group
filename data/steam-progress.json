@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T19:08:41.117441+00:00",
+  "updatedAt": "2026-12-12T19:55:01.424053+00:00",
   "progress": [
     {
       "username": "BojanNS987",
@@ -20488,7 +20488,7 @@
       "appId": 4358690,
       "title": "Graveyard Keeper 2",
       "progressUrl": "https://steamcommunity.com/profiles/76561197971221929/stats/4358690/achievements/",
-      "playtimeHours": 6.98,
+      "playtimeHours": 7.18,
       "visible": true,
       "earnedAchievements": 2,
       "totalAchievements": 38,
@@ -20497,8 +20497,8 @@
       "playtimeVisible": true,
       "gamesVisible": true,
       "error": null,
-      "achievementsPlaytimeHours": 6.98,
-      "lastPlaytimeChangeAt": "2026-12-12T19:08:40.129644+00:00",
+      "achievementsPlaytimeHours": 7.18,
+      "lastPlaytimeChangeAt": "2026-12-12T19:55:00.605592+00:00",
       "firstAchievementUnlockAt": "2026-12-08T15:50:42+00:00",
       "lastAchievementUnlockAt": "2026-12-09T17:20:49+00:00",
       "unlockBurstCount": 0
@@ -32069,7 +32069,7 @@
       "appId": 1030300,
       "title": "Hollow Knight: Silksong",
       "progressUrl": "https://steamcommunity.com/profiles/76561198075996214/stats/1030300/achievements/",
-      "playtimeHours": 1.35,
+      "playtimeHours": 1.85,
       "visible": true,
       "earnedAchievements": 4,
       "totalAchievements": 56,
@@ -32078,8 +32078,8 @@
       "playtimeVisible": true,
       "gamesVisible": true,
       "error": null,
-      "achievementsPlaytimeHours": 1.35,
-      "lastPlaytimeChangeAt": "2026-12-12T10:39:07.209412+00:00",
+      "achievementsPlaytimeHours": 1.85,
+      "lastPlaytimeChangeAt": "2026-12-12T19:54:59.915500+00:00",
       "firstAchievementUnlockAt": "2026-12-12T10:01:17+00:00",
       "lastAchievementUnlockAt": "2026-12-12T10:27:48+00:00",
       "unlockBurstCount": 0
@@ -78233,9 +78233,9 @@
   "activeOnly": true,
   "refreshedMonth": null,
   "refreshedScope": "all",
-  "libraryUpdatedAt": "2026-12-12T19:07:31.740516+00:00",
+  "libraryUpdatedAt": "2026-12-12T19:53:56.544324+00:00",
   "libraryStats": {
-    "durationSeconds": 11.33,
+    "durationSeconds": 9.52,
     "targetProfiles": 23,
     "refreshedProfiles": 23,
     "errorProfiles": 0,
@@ -78244,7 +78244,7 @@
     "totalPlaytimeRows": 14676
   },
   "stats": {
-    "durationSeconds": 80.74,
+    "durationSeconds": 74.42,
     "targetWins": 2433,
     "uniqueProgressTargets": 2428,
     "libraryPlaytimeHits": 2419,
@@ -78253,7 +78253,7 @@
     "achievementErrors": 47,
     "cachedFallbacks": 47,
     "unlockBackfills": 0,
-    "activityEventsRecorded": 3,
+    "activityEventsRecorded": 2,
     "hltbTitlesRequested": 1309,
     "hltbResultsAvailable": 4069
   }
