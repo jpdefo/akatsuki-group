@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T19:55:01.424053+00:00",
+  "updatedAt": "2026-12-12T23:08:33.237128+00:00",
   "progress": [
     {
       "username": "BojanNS987",
@@ -7600,7 +7600,7 @@
       "appId": 1771300,
       "title": "Kingdom Come: Deliverance II",
       "progressUrl": "https://steamcommunity.com/profiles/76561198106145311/stats/1771300/achievements/",
-      "playtimeHours": 60.0,
+      "playtimeHours": 60.7,
       "visible": true,
       "earnedAchievements": 7,
       "totalAchievements": 83,
@@ -7609,11 +7609,11 @@
       "playtimeVisible": true,
       "gamesVisible": true,
       "error": null,
-      "achievementsPlaytimeHours": 60.0,
+      "achievementsPlaytimeHours": 60.7,
       "firstAchievementUnlockAt": "2026-11-23T16:37:21+00:00",
       "lastAchievementUnlockAt": "2026-11-29T15:40:06+00:00",
       "unlockBurstCount": 0,
-      "lastPlaytimeChangeAt": "2026-12-10T23:08:31.529396+00:00"
+      "lastPlaytimeChangeAt": "2026-12-12T23:08:31.751109+00:00"
     },
     {
       "username": "burntreynolds444",
@@ -32069,19 +32069,19 @@
       "appId": 1030300,
       "title": "Hollow Knight: Silksong",
       "progressUrl": "https://steamcommunity.com/profiles/76561198075996214/stats/1030300/achievements/",
-      "playtimeHours": 1.85,
+      "playtimeHours": 3.03,
       "visible": true,
-      "earnedAchievements": 4,
+      "earnedAchievements": 5,
       "totalAchievements": 56,
-      "achievementPercent": 7,
+      "achievementPercent": 9,
       "playtimeSource": "steam-web-api",
       "playtimeVisible": true,
       "gamesVisible": true,
       "error": null,
-      "achievementsPlaytimeHours": 1.85,
-      "lastPlaytimeChangeAt": "2026-12-12T19:54:59.915500+00:00",
+      "achievementsPlaytimeHours": 3.03,
+      "lastPlaytimeChangeAt": "2026-12-12T23:08:31.456441+00:00",
       "firstAchievementUnlockAt": "2026-12-12T10:01:17+00:00",
-      "lastAchievementUnlockAt": "2026-12-12T10:27:48+00:00",
+      "lastAchievementUnlockAt": "2026-12-12T22:02:16+00:00",
       "unlockBurstCount": 0
     },
     {
@@ -41547,7 +41547,7 @@
       "earnedAchievements": 0,
       "totalAchievements": 0,
       "achievementPercent": 0,
-      "playtimeHours": 196.92,
+      "playtimeHours": 197.72,
       "error": "HTTP Error 500: Internal Server Error",
       "playtimeSource": "steam-web-api",
       "playtimeVisible": true,
@@ -78233,18 +78233,18 @@
   "activeOnly": true,
   "refreshedMonth": null,
   "refreshedScope": "all",
-  "libraryUpdatedAt": "2026-12-12T19:53:56.544324+00:00",
+  "libraryUpdatedAt": "2026-12-12T23:07:25.756136+00:00",
   "libraryStats": {
-    "durationSeconds": 9.52,
+    "durationSeconds": 10.52,
     "targetProfiles": 23,
     "refreshedProfiles": 23,
     "errorProfiles": 0,
     "missingApiProfiles": 0,
     "totalProfiles": 23,
-    "totalPlaytimeRows": 14676
+    "totalPlaytimeRows": 14677
   },
   "stats": {
-    "durationSeconds": 74.42,
+    "durationSeconds": 78.03,
     "targetWins": 2433,
     "uniqueProgressTargets": 2428,
     "libraryPlaytimeHits": 2419,
@@ -78253,7 +78253,7 @@
     "achievementErrors": 47,
     "cachedFallbacks": 47,
     "unlockBackfills": 0,
-    "activityEventsRecorded": 2,
+    "activityEventsRecorded": 3,
     "hltbTitlesRequested": 1309,
     "hltbResultsAvailable": 4069
   }
