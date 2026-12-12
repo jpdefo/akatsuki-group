@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T08:15:58.203176+00:00",
+  "updatedAt": "2026-12-12T10:38:06.198387+00:00",
   "apiEnabled": true,
   "refreshedScope": "all",
   "refreshedMonth": null,
@@ -62902,8 +62902,8 @@
       "username": "kasztoix",
       "steamProfile": "https://steamcommunity.com/profiles/76561198043996154",
       "appId": 1599660,
-      "playtimeMinutes": 4271,
-      "playtimeHours": 71.18,
+      "playtimeMinutes": 4281,
+      "playtimeHours": 71.35,
       "lastPlayedAt": null,
       "source": "steam-web-api"
     },
@@ -80569,8 +80569,8 @@
       "username": "leniu",
       "steamProfile": "https://steamcommunity.com/profiles/76561198092676316",
       "appId": 488790,
-      "playtimeMinutes": 217,
-      "playtimeHours": 3.62,
+      "playtimeMinutes": 260,
+      "playtimeHours": 4.33,
       "lastPlayedAt": null,
       "source": "steam-web-api"
     },
@@ -84187,8 +84187,8 @@
       "username": "leniu",
       "steamProfile": "https://steamcommunity.com/profiles/76561198092676316",
       "appId": 1229240,
-      "playtimeMinutes": 3687,
-      "playtimeHours": 61.45,
+      "playtimeMinutes": 3757,
+      "playtimeHours": 62.62,
       "lastPlayedAt": null,
       "source": "steam-web-api"
     },
@@ -86257,8 +86257,8 @@
       "username": "leniu",
       "steamProfile": "https://steamcommunity.com/profiles/76561198092676316",
       "appId": 3280350,
-      "playtimeMinutes": 3830,
-      "playtimeHours": 63.83,
+      "playtimeMinutes": 3860,
+      "playtimeHours": 64.33,
       "lastPlayedAt": null,
       "source": "steam-web-api"
     },
@@ -88363,8 +88363,8 @@
       "username": "Millsshogun",
       "steamProfile": "https://steamcommunity.com/profiles/76561198075996214",
       "appId": 1030300,
-      "playtimeMinutes": 0,
-      "playtimeHours": 0.0,
+      "playtimeMinutes": 81,
+      "playtimeHours": 1.35,
       "lastPlayedAt": null,
       "source": "steam-web-api"
     },
@@ -132300,7 +132300,7 @@
   ],
   "source": "steam-web-api",
   "stats": {
-    "durationSeconds": 8.66,
+    "durationSeconds": 7.69,
     "targetProfiles": 23,
     "refreshedProfiles": 23,
     "errorProfiles": 0,
