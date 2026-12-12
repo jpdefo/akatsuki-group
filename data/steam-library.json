@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T11:07:22.094196+00:00",
+  "updatedAt": "2026-12-12T14:52:08.295698+00:00",
   "apiEnabled": true,
   "refreshedScope": "all",
   "refreshedMonth": null,
@@ -5041,8 +5041,8 @@
       "username": "BojanNS987",
       "steamProfile": "https://steamcommunity.com/profiles/76561198295302795",
       "appId": 3017860,
-      "playtimeMinutes": 780,
-      "playtimeHours": 13.0,
+      "playtimeMinutes": 813,
+      "playtimeHours": 13.55,
       "lastPlayedAt": null,
       "source": "steam-web-api"
     },
@@ -55720,8 +55720,8 @@
       "username": "Horseflesh",
       "steamProfile": "https://steamcommunity.com/profiles/76561197971221929",
       "appId": 4358690,
-      "playtimeMinutes": 220,
-      "playtimeHours": 3.67,
+      "playtimeMinutes": 280,
+      "playtimeHours": 4.67,
       "lastPlayedAt": null,
       "source": "steam-web-api"
     },
@@ -77932,8 +77932,8 @@
       "username": "Krlesnik",
       "steamProfile": "https://steamcommunity.com/profiles/76561198010348380",
       "appId": 2277560,
-      "playtimeMinutes": 925,
-      "playtimeHours": 15.42,
+      "playtimeMinutes": 1030,
+      "playtimeHours": 17.17,
       "lastPlayedAt": null,
       "source": "steam-web-api"
     },
@@ -86257,8 +86257,8 @@
       "username": "leniu",
       "steamProfile": "https://steamcommunity.com/profiles/76561198092676316",
       "appId": 3280350,
-      "playtimeMinutes": 3860,
-      "playtimeHours": 64.33,
+      "playtimeMinutes": 4092,
+      "playtimeHours": 68.2,
       "lastPlayedAt": null,
       "source": "steam-web-api"
     },
@@ -113788,8 +113788,8 @@
       "username": "Wintermute101",
       "steamProfile": "https://steamcommunity.com/profiles/76561198039764534",
       "appId": 2868840,
-      "playtimeMinutes": 11778,
-      "playtimeHours": 196.3,
+      "playtimeMinutes": 11786,
+      "playtimeHours": 196.43,
       "lastPlayedAt": null,
       "source": "steam-web-api"
     },
@@ -132300,7 +132300,7 @@
   ],
   "source": "steam-web-api",
   "stats": {
-    "durationSeconds": 7.75,
+    "durationSeconds": 8.26,
     "targetProfiles": 23,
     "refreshedProfiles": 23,
     "errorProfiles": 0,

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T11:08:24.212597+00:00",
+  "updatedAt": "2026-12-12T14:53:09.276285+00:00",
   "progress": [
     {
       "username": "BojanNS987",
@@ -3478,7 +3478,7 @@
       "appId": 3017860,
       "title": "DOOM: The Dark Ages",
       "progressUrl": "https://steamcommunity.com/profiles/76561198295302795/stats/3017860/achievements/",
-      "playtimeHours": 13.0,
+      "playtimeHours": 13.55,
       "visible": true,
       "earnedAchievements": 16,
       "totalAchievements": 38,
@@ -3487,12 +3487,12 @@
       "playtimeVisible": true,
       "gamesVisible": true,
       "error": null,
-      "achievementsPlaytimeHours": 13.0,
+      "achievementsPlaytimeHours": 13.55,
       "popThresholdMetAt": "2026-11-30T17:33:50.779819+00:00",
       "firstAchievementUnlockAt": "2026-11-16T17:58:39+00:00",
       "lastAchievementUnlockAt": "2026-12-12T07:33:27+00:00",
       "unlockBurstCount": 0,
-      "lastPlaytimeChangeAt": "2026-12-12T08:17:00.359589+00:00"
+      "lastPlaytimeChangeAt": "2026-12-12T14:53:07.821262+00:00"
     },
     {
       "username": "BojanNS987",
@@ -20488,7 +20488,7 @@
       "appId": 4358690,
       "title": "Graveyard Keeper 2",
       "progressUrl": "https://steamcommunity.com/profiles/76561197971221929/stats/4358690/achievements/",
-      "playtimeHours": 3.67,
+      "playtimeHours": 4.67,
       "visible": true,
       "earnedAchievements": 2,
       "totalAchievements": 38,
@@ -20497,8 +20497,8 @@
       "playtimeVisible": true,
       "gamesVisible": true,
       "error": null,
-      "achievementsPlaytimeHours": 3.67,
-      "lastPlaytimeChangeAt": "2026-12-09T19:08:25.071331+00:00",
+      "achievementsPlaytimeHours": 4.67,
+      "lastPlaytimeChangeAt": "2026-12-12T14:53:08.580363+00:00",
       "firstAchievementUnlockAt": "2026-12-08T15:50:42+00:00",
       "lastAchievementUnlockAt": "2026-12-09T17:20:49+00:00",
       "unlockBurstCount": 0
@@ -28252,7 +28252,7 @@
       "appId": 2277560,
       "title": "WUCHANG: Fallen Feathers",
       "progressUrl": "https://steamcommunity.com/profiles/76561198010348380/stats/2277560/achievements/",
-      "playtimeHours": 15.42,
+      "playtimeHours": 17.17,
       "visible": true,
       "earnedAchievements": 9,
       "totalAchievements": 40,
@@ -28261,8 +28261,8 @@
       "playtimeVisible": true,
       "gamesVisible": true,
       "error": null,
-      "achievementsPlaytimeHours": 15.42,
-      "lastPlaytimeChangeAt": "2026-12-11T10:28:24.325506+00:00",
+      "achievementsPlaytimeHours": 17.17,
+      "lastPlaytimeChangeAt": "2026-12-12T14:53:08.433928+00:00",
       "firstAchievementUnlockAt": "2026-12-08T13:04:49+00:00",
       "lastAchievementUnlockAt": "2026-12-10T18:48:12+00:00",
       "unlockBurstCount": 0,
@@ -31754,21 +31754,21 @@
       "appId": 3280350,
       "title": "DEATH STRANDING 2: ON THE BEACH",
       "progressUrl": "https://steamcommunity.com/profiles/76561198092676316/stats/3280350/achievements/",
-      "playtimeHours": 64.33,
+      "playtimeHours": 68.2,
       "visible": true,
-      "earnedAchievements": 31,
+      "earnedAchievements": 32,
       "totalAchievements": 55,
-      "achievementPercent": 56,
+      "achievementPercent": 58,
       "playtimeSource": "steam-web-api",
       "playtimeVisible": true,
       "gamesVisible": true,
       "error": null,
-      "achievementsPlaytimeHours": 64.33,
+      "achievementsPlaytimeHours": 68.2,
       "popThresholdMetAt": "2026-11-13T13:30:51.155849+00:00",
       "firstAchievementUnlockAt": "2026-11-11T09:45:53+00:00",
-      "lastAchievementUnlockAt": "2026-12-11T21:17:07+00:00",
+      "lastAchievementUnlockAt": "2026-12-12T14:08:54+00:00",
       "unlockBurstCount": 2,
-      "lastPlaytimeChangeAt": "2026-12-12T10:39:06.978744+00:00"
+      "lastPlaytimeChangeAt": "2026-12-12T14:53:07.990727+00:00"
     },
     {
       "username": "leniu",
@@ -41290,7 +41290,7 @@
       "username": "Wintermute101",
       "steamProfile": "https://steamcommunity.com/profiles/76561198039764534",
       "appId": 2288350,
-      "title": "RAIDOU Remastered: The Mystery of the...",
+      "title": "RAIDOU Remastered: The Mystery of the Soulless Army",
       "progressUrl": "https://steamcommunity.com/profiles/76561198039764534/stats/2288350/achievements/",
       "visible": true,
       "earnedAchievements": 22,
@@ -41547,7 +41547,7 @@
       "earnedAchievements": 0,
       "totalAchievements": 0,
       "achievementPercent": 0,
-      "playtimeHours": 196.3,
+      "playtimeHours": 196.43,
       "error": "HTTP Error 500: Internal Server Error",
       "playtimeSource": "steam-web-api",
       "playtimeVisible": true,
@@ -78220,15 +78220,22 @@
       "hltbHours": 11.51,
       "matchedTitle": "Pragmata",
       "url": "https://howlongtobeat.com/game/80101"
+    },
+    {
+      "title": "The Blood of Dawnwalker",
+      "appId": 3751260,
+      "hltbHours": null,
+      "matchedTitle": "",
+      "url": ""
     }
   ],
   "steamApiEnabled": true,
   "activeOnly": true,
   "refreshedMonth": null,
   "refreshedScope": "all",
-  "libraryUpdatedAt": "2026-12-12T11:07:22.094196+00:00",
+  "libraryUpdatedAt": "2026-12-12T14:52:08.295698+00:00",
   "libraryStats": {
-    "durationSeconds": 7.75,
+    "durationSeconds": 8.26,
     "targetProfiles": 23,
     "refreshedProfiles": 23,
     "errorProfiles": 0,
@@ -78237,17 +78244,17 @@
     "totalPlaytimeRows": 14676
   },
   "stats": {
-    "durationSeconds": 69.89,
+    "durationSeconds": 69.26,
     "targetWins": 2433,
     "uniqueProgressTargets": 2428,
     "libraryPlaytimeHits": 2419,
-    "cachedReuses": 2377,
-    "achievementSuccesses": 4,
+    "cachedReuses": 2373,
+    "achievementSuccesses": 8,
     "achievementErrors": 47,
     "cachedFallbacks": 47,
     "unlockBackfills": 0,
-    "activityEventsRecorded": 0,
+    "activityEventsRecorded": 5,
     "hltbTitlesRequested": 1309,
-    "hltbResultsAvailable": 4068
+    "hltbResultsAvailable": 4069
   }
 }
