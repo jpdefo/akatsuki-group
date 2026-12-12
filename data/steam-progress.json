@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T23:08:42.366247+00:00",
+  "updatedAt": "2026-12-12T01:34:29.161897+00:00",
   "progress": [
     {
       "username": "BojanNS987",
@@ -7459,20 +7459,20 @@
       "appId": 1663850,
       "title": "REPLACED",
       "progressUrl": "https://steamcommunity.com/profiles/76561198106145311/stats/1663850/achievements/",
-      "playtimeHours": 0.18,
+      "playtimeHours": 0.87,
       "visible": true,
-      "earnedAchievements": 0,
+      "earnedAchievements": 1,
       "totalAchievements": 34,
-      "achievementPercent": 0,
+      "achievementPercent": 3,
       "playtimeSource": "steam-web-api",
       "playtimeVisible": true,
       "gamesVisible": true,
       "error": null,
-      "firstAchievementUnlockAt": null,
-      "lastAchievementUnlockAt": null,
+      "firstAchievementUnlockAt": "2026-12-12T01:02:03+00:00",
+      "lastAchievementUnlockAt": "2026-12-12T01:02:03+00:00",
       "unlockBurstCount": 0,
-      "achievementsPlaytimeHours": 0.18,
-      "lastPlaytimeChangeAt": "2026-12-10T15:08:36.568818+00:00"
+      "achievementsPlaytimeHours": 0.87,
+      "lastPlaytimeChangeAt": "2026-12-12T01:34:28.424954+00:00"
     },
     {
       "username": "burntreynolds444",
@@ -41142,20 +41142,20 @@
       "appId": 2133760,
       "title": "Tiny Bookshop",
       "progressUrl": "https://steamcommunity.com/profiles/76561198039764534/stats/2133760/achievements/",
-      "playtimeHours": 15.55,
+      "playtimeHours": 15.9,
       "visible": true,
-      "earnedAchievements": 26,
+      "earnedAchievements": 28,
       "totalAchievements": 56,
-      "achievementPercent": 46,
+      "achievementPercent": 50,
       "playtimeSource": "steam-web-api",
       "playtimeVisible": true,
       "gamesVisible": true,
       "error": null,
       "firstAchievementUnlockAt": "2026-11-30T18:41:44+00:00",
-      "lastAchievementUnlockAt": "2026-12-11T20:34:05+00:00",
+      "lastAchievementUnlockAt": "2026-12-12T00:46:51+00:00",
       "unlockBurstCount": 0,
-      "achievementsPlaytimeHours": 15.55,
-      "lastPlaytimeChangeAt": "2026-12-11T21:09:35.740583+00:00"
+      "achievementsPlaytimeHours": 15.9,
+      "lastPlaytimeChangeAt": "2026-12-12T01:34:27.981395+00:00"
     },
     {
       "username": "Wintermute101",
@@ -78222,27 +78222,27 @@
   "activeOnly": true,
   "refreshedMonth": null,
   "refreshedScope": "all",
-  "libraryUpdatedAt": "2026-12-11T23:07:34.462331+00:00",
+  "libraryUpdatedAt": "2026-12-12T01:33:22.724517+00:00",
   "libraryStats": {
-    "durationSeconds": 10.67,
+    "durationSeconds": 11.43,
     "targetProfiles": 23,
     "refreshedProfiles": 23,
     "errorProfiles": 0,
     "missingApiProfiles": 0,
     "totalProfiles": 23,
-    "totalPlaytimeRows": 14675
+    "totalPlaytimeRows": 14676
   },
   "stats": {
-    "durationSeconds": 78.6,
+    "durationSeconds": 77.9,
     "targetWins": 2433,
     "uniqueProgressTargets": 2428,
     "libraryPlaytimeHits": 2419,
-    "cachedReuses": 2376,
-    "achievementSuccesses": 5,
+    "cachedReuses": 2375,
+    "achievementSuccesses": 6,
     "achievementErrors": 47,
     "cachedFallbacks": 47,
     "unlockBackfills": 0,
-    "activityEventsRecorded": 1,
+    "activityEventsRecorded": 2,
     "hltbTitlesRequested": 1309,
     "hltbResultsAvailable": 4068
   }
