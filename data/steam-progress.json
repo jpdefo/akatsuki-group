@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T00:11:44.905012+00:00",
+  "updatedAt": "2026-12-13T03:08:34.668658+00:00",
   "progress": [
     {
       "username": "BojanNS987",
@@ -41146,20 +41146,20 @@
       "appId": 2133760,
       "title": "Tiny Bookshop",
       "progressUrl": "https://steamcommunity.com/profiles/76561198039764534/stats/2133760/achievements/",
-      "playtimeHours": 15.9,
+      "playtimeHours": 16.77,
       "visible": true,
-      "earnedAchievements": 28,
+      "earnedAchievements": 29,
       "totalAchievements": 56,
-      "achievementPercent": 50,
+      "achievementPercent": 52,
       "playtimeSource": "steam-web-api",
       "playtimeVisible": true,
       "gamesVisible": true,
       "error": null,
       "firstAchievementUnlockAt": "2026-11-30T18:41:44+00:00",
-      "lastAchievementUnlockAt": "2026-12-12T00:46:51+00:00",
+      "lastAchievementUnlockAt": "2026-12-13T00:01:08+00:00",
       "unlockBurstCount": 0,
-      "achievementsPlaytimeHours": 15.9,
-      "lastPlaytimeChangeAt": "2026-12-12T01:34:27.981395+00:00"
+      "achievementsPlaytimeHours": 16.77,
+      "lastPlaytimeChangeAt": "2026-12-13T03:08:33.675990+00:00"
     },
     {
       "username": "Wintermute101",
@@ -78233,9 +78233,9 @@
   "activeOnly": true,
   "refreshedMonth": null,
   "refreshedScope": "all",
-  "libraryUpdatedAt": "2026-12-13T00:10:36.189955+00:00",
+  "libraryUpdatedAt": "2026-12-13T03:07:25.807571+00:00",
   "libraryStats": {
-    "durationSeconds": 9.96,
+    "durationSeconds": 9.73,
     "targetProfiles": 23,
     "refreshedProfiles": 23,
     "errorProfiles": 0,
@@ -78244,16 +78244,16 @@
     "totalPlaytimeRows": 14677
   },
   "stats": {
-    "durationSeconds": 78.7,
+    "durationSeconds": 78.61,
     "targetWins": 2433,
     "uniqueProgressTargets": 2428,
     "libraryPlaytimeHits": 2419,
-    "cachedReuses": 2377,
-    "achievementSuccesses": 4,
+    "cachedReuses": 2376,
+    "achievementSuccesses": 5,
     "achievementErrors": 47,
     "cachedFallbacks": 47,
     "unlockBackfills": 0,
-    "activityEventsRecorded": 0,
+    "activityEventsRecorded": 1,
     "hltbTitlesRequested": 1309,
     "hltbResultsAvailable": 4069
   }
