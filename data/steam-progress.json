@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T23:08:42.153940+00:00",
+  "updatedAt": "2026-12-13T23:51:42.598968+00:00",
   "progress": [
     {
       "username": "BojanNS987",
@@ -20493,19 +20493,19 @@
       "appId": 4358690,
       "title": "Graveyard Keeper 2",
       "progressUrl": "https://steamcommunity.com/profiles/76561197971221929/stats/4358690/achievements/",
-      "playtimeHours": 11.98,
+      "playtimeHours": 12.5,
       "visible": true,
-      "earnedAchievements": 5,
+      "earnedAchievements": 6,
       "totalAchievements": 38,
-      "achievementPercent": 13,
+      "achievementPercent": 16,
       "playtimeSource": "steam-web-api",
       "playtimeVisible": true,
       "gamesVisible": true,
       "error": null,
-      "achievementsPlaytimeHours": 11.98,
-      "lastPlaytimeChangeAt": "2026-12-13T23:08:40.625888+00:00",
+      "achievementsPlaytimeHours": 12.5,
+      "lastPlaytimeChangeAt": "2026-12-13T23:51:41.881625+00:00",
       "firstAchievementUnlockAt": "2026-12-08T15:50:42+00:00",
-      "lastAchievementUnlockAt": "2026-12-13T16:43:31+00:00",
+      "lastAchievementUnlockAt": "2026-12-13T23:41:44+00:00",
       "unlockBurstCount": 0
     },
     {
@@ -78239,9 +78239,9 @@
   "activeOnly": true,
   "refreshedMonth": null,
   "refreshedScope": "all",
-  "libraryUpdatedAt": "2026-12-13T23:07:28.800988+00:00",
+  "libraryUpdatedAt": "2026-12-13T23:50:40.525243+00:00",
   "libraryStats": {
-    "durationSeconds": 14.09,
+    "durationSeconds": 8.02,
     "targetProfiles": 23,
     "refreshedProfiles": 23,
     "errorProfiles": 0,
@@ -78250,16 +78250,16 @@
     "totalPlaytimeRows": 14678
   },
   "stats": {
-    "durationSeconds": 87.46,
+    "durationSeconds": 70.11,
     "targetWins": 2433,
     "uniqueProgressTargets": 2428,
     "libraryPlaytimeHits": 2419,
-    "cachedReuses": 2374,
-    "achievementSuccesses": 7,
+    "cachedReuses": 2376,
+    "achievementSuccesses": 5,
     "achievementErrors": 47,
     "cachedFallbacks": 47,
     "unlockBackfills": 0,
-    "activityEventsRecorded": 4,
+    "activityEventsRecorded": 1,
     "hltbTitlesRequested": 1309,
     "hltbResultsAvailable": 4069
   }
