@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T23:07:25.756136+00:00",
+  "updatedAt": "2026-12-13T00:10:36.189955+00:00",
   "apiEnabled": true,
   "refreshedScope": "all",
   "refreshedMonth": null,
@@ -72388,9 +72388,9 @@
       "username": "Koalala",
       "steamProfile": "https://steamcommunity.com/profiles/76561198065466175",
       "appId": 3527290,
-      "playtimeMinutes": 0,
-      "playtimeHours": 0.0,
-      "lastPlayedAt": null,
+      "playtimeMinutes": 30,
+      "playtimeHours": 0.5,
+      "lastPlayedAt": "2026-12-12T23:59:10+00:00",
       "source": "steam-web-api"
     },
     {
@@ -132309,7 +132309,7 @@
   ],
   "source": "steam-web-api",
   "stats": {
-    "durationSeconds": 10.52,
+    "durationSeconds": 9.96,
     "targetProfiles": 23,
     "refreshedProfiles": 23,
     "errorProfiles": 0,
