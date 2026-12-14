@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T23:51:42.598968+00:00",
+  "updatedAt": "2026-12-14T03:08:33.196171+00:00",
   "progress": [
     {
       "username": "BojanNS987",
@@ -20493,7 +20493,7 @@
       "appId": 4358690,
       "title": "Graveyard Keeper 2",
       "progressUrl": "https://steamcommunity.com/profiles/76561197971221929/stats/4358690/achievements/",
-      "playtimeHours": 12.5,
+      "playtimeHours": 13.58,
       "visible": true,
       "earnedAchievements": 6,
       "totalAchievements": 38,
@@ -20502,8 +20502,8 @@
       "playtimeVisible": true,
       "gamesVisible": true,
       "error": null,
-      "achievementsPlaytimeHours": 12.5,
-      "lastPlaytimeChangeAt": "2026-12-13T23:51:41.881625+00:00",
+      "achievementsPlaytimeHours": 13.58,
+      "lastPlaytimeChangeAt": "2026-12-14T03:08:31.936597+00:00",
       "firstAchievementUnlockAt": "2026-12-08T15:50:42+00:00",
       "lastAchievementUnlockAt": "2026-12-13T23:41:44+00:00",
       "unlockBurstCount": 0
@@ -38850,6 +38850,26 @@
       "unlockBurstCount": 3
     },
     {
+      "username": "Thedogma",
+      "steamProfile": "https://steamcommunity.com/profiles/76561198011705129",
+      "appId": 3751260,
+      "title": "The Blood of Dawnwalker",
+      "progressUrl": "https://steamcommunity.com/profiles/76561198011705129/stats/3751260/achievements/",
+      "playtimeHours": 0.5,
+      "visible": true,
+      "earnedAchievements": 0,
+      "totalAchievements": 46,
+      "achievementPercent": 0,
+      "playtimeSource": "steam-web-api",
+      "playtimeVisible": true,
+      "gamesVisible": true,
+      "error": null,
+      "firstAchievementUnlockAt": null,
+      "lastAchievementUnlockAt": null,
+      "unlockBurstCount": 0,
+      "achievementsPlaytimeHours": 0.5
+    },
+    {
       "username": "Wintermute101",
       "steamProfile": "https://steamcommunity.com/profiles/76561198039764534",
       "appId": 347800,
@@ -41152,20 +41172,20 @@
       "appId": 2133760,
       "title": "Tiny Bookshop",
       "progressUrl": "https://steamcommunity.com/profiles/76561198039764534/stats/2133760/achievements/",
-      "playtimeHours": 18.02,
+      "playtimeHours": 18.52,
       "visible": true,
-      "earnedAchievements": 30,
+      "earnedAchievements": 31,
       "totalAchievements": 56,
-      "achievementPercent": 54,
+      "achievementPercent": 55,
       "playtimeSource": "steam-web-api",
       "playtimeVisible": true,
       "gamesVisible": true,
       "error": null,
       "firstAchievementUnlockAt": "2026-11-30T18:41:44+00:00",
-      "lastAchievementUnlockAt": "2026-12-13T13:18:47+00:00",
+      "lastAchievementUnlockAt": "2026-12-13T23:39:32+00:00",
       "unlockBurstCount": 0,
-      "achievementsPlaytimeHours": 18.02,
-      "lastPlaytimeChangeAt": "2026-12-13T19:08:31.662818+00:00"
+      "achievementsPlaytimeHours": 18.52,
+      "lastPlaytimeChangeAt": "2026-12-14T03:08:32.185856+00:00"
     },
     {
       "username": "Wintermute101",
@@ -78233,15 +78253,22 @@
       "hltbHours": null,
       "matchedTitle": "",
       "url": ""
+    },
+    {
+      "title": "Fable",
+      "appId": 2769570,
+      "hltbHours": 12.43,
+      "matchedTitle": "Fable",
+      "url": "https://howlongtobeat.com/game/3311"
     }
   ],
   "steamApiEnabled": true,
   "activeOnly": true,
   "refreshedMonth": null,
   "refreshedScope": "all",
-  "libraryUpdatedAt": "2026-12-13T23:50:40.525243+00:00",
+  "libraryUpdatedAt": "2026-12-14T03:07:27.547925+00:00",
   "libraryStats": {
-    "durationSeconds": 8.02,
+    "durationSeconds": 7.31,
     "targetProfiles": 23,
     "refreshedProfiles": 23,
     "errorProfiles": 0,
@@ -78250,17 +78277,17 @@
     "totalPlaytimeRows": 14678
   },
   "stats": {
-    "durationSeconds": 70.11,
-    "targetWins": 2433,
-    "uniqueProgressTargets": 2428,
-    "libraryPlaytimeHits": 2419,
-    "cachedReuses": 2376,
-    "achievementSuccesses": 5,
+    "durationSeconds": 72.97,
+    "targetWins": 2434,
+    "uniqueProgressTargets": 2429,
+    "libraryPlaytimeHits": 2420,
+    "cachedReuses": 2375,
+    "achievementSuccesses": 7,
     "achievementErrors": 47,
     "cachedFallbacks": 47,
     "unlockBackfills": 0,
-    "activityEventsRecorded": 1,
+    "activityEventsRecorded": 2,
     "hltbTitlesRequested": 1309,
-    "hltbResultsAvailable": 4069
+    "hltbResultsAvailable": 4070
   }
 }

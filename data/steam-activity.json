@@ -1,8 +1,8 @@
 {
   "version": 2,
   "startedAt": "2026-05-08T05:43:18.780387+00:00",
-  "updatedAt": "2026-12-13T23:51:42.598968+00:00",
-  "lastRunAt": "2026-12-13T23:51:42.598968+00:00",
+  "updatedAt": "2026-12-14T03:08:33.196171+00:00",
+  "lastRunAt": "2026-12-14T03:08:33.196171+00:00",
   "games": {
     "https://steamcommunity.com/profiles/76561198295302795|1000794": {
       "username": "BojanNS987",
@@ -9183,6 +9183,21 @@
           "stopExact": false,
           "u1": "2026-12-13T23:41:44+00:00",
           "u2": "2026-12-13T23:41:44+00:00"
+        },
+        {
+          "at": "2026-12-14T03:08:33.196171+00:00",
+          "prevAt": "2026-12-13T23:51:42.598968+00:00",
+          "h": [
+            12.5,
+            13.58
+          ],
+          "a": [
+            6,
+            6
+          ],
+          "t": 38,
+          "stop": "2026-12-14T03:08:33.196171+00:00",
+          "stopExact": false
         }
       ]
     },
@@ -15876,6 +15891,15 @@
         }
       ]
     },
+    "https://steamcommunity.com/profiles/76561198011705129|3751260": {
+      "username": "Thedogma",
+      "steamProfile": "https://steamcommunity.com/profiles/76561198011705129",
+      "appId": 3751260,
+      "title": "The Blood of Dawnwalker",
+      "baselineHours": 0.5,
+      "baselineAchievements": 0,
+      "entries": []
+    },
     "https://steamcommunity.com/profiles/76561198039764534|361420": {
       "username": "Wintermute101",
       "steamProfile": "https://steamcommunity.com/profiles/76561198039764534",
@@ -17348,6 +17372,23 @@
           "t": 56,
           "stop": "2026-12-13T19:08:32.982250+00:00",
           "stopExact": false
+        },
+        {
+          "at": "2026-12-14T03:08:33.196171+00:00",
+          "prevAt": "2026-12-13T23:51:42.598968+00:00",
+          "h": [
+            18.02,
+            18.52
+          ],
+          "a": [
+            30,
+            31
+          ],
+          "t": 56,
+          "stop": "2026-12-14T03:08:33.196171+00:00",
+          "stopExact": false,
+          "u1": "2026-12-13T23:39:32+00:00",
+          "u2": "2026-12-13T23:39:32+00:00"
         }
       ]
     },
