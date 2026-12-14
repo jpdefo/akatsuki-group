@@ -1,8 +1,8 @@
 {
   "version": 2,
   "startedAt": "2026-05-08T05:43:18.780387+00:00",
-  "updatedAt": "2026-12-14T03:08:33.196171+00:00",
-  "lastRunAt": "2026-12-14T03:08:33.196171+00:00",
+  "updatedAt": "2026-12-14T03:58:26.164913+00:00",
+  "lastRunAt": "2026-12-14T03:58:26.164913+00:00",
   "games": {
     "https://steamcommunity.com/profiles/76561198295302795|1000794": {
       "username": "BojanNS987",
@@ -15898,7 +15898,23 @@
       "title": "The Blood of Dawnwalker",
       "baselineHours": 0.5,
       "baselineAchievements": 0,
-      "entries": []
+      "entries": [
+        {
+          "at": "2026-12-14T03:58:26.164913+00:00",
+          "prevAt": "2026-12-14T03:08:33.196171+00:00",
+          "h": [
+            0.5,
+            0.93
+          ],
+          "a": [
+            0,
+            0
+          ],
+          "t": 46,
+          "stop": "2026-12-14T03:58:26.164913+00:00",
+          "stopExact": false
+        }
+      ]
     },
     "https://steamcommunity.com/profiles/76561198039764534|361420": {
       "username": "Wintermute101",
