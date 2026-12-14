@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T14:18:18.135720+00:00",
+  "updatedAt": "2026-12-14T15:08:45.221809+00:00",
   "progress": [
     {
       "username": "BojanNS987",
@@ -2643,20 +2643,20 @@
       "title": "Cronos: The New Dawn",
       "progressUrl": "https://steamcommunity.com/profiles/76561198295302795/stats/2101960/achievements/",
       "visible": true,
-      "earnedAchievements": 29,
+      "earnedAchievements": 30,
       "totalAchievements": 68,
-      "achievementPercent": 43,
-      "playtimeHours": 14.5,
+      "achievementPercent": 44,
+      "playtimeHours": 14.95,
       "error": null,
       "playtimeSource": "steam-web-api",
       "playtimeVisible": true,
       "gamesVisible": true,
-      "achievementsPlaytimeHours": 14.5,
+      "achievementsPlaytimeHours": 14.95,
       "popThresholdMetAt": "2026-06-26T07:11:08.797382+00:00",
       "firstAchievementUnlockAt": "2026-03-27T10:30:16+00:00",
-      "lastAchievementUnlockAt": "2026-04-02T18:05:27+00:00",
+      "lastAchievementUnlockAt": "2026-12-14T14:29:24+00:00",
       "unlockBurstCount": 2,
-      "lastPlaytimeChangeAt": "2026-12-14T14:17:56.464792+00:00"
+      "lastPlaytimeChangeAt": "2026-12-14T15:08:22.985955+00:00"
     },
     {
       "username": "BojanNS987",
@@ -20494,7 +20494,7 @@
       "appId": 4358690,
       "title": "Graveyard Keeper 2",
       "progressUrl": "https://steamcommunity.com/profiles/76561197971221929/stats/4358690/achievements/",
-      "playtimeHours": 14.95,
+      "playtimeHours": 15.45,
       "visible": true,
       "earnedAchievements": 6,
       "totalAchievements": 38,
@@ -20503,8 +20503,8 @@
       "playtimeVisible": true,
       "gamesVisible": true,
       "error": null,
-      "achievementsPlaytimeHours": 14.95,
-      "lastPlaytimeChangeAt": "2026-12-14T14:18:17.014941+00:00",
+      "achievementsPlaytimeHours": 15.45,
+      "lastPlaytimeChangeAt": "2026-12-14T15:08:44.138361+00:00",
       "firstAchievementUnlockAt": "2026-12-08T15:50:42+00:00",
       "lastAchievementUnlockAt": "2026-12-13T23:41:44+00:00",
       "unlockBurstCount": 0
@@ -28258,7 +28258,7 @@
       "appId": 2277560,
       "title": "WUCHANG: Fallen Feathers",
       "progressUrl": "https://steamcommunity.com/profiles/76561198010348380/stats/2277560/achievements/",
-      "playtimeHours": 20.98,
+      "playtimeHours": 21.98,
       "visible": true,
       "earnedAchievements": 12,
       "totalAchievements": 40,
@@ -28267,8 +28267,8 @@
       "playtimeVisible": true,
       "gamesVisible": true,
       "error": null,
-      "achievementsPlaytimeHours": 20.98,
-      "lastPlaytimeChangeAt": "2026-12-14T14:18:16.822667+00:00",
+      "achievementsPlaytimeHours": 21.98,
+      "lastPlaytimeChangeAt": "2026-12-14T15:08:43.782605+00:00",
       "firstAchievementUnlockAt": "2026-12-08T13:04:49+00:00",
       "lastAchievementUnlockAt": "2026-12-14T12:58:36+00:00",
       "unlockBurstCount": 0,
@@ -41174,7 +41174,7 @@
       "appId": 2133760,
       "title": "Tiny Bookshop",
       "progressUrl": "https://steamcommunity.com/profiles/76561198039764534/stats/2133760/achievements/",
-      "playtimeHours": 19.02,
+      "playtimeHours": 19.52,
       "visible": true,
       "earnedAchievements": 34,
       "totalAchievements": 56,
@@ -41186,8 +41186,8 @@
       "firstAchievementUnlockAt": "2026-11-30T18:41:44+00:00",
       "lastAchievementUnlockAt": "2026-12-14T14:14:59+00:00",
       "unlockBurstCount": 0,
-      "achievementsPlaytimeHours": 19.02,
-      "lastPlaytimeChangeAt": "2026-12-14T14:18:17.259466+00:00"
+      "achievementsPlaytimeHours": 19.52,
+      "lastPlaytimeChangeAt": "2026-12-14T15:08:44.381443+00:00"
     },
     {
       "username": "Wintermute101",
@@ -78268,18 +78268,18 @@
   "activeOnly": true,
   "refreshedMonth": null,
   "refreshedScope": "all",
-  "libraryUpdatedAt": "2026-12-14T14:17:14.195733+00:00",
+  "libraryUpdatedAt": "2026-12-14T15:07:39.290916+00:00",
   "libraryStats": {
-    "durationSeconds": 8.35,
+    "durationSeconds": 9.93,
     "targetProfiles": 23,
     "refreshedProfiles": 23,
     "errorProfiles": 0,
     "missingApiProfiles": 0,
     "totalProfiles": 23,
-    "totalPlaytimeRows": 14679
+    "totalPlaytimeRows": 14680
   },
   "stats": {
-    "durationSeconds": 72.32,
+    "durationSeconds": 75.89,
     "targetWins": 2434,
     "uniqueProgressTargets": 2429,
     "libraryPlaytimeHits": 2420,
@@ -78288,7 +78288,7 @@
     "achievementErrors": 47,
     "cachedFallbacks": 47,
     "unlockBackfills": 0,
-    "activityEventsRecorded": 5,
+    "activityEventsRecorded": 4,
     "hltbTitlesRequested": 1309,
     "hltbResultsAvailable": 4070
   }
