@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T07:08:19.533237+00:00",
+  "updatedAt": "2026-12-15T10:17:35.824761+00:00",
   "progress": [
     {
       "username": "BojanNS987",
@@ -28259,19 +28259,19 @@
       "appId": 2277560,
       "title": "WUCHANG: Fallen Feathers",
       "progressUrl": "https://steamcommunity.com/profiles/76561198010348380/stats/2277560/achievements/",
-      "playtimeHours": 25.42,
+      "playtimeHours": 26.42,
       "visible": true,
-      "earnedAchievements": 16,
+      "earnedAchievements": 17,
       "totalAchievements": 40,
-      "achievementPercent": 40,
+      "achievementPercent": 42,
       "playtimeSource": "steam-web-api",
       "playtimeVisible": true,
       "gamesVisible": true,
       "error": null,
-      "achievementsPlaytimeHours": 25.42,
-      "lastPlaytimeChangeAt": "2026-12-14T23:08:39.229031+00:00",
+      "achievementsPlaytimeHours": 26.42,
+      "lastPlaytimeChangeAt": "2026-12-15T10:17:35.140957+00:00",
       "firstAchievementUnlockAt": "2026-12-08T13:04:49+00:00",
-      "lastAchievementUnlockAt": "2026-12-14T21:40:30+00:00",
+      "lastAchievementUnlockAt": "2026-12-15T09:50:29+00:00",
       "unlockBurstCount": 0,
       "popThresholdMetAt": "2026-12-09T18:08:00.922448+00:00"
     },
@@ -78274,9 +78274,9 @@
   "activeOnly": true,
   "refreshedMonth": null,
   "refreshedScope": "all",
-  "libraryUpdatedAt": "2026-12-15T07:07:21.907757+00:00",
+  "libraryUpdatedAt": "2026-12-15T10:16:32.721311+00:00",
   "libraryStats": {
-    "durationSeconds": 7.42,
+    "durationSeconds": 8.66,
     "targetProfiles": 23,
     "refreshedProfiles": 23,
     "errorProfiles": 0,
@@ -78285,16 +78285,16 @@
     "totalPlaytimeRows": 14680
   },
   "stats": {
-    "durationSeconds": 65.08,
+    "durationSeconds": 71.79,
     "targetWins": 2434,
     "uniqueProgressTargets": 2429,
     "libraryPlaytimeHits": 2420,
-    "cachedReuses": 2378,
-    "achievementSuccesses": 4,
+    "cachedReuses": 2377,
+    "achievementSuccesses": 5,
     "achievementErrors": 47,
     "cachedFallbacks": 47,
     "unlockBackfills": 0,
-    "activityEventsRecorded": 0,
+    "activityEventsRecorded": 1,
     "hltbTitlesRequested": 1309,
     "hltbResultsAvailable": 4070
   }
