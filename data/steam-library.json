@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T03:45:46.151548+00:00",
+  "updatedAt": "2026-12-16T06:04:52.707825+00:00",
   "apiEnabled": true,
   "refreshedScope": "all",
   "refreshedMonth": null,
@@ -23356,8 +23356,8 @@
       "username": "burntreynolds444",
       "steamProfile": "https://steamcommunity.com/profiles/76561198106145311",
       "appId": 1157390,
-      "playtimeMinutes": 153,
-      "playtimeHours": 2.55,
+      "playtimeMinutes": 257,
+      "playtimeHours": 4.28,
       "lastPlayedAt": null,
       "source": "steam-web-api"
     },
@@ -132345,7 +132345,7 @@
   ],
   "source": "steam-web-api",
   "stats": {
-    "durationSeconds": 10.37,
+    "durationSeconds": 7.04,
     "targetProfiles": 23,
     "refreshedProfiles": 23,
     "errorProfiles": 0,
