@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T03:08:29.622636+00:00",
+  "updatedAt": "2026-12-17T05:58:55.061731+00:00",
   "progress": [
     {
       "username": "BojanNS987",
@@ -7468,20 +7468,20 @@
       "appId": 1663850,
       "title": "REPLACED",
       "progressUrl": "https://steamcommunity.com/profiles/76561198106145311/stats/1663850/achievements/",
-      "playtimeHours": 13.13,
+      "playtimeHours": 13.97,
       "visible": true,
-      "earnedAchievements": 25,
+      "earnedAchievements": 27,
       "totalAchievements": 34,
-      "achievementPercent": 74,
+      "achievementPercent": 79,
       "playtimeSource": "steam-web-api",
       "playtimeVisible": true,
       "gamesVisible": true,
       "error": null,
       "firstAchievementUnlockAt": "2026-12-12T01:02:03+00:00",
-      "lastAchievementUnlockAt": "2026-12-17T02:53:02+00:00",
+      "lastAchievementUnlockAt": "2026-12-17T03:39:16+00:00",
       "unlockBurstCount": 2,
-      "achievementsPlaytimeHours": 13.13,
-      "lastPlaytimeChangeAt": "2026-12-17T03:08:28.741282+00:00",
+      "achievementsPlaytimeHours": 13.97,
+      "lastPlaytimeChangeAt": "2026-12-17T05:58:54.474372+00:00",
       "popThresholdMetAt": "2026-12-14T19:08:43.285988+00:00"
     },
     {
@@ -78299,9 +78299,9 @@
   "activeOnly": true,
   "refreshedMonth": null,
   "refreshedScope": "all",
-  "libraryUpdatedAt": "2026-12-17T03:07:27.108006+00:00",
+  "libraryUpdatedAt": "2026-12-17T05:57:59.148252+00:00",
   "libraryStats": {
-    "durationSeconds": 8.63,
+    "durationSeconds": 4.65,
     "targetProfiles": 23,
     "refreshedProfiles": 23,
     "errorProfiles": 0,
@@ -78310,7 +78310,7 @@
     "totalPlaytimeRows": 14683
   },
   "stats": {
-    "durationSeconds": 71.17,
+    "durationSeconds": 60.59,
     "targetWins": 2435,
     "uniqueProgressTargets": 2430,
     "libraryPlaytimeHits": 2421,
