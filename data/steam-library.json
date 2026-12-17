@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T11:07:06.623855+00:00",
+  "updatedAt": "2026-12-17T15:07:07.768300+00:00",
   "apiEnabled": true,
   "refreshedScope": "all",
   "refreshedMonth": null,
@@ -53614,8 +53614,8 @@
       "username": "Horseflesh",
       "steamProfile": "https://steamcommunity.com/profiles/76561197971221929",
       "appId": 784080,
-      "playtimeMinutes": 19720,
-      "playtimeHours": 328.67,
+      "playtimeMinutes": 19836,
+      "playtimeHours": 330.6,
       "lastPlayedAt": null,
       "source": "steam-web-api"
     },
@@ -88390,8 +88390,8 @@
       "username": "Millsshogun",
       "steamProfile": "https://steamcommunity.com/profiles/76561198075996214",
       "appId": 1030300,
-      "playtimeMinutes": 1024,
-      "playtimeHours": 17.07,
+      "playtimeMinutes": 1054,
+      "playtimeHours": 17.57,
       "lastPlayedAt": null,
       "source": "steam-web-api"
     },
@@ -88948,8 +88948,8 @@
       "username": "Millsshogun",
       "steamProfile": "https://steamcommunity.com/profiles/76561198075996214",
       "appId": 1794680,
-      "playtimeMinutes": 4372,
-      "playtimeHours": 72.87,
+      "playtimeMinutes": 4447,
+      "playtimeHours": 74.12,
       "lastPlayedAt": null,
       "source": "steam-web-api"
     },
@@ -113428,8 +113428,8 @@
       "username": "Wintermute101",
       "steamProfile": "https://steamcommunity.com/profiles/76561198039764534",
       "appId": 1868140,
-      "playtimeMinutes": 4797,
-      "playtimeHours": 79.95,
+      "playtimeMinutes": 4800,
+      "playtimeHours": 80.0,
       "lastPlayedAt": null,
       "source": "steam-web-api"
     },
@@ -113833,8 +113833,8 @@
       "username": "Wintermute101",
       "steamProfile": "https://steamcommunity.com/profiles/76561198039764534",
       "appId": 2868840,
-      "playtimeMinutes": 12398,
-      "playtimeHours": 206.63,
+      "playtimeMinutes": 12432,
+      "playtimeHours": 207.2,
       "lastPlayedAt": null,
       "source": "steam-web-api"
     },
@@ -132363,7 +132363,7 @@
   ],
   "source": "steam-web-api",
   "stats": {
-    "durationSeconds": 5.28,
+    "durationSeconds": 8.85,
     "targetProfiles": 23,
     "refreshedProfiles": 23,
     "errorProfiles": 0,
