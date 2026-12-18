@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T23:42:38.136802+00:00",
+  "updatedAt": "2026-12-18T03:07:44.323259+00:00",
   "apiEnabled": true,
   "refreshedScope": "all",
   "refreshedMonth": null,
@@ -19,7 +19,7 @@
       "steamId": "76561198073410742",
       "gamesVisible": true,
       "playtimeVisible": true,
-      "gameCount": 10583,
+      "gameCount": 10593,
       "error": null
     },
     {
@@ -132390,7 +132390,7 @@
   ],
   "source": "steam-web-api",
   "stats": {
-    "durationSeconds": 8.55,
+    "durationSeconds": 9.05,
     "targetProfiles": 23,
     "refreshedProfiles": 23,
     "errorProfiles": 0,
