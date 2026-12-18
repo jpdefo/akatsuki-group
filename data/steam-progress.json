@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T17:50:26.451495+00:00",
+  "updatedAt": "2026-12-18T19:08:43.044867+00:00",
   "progress": [
     {
       "username": "BojanNS987",
@@ -2873,7 +2873,7 @@
       "appId": 2333000,
       "title": "Silver Pines",
       "progressUrl": "https://steamcommunity.com/profiles/76561198295302795/stats/2333000/achievements/",
-      "playtimeHours": 2.55,
+      "playtimeHours": 2.8,
       "visible": true,
       "earnedAchievements": 3,
       "totalAchievements": 23,
@@ -2882,8 +2882,8 @@
       "playtimeVisible": true,
       "gamesVisible": true,
       "error": null,
-      "achievementsPlaytimeHours": 2.55,
-      "lastPlaytimeChangeAt": "2026-12-18T17:50:25.573757+00:00",
+      "achievementsPlaytimeHours": 2.8,
+      "lastPlaytimeChangeAt": "2026-12-18T19:08:41.773021+00:00",
       "firstAchievementUnlockAt": "2026-12-15T13:41:58+00:00",
       "lastAchievementUnlockAt": "2026-12-15T16:45:47+00:00",
       "unlockBurstCount": 2
@@ -3522,6 +3522,22 @@
       "firstAchievementUnlockAt": "2025-11-03T17:57:30+00:00",
       "lastAchievementUnlockAt": "2025-12-04T05:49:50+00:00",
       "unlockBurstCount": 0
+    },
+    {
+      "username": "BojanNS987",
+      "steamProfile": "https://steamcommunity.com/profiles/76561198295302795",
+      "appId": 3230960,
+      "title": "EXODUS",
+      "progressUrl": "https://steamcommunity.com/profiles/76561198295302795/stats/3230960/achievements/",
+      "playtimeHours": 0.0,
+      "visible": false,
+      "earnedAchievements": 0,
+      "totalAchievements": 0,
+      "achievementPercent": 0,
+      "playtimeSource": "steam-web-api",
+      "playtimeVisible": true,
+      "gamesVisible": true,
+      "error": "HTTP Error 400: Bad Request"
     },
     {
       "username": "BojanNS987",
@@ -32085,7 +32101,7 @@
       "appId": 1030300,
       "title": "Hollow Knight: Silksong",
       "progressUrl": "https://steamcommunity.com/profiles/76561198075996214/stats/1030300/achievements/",
-      "playtimeHours": 22.52,
+      "playtimeHours": 23.38,
       "visible": true,
       "earnedAchievements": 16,
       "totalAchievements": 56,
@@ -32094,8 +32110,8 @@
       "playtimeVisible": true,
       "gamesVisible": true,
       "error": null,
-      "achievementsPlaytimeHours": 22.52,
-      "lastPlaytimeChangeAt": "2026-12-18T15:03:31.142312+00:00",
+      "achievementsPlaytimeHours": 23.38,
+      "lastPlaytimeChangeAt": "2026-12-18T19:08:41.094751+00:00",
       "firstAchievementUnlockAt": "2026-12-12T10:01:17+00:00",
       "lastAchievementUnlockAt": "2026-12-17T22:35:57+00:00",
       "unlockBurstCount": 0,
@@ -78294,15 +78310,22 @@
       "hltbHours": 12.43,
       "matchedTitle": "Fable",
       "url": "https://howlongtobeat.com/game/3311"
+    },
+    {
+      "title": "EXODUS",
+      "appId": 3230960,
+      "hltbHours": null,
+      "matchedTitle": "",
+      "url": ""
     }
   ],
   "steamApiEnabled": true,
   "activeOnly": true,
   "refreshedMonth": null,
   "refreshedScope": "all",
-  "libraryUpdatedAt": "2026-12-18T17:49:23.868377+00:00",
+  "libraryUpdatedAt": "2026-12-18T19:07:32.463791+00:00",
   "libraryStats": {
-    "durationSeconds": 9.22,
+    "durationSeconds": 11.17,
     "targetProfiles": 23,
     "refreshedProfiles": 23,
     "errorProfiles": 0,
@@ -78311,17 +78334,17 @@
     "totalPlaytimeRows": 14687
   },
   "stats": {
-    "durationSeconds": 71.82,
-    "targetWins": 2435,
-    "uniqueProgressTargets": 2430,
-    "libraryPlaytimeHits": 2421,
-    "cachedReuses": 2376,
-    "achievementSuccesses": 7,
-    "achievementErrors": 47,
+    "durationSeconds": 81.77,
+    "targetWins": 2436,
+    "uniqueProgressTargets": 2431,
+    "libraryPlaytimeHits": 2422,
+    "cachedReuses": 2377,
+    "achievementSuccesses": 6,
+    "achievementErrors": 48,
     "cachedFallbacks": 47,
     "unlockBackfills": 0,
-    "activityEventsRecorded": 4,
-    "hltbTitlesRequested": 1309,
-    "hltbResultsAvailable": 4070
+    "activityEventsRecorded": 2,
+    "hltbTitlesRequested": 1310,
+    "hltbResultsAvailable": 4071
   }
 }
