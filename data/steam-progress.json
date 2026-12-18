@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T20:36:16.877352+00:00",
+  "updatedAt": "2026-12-18T23:08:31.431622+00:00",
   "progress": [
     {
       "username": "BojanNS987",
@@ -31316,7 +31316,7 @@
       "appId": 2358720,
       "title": "Black Myth: Wukong",
       "progressUrl": "https://steamcommunity.com/profiles/76561198092676316/stats/2358720/achievements/",
-      "playtimeHours": 4.27,
+      "playtimeHours": 6.77,
       "visible": true,
       "earnedAchievements": 0,
       "totalAchievements": 81,
@@ -31325,8 +31325,8 @@
       "playtimeVisible": true,
       "gamesVisible": true,
       "error": null,
-      "achievementsPlaytimeHours": 4.27,
-      "lastPlaytimeChangeAt": "2026-12-18T20:36:15.996309+00:00",
+      "achievementsPlaytimeHours": 6.77,
+      "lastPlaytimeChangeAt": "2026-12-18T23:08:30.047734+00:00",
       "firstAchievementUnlockAt": null,
       "lastAchievementUnlockAt": null,
       "unlockBurstCount": 0
@@ -38861,7 +38861,7 @@
       "appId": 1774580,
       "title": "STAR WARS Jedi: Survivor",
       "progressUrl": "https://steamcommunity.com/profiles/76561198011705129/stats/1774580/achievements/",
-      "playtimeHours": 8.8,
+      "playtimeHours": 10.9,
       "visible": true,
       "earnedAchievements": 10,
       "totalAchievements": 53,
@@ -38870,11 +38870,12 @@
       "playtimeVisible": true,
       "gamesVisible": true,
       "error": null,
-      "achievementsPlaytimeHours": 8.8,
+      "achievementsPlaytimeHours": 10.9,
       "popThresholdMetAt": "2026-10-22T10:44:44.560412+00:00",
       "firstAchievementUnlockAt": "2026-08-04T01:00:24+00:00",
       "lastAchievementUnlockAt": "2026-10-21T18:22:25+00:00",
-      "unlockBurstCount": 3
+      "unlockBurstCount": 3,
+      "lastPlaytimeChangeAt": "2026-12-18T23:08:29.643937+00:00"
     },
     {
       "username": "Thedogma",
@@ -38882,7 +38883,7 @@
       "appId": 3751260,
       "title": "The Blood of Dawnwalker",
       "progressUrl": "https://steamcommunity.com/profiles/76561198011705129/stats/3751260/achievements/",
-      "playtimeHours": 0.93,
+      "playtimeHours": 1.2,
       "visible": true,
       "earnedAchievements": 0,
       "totalAchievements": 46,
@@ -38894,8 +38895,8 @@
       "firstAchievementUnlockAt": null,
       "lastAchievementUnlockAt": null,
       "unlockBurstCount": 0,
-      "achievementsPlaytimeHours": 0.93,
-      "lastPlaytimeChangeAt": "2026-12-14T03:58:25.996327+00:00"
+      "achievementsPlaytimeHours": 1.2,
+      "lastPlaytimeChangeAt": "2026-12-18T23:08:30.797191+00:00"
     },
     {
       "username": "Wintermute101",
@@ -41602,7 +41603,7 @@
       "earnedAchievements": 0,
       "totalAchievements": 0,
       "achievementPercent": 0,
-      "playtimeHours": 209.62,
+      "playtimeHours": 210.32,
       "error": "HTTP Error 500: Internal Server Error",
       "playtimeSource": "steam-web-api",
       "playtimeVisible": true,
@@ -78323,9 +78324,9 @@
   "activeOnly": true,
   "refreshedMonth": null,
   "refreshedScope": "all",
-  "libraryUpdatedAt": "2026-12-18T20:35:17.419566+00:00",
+  "libraryUpdatedAt": "2026-12-18T23:07:25.784040+00:00",
   "libraryStats": {
-    "durationSeconds": 7.12,
+    "durationSeconds": 6.34,
     "targetProfiles": 23,
     "refreshedProfiles": 23,
     "errorProfiles": 0,
@@ -78334,16 +78335,16 @@
     "totalPlaytimeRows": 14687
   },
   "stats": {
-    "durationSeconds": 66.59,
+    "durationSeconds": 72.02,
     "targetWins": 2436,
     "uniqueProgressTargets": 2431,
     "libraryPlaytimeHits": 2422,
-    "cachedReuses": 2378,
-    "achievementSuccesses": 5,
+    "cachedReuses": 2376,
+    "achievementSuccesses": 7,
     "achievementErrors": 48,
     "cachedFallbacks": 48,
     "unlockBackfills": 0,
-    "activityEventsRecorded": 1,
+    "activityEventsRecorded": 4,
     "hltbTitlesRequested": 1310,
     "hltbResultsAvailable": 4071
   }
