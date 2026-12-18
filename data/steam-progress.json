@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T15:03:33.186513+00:00",
+  "updatedAt": "2026-12-18T15:08:23.525684+00:00",
   "progress": [
     {
       "username": "BojanNS987",
@@ -41586,7 +41586,7 @@
       "earnedAchievements": 0,
       "totalAchievements": 0,
       "achievementPercent": 0,
-      "playtimeHours": 208.77,
+      "playtimeHours": 209.1,
       "error": "HTTP Error 500: Internal Server Error",
       "playtimeSource": "steam-web-api",
       "playtimeVisible": true,
@@ -78300,9 +78300,9 @@
   "activeOnly": true,
   "refreshedMonth": null,
   "refreshedScope": "all",
-  "libraryUpdatedAt": "2026-12-18T15:02:21.575883+00:00",
+  "libraryUpdatedAt": "2026-12-18T15:07:22.969090+00:00",
   "libraryStats": {
-    "durationSeconds": 10.66,
+    "durationSeconds": 5.55,
     "targetProfiles": 23,
     "refreshedProfiles": 23,
     "errorProfiles": 0,
@@ -78311,16 +78311,16 @@
     "totalPlaytimeRows": 14687
   },
   "stats": {
-    "durationSeconds": 82.29,
+    "durationSeconds": 66.12,
     "targetWins": 2435,
     "uniqueProgressTargets": 2430,
     "libraryPlaytimeHits": 2421,
-    "cachedReuses": 2378,
-    "achievementSuccesses": 5,
+    "cachedReuses": 2379,
+    "achievementSuccesses": 4,
     "achievementErrors": 47,
     "cachedFallbacks": 47,
     "unlockBackfills": 0,
-    "activityEventsRecorded": 2,
+    "activityEventsRecorded": 1,
     "hltbTitlesRequested": 1309,
     "hltbResultsAvailable": 4070
   }
