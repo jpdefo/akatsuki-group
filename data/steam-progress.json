@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T23:08:29.084765+00:00",
+  "updatedAt": "2026-12-19T23:14:14.914706+00:00",
   "progress": [
     {
       "username": "BojanNS987",
@@ -38866,7 +38866,7 @@
       "appId": 1774580,
       "title": "STAR WARS Jedi: Survivor",
       "progressUrl": "https://steamcommunity.com/profiles/76561198011705129/stats/1774580/achievements/",
-      "playtimeHours": 11.9,
+      "playtimeHours": 12.08,
       "visible": true,
       "earnedAchievements": 10,
       "totalAchievements": 53,
@@ -38875,12 +38875,12 @@
       "playtimeVisible": true,
       "gamesVisible": true,
       "error": null,
-      "achievementsPlaytimeHours": 11.9,
+      "achievementsPlaytimeHours": 12.08,
       "popThresholdMetAt": "2026-10-22T10:44:44.560412+00:00",
       "firstAchievementUnlockAt": "2026-08-04T01:00:24+00:00",
       "lastAchievementUnlockAt": "2026-10-21T18:22:25+00:00",
       "unlockBurstCount": 3,
-      "lastPlaytimeChangeAt": "2026-12-19T23:08:27.720242+00:00"
+      "lastPlaytimeChangeAt": "2026-12-19T23:14:13.024423+00:00"
     },
     {
       "username": "Thedogma",
@@ -78329,9 +78329,9 @@
   "activeOnly": true,
   "refreshedMonth": null,
   "refreshedScope": "all",
-  "libraryUpdatedAt": "2026-12-19T23:07:24.862574+00:00",
+  "libraryUpdatedAt": "2026-12-19T23:13:07.497654+00:00",
   "libraryStats": {
-    "durationSeconds": 6.03,
+    "durationSeconds": 9.77,
     "targetProfiles": 23,
     "refreshedProfiles": 23,
     "errorProfiles": 0,
@@ -78340,16 +78340,16 @@
     "totalPlaytimeRows": 14693
   },
   "stats": {
-    "durationSeconds": 70.29,
+    "durationSeconds": 77.21,
     "targetWins": 2436,
     "uniqueProgressTargets": 2431,
     "libraryPlaytimeHits": 2422,
-    "cachedReuses": 2376,
-    "achievementSuccesses": 7,
+    "cachedReuses": 2378,
+    "achievementSuccesses": 5,
     "achievementErrors": 48,
     "cachedFallbacks": 48,
     "unlockBackfills": 0,
-    "activityEventsRecorded": 4,
+    "activityEventsRecorded": 1,
     "hltbTitlesRequested": 1310,
     "hltbResultsAvailable": 4071
   }
