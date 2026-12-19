@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T19:52:00.812510+00:00",
+  "updatedAt": "2026-12-19T23:07:24.862574+00:00",
   "apiEnabled": true,
   "refreshedScope": "all",
   "refreshedMonth": null,
@@ -91,7 +91,7 @@
       "steamId": "76561198065466175",
       "gamesVisible": true,
       "playtimeVisible": true,
-      "gameCount": 9023,
+      "gameCount": 9027,
       "error": null
     },
     {
@@ -25912,8 +25912,8 @@
       "username": "burntreynolds444",
       "steamProfile": "https://steamcommunity.com/profiles/76561198106145311",
       "appId": 2001760,
-      "playtimeMinutes": 215,
-      "playtimeHours": 3.58,
+      "playtimeMinutes": 305,
+      "playtimeHours": 5.08,
       "lastPlayedAt": null,
       "source": "steam-web-api"
     },
@@ -37531,8 +37531,8 @@
       "username": "chOOkity",
       "steamProfile": "https://steamcommunity.com/profiles/76561197994366772",
       "appId": 2651280,
-      "playtimeMinutes": 1838,
-      "playtimeHours": 30.63,
+      "playtimeMinutes": 1893,
+      "playtimeHours": 31.55,
       "lastPlayedAt": null,
       "source": "steam-web-api"
     },
@@ -41545,8 +41545,8 @@
       "username": "Drain",
       "steamProfile": "https://steamcommunity.com/profiles/76561197970556600",
       "appId": 1808500,
-      "playtimeMinutes": 32563,
-      "playtimeHours": 542.72,
+      "playtimeMinutes": 32652,
+      "playtimeHours": 544.2,
       "lastPlayedAt": null,
       "source": "steam-web-api"
     },
@@ -69768,6 +69768,15 @@
     {
       "username": "Koalala",
       "steamProfile": "https://steamcommunity.com/profiles/76561198065466175",
+      "appId": 1082430,
+      "playtimeMinutes": 0,
+      "playtimeHours": 0.0,
+      "lastPlayedAt": null,
+      "source": "steam-web-api"
+    },
+    {
+      "username": "Koalala",
+      "steamProfile": "https://steamcommunity.com/profiles/76561198065466175",
       "appId": 1084640,
       "playtimeMinutes": 0,
       "playtimeHours": 0.0,
@@ -84763,8 +84772,8 @@
       "username": "leniu",
       "steamProfile": "https://steamcommunity.com/profiles/76561198092676316",
       "appId": 1371720,
-      "playtimeMinutes": 309,
-      "playtimeHours": 5.15,
+      "playtimeMinutes": 369,
+      "playtimeHours": 6.15,
       "lastPlayedAt": null,
       "source": "steam-web-api"
     },
@@ -88471,8 +88480,8 @@
       "username": "Millsshogun",
       "steamProfile": "https://steamcommunity.com/profiles/76561198075996214",
       "appId": 1030300,
-      "playtimeMinutes": 1460,
-      "playtimeHours": 24.33,
+      "playtimeMinutes": 1506,
+      "playtimeHours": 25.1,
       "lastPlayedAt": null,
       "source": "steam-web-api"
     },
@@ -109135,8 +109144,8 @@
       "username": "Thedogma",
       "steamProfile": "https://steamcommunity.com/profiles/76561198011705129",
       "appId": 1774580,
-      "playtimeMinutes": 654,
-      "playtimeHours": 10.9,
+      "playtimeMinutes": 714,
+      "playtimeHours": 11.9,
       "lastPlayedAt": null,
       "source": "steam-web-api"
     },
@@ -113914,8 +113923,8 @@
       "username": "Wintermute101",
       "steamProfile": "https://steamcommunity.com/profiles/76561198039764534",
       "appId": 2868840,
-      "playtimeMinutes": 12769,
-      "playtimeHours": 212.82,
+      "playtimeMinutes": 12794,
+      "playtimeHours": 213.23,
       "lastPlayedAt": null,
       "source": "steam-web-api"
     },
@@ -132444,12 +132453,12 @@
   ],
   "source": "steam-web-api",
   "stats": {
-    "durationSeconds": 5.48,
+    "durationSeconds": 6.03,
     "targetProfiles": 23,
     "refreshedProfiles": 23,
     "errorProfiles": 0,
     "missingApiProfiles": 0,
     "totalProfiles": 23,
-    "totalPlaytimeRows": 14692
+    "totalPlaytimeRows": 14693
   }
 }
