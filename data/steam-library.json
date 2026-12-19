@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T10:12:24.826898+00:00",
+  "updatedAt": "2026-12-19T11:07:23.858533+00:00",
   "apiEnabled": true,
   "refreshedScope": "all",
   "refreshedMonth": null,
@@ -37531,8 +37531,8 @@
       "username": "chOOkity",
       "steamProfile": "https://steamcommunity.com/profiles/76561197994366772",
       "appId": 2651280,
-      "playtimeMinutes": 1790,
-      "playtimeHours": 29.83,
+      "playtimeMinutes": 1808,
+      "playtimeHours": 30.13,
       "lastPlayedAt": null,
       "source": "steam-web-api"
     },
@@ -132408,7 +132408,7 @@
   ],
   "source": "steam-web-api",
   "stats": {
-    "durationSeconds": 4.47,
+    "durationSeconds": 7.89,
     "targetProfiles": 23,
     "refreshedProfiles": 23,
     "errorProfiles": 0,
