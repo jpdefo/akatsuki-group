@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T03:08:40.834617+00:00",
+  "updatedAt": "2026-12-19T05:20:35.845522+00:00",
   "progress": [
     {
       "username": "BojanNS987",
@@ -7814,7 +7814,7 @@
       "appId": 2001760,
       "title": "Beast of Reincarnation",
       "progressUrl": "https://steamcommunity.com/profiles/76561198106145311/stats/2001760/achievements/",
-      "playtimeHours": 3.45,
+      "playtimeHours": 3.58,
       "visible": true,
       "earnedAchievements": 0,
       "totalAchievements": 46,
@@ -7823,7 +7823,11 @@
       "playtimeVisible": true,
       "gamesVisible": true,
       "error": null,
-      "achievementsPlaytimeHours": 3.45
+      "achievementsPlaytimeHours": 3.58,
+      "lastPlaytimeChangeAt": "2026-12-19T05:20:34.039148+00:00",
+      "firstAchievementUnlockAt": null,
+      "lastAchievementUnlockAt": null,
+      "unlockBurstCount": 0
     },
     {
       "username": "burntreynolds444",
@@ -78324,9 +78328,9 @@
   "activeOnly": true,
   "refreshedMonth": null,
   "refreshedScope": "all",
-  "libraryUpdatedAt": "2026-12-19T03:07:30.371745+00:00",
+  "libraryUpdatedAt": "2026-12-19T05:19:19.630432+00:00",
   "libraryStats": {
-    "durationSeconds": 10.82,
+    "durationSeconds": 10.12,
     "targetProfiles": 23,
     "refreshedProfiles": 23,
     "errorProfiles": 0,
@@ -78335,7 +78339,7 @@
     "totalPlaytimeRows": 14688
   },
   "stats": {
-    "durationSeconds": 81.31,
+    "durationSeconds": 86.36,
     "targetWins": 2436,
     "uniqueProgressTargets": 2431,
     "libraryPlaytimeHits": 2422,
