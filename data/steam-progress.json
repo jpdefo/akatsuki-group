@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T14:15:32.887261+00:00",
+  "updatedAt": "2026-12-19T15:08:18.016094+00:00",
   "progress": [
     {
       "username": "BojanNS987",
@@ -41331,7 +41331,7 @@
       "appId": 2272360,
       "title": "Warhammer 40,000: Dawn of War IV",
       "progressUrl": "https://steamcommunity.com/profiles/76561198039764534/stats/2272360/achievements/",
-      "playtimeHours": 8.17,
+      "playtimeHours": 8.45,
       "visible": true,
       "earnedAchievements": 8,
       "totalAchievements": 43,
@@ -41340,11 +41340,11 @@
       "playtimeVisible": true,
       "gamesVisible": true,
       "error": null,
-      "lastPlaytimeChangeAt": "2026-12-17T23:08:36.386107+00:00",
+      "lastPlaytimeChangeAt": "2026-12-19T15:08:17.321325+00:00",
       "firstAchievementUnlockAt": "2026-12-03T21:13:31+00:00",
       "lastAchievementUnlockAt": "2026-12-17T20:53:41+00:00",
       "unlockBurstCount": 3,
-      "achievementsPlaytimeHours": 8.17
+      "achievementsPlaytimeHours": 8.45
     },
     {
       "username": "Wintermute101",
@@ -78328,9 +78328,9 @@
   "activeOnly": true,
   "refreshedMonth": null,
   "refreshedScope": "all",
-  "libraryUpdatedAt": "2026-12-19T14:14:24.651251+00:00",
+  "libraryUpdatedAt": "2026-12-19T15:07:24.814129+00:00",
   "libraryStats": {
-    "durationSeconds": 9.81,
+    "durationSeconds": 5.02,
     "targetProfiles": 23,
     "refreshedProfiles": 23,
     "errorProfiles": 0,
@@ -78339,12 +78339,12 @@
     "totalPlaytimeRows": 14688
   },
   "stats": {
-    "durationSeconds": 78.07,
+    "durationSeconds": 58.25,
     "targetWins": 2436,
     "uniqueProgressTargets": 2431,
     "libraryPlaytimeHits": 2422,
-    "cachedReuses": 2379,
-    "achievementSuccesses": 4,
+    "cachedReuses": 2378,
+    "achievementSuccesses": 5,
     "achievementErrors": 48,
     "cachedFallbacks": 48,
     "unlockBackfills": 0,
