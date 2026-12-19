@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T23:47:32.339209+00:00",
+  "updatedAt": "2026-12-19T03:08:40.834617+00:00",
   "progress": [
     {
       "username": "BojanNS987",
@@ -31316,7 +31316,7 @@
       "appId": 2358720,
       "title": "Black Myth: Wukong",
       "progressUrl": "https://steamcommunity.com/profiles/76561198092676316/stats/2358720/achievements/",
-      "playtimeHours": 7.37,
+      "playtimeHours": 7.63,
       "visible": true,
       "earnedAchievements": 0,
       "totalAchievements": 81,
@@ -31325,8 +31325,8 @@
       "playtimeVisible": true,
       "gamesVisible": true,
       "error": null,
-      "achievementsPlaytimeHours": 7.37,
-      "lastPlaytimeChangeAt": "2026-12-18T23:47:31.353946+00:00",
+      "achievementsPlaytimeHours": 7.63,
+      "lastPlaytimeChangeAt": "2026-12-19T03:08:39.297958+00:00",
       "firstAchievementUnlockAt": null,
       "lastAchievementUnlockAt": null,
       "unlockBurstCount": 0
@@ -78324,9 +78324,9 @@
   "activeOnly": true,
   "refreshedMonth": null,
   "refreshedScope": "all",
-  "libraryUpdatedAt": "2026-12-18T23:46:30.122865+00:00",
+  "libraryUpdatedAt": "2026-12-19T03:07:30.371745+00:00",
   "libraryStats": {
-    "durationSeconds": 8.42,
+    "durationSeconds": 10.82,
     "targetProfiles": 23,
     "refreshedProfiles": 23,
     "errorProfiles": 0,
@@ -78335,7 +78335,7 @@
     "totalPlaytimeRows": 14688
   },
   "stats": {
-    "durationSeconds": 70.66,
+    "durationSeconds": 81.31,
     "targetWins": 2436,
     "uniqueProgressTargets": 2431,
     "libraryPlaytimeHits": 2422,
