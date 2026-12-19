@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T15:07:24.814129+00:00",
+  "updatedAt": "2026-12-19T17:15:05.166070+00:00",
   "apiEnabled": true,
   "refreshedScope": "all",
   "refreshedMonth": null,
@@ -113878,8 +113878,8 @@
       "username": "Wintermute101",
       "steamProfile": "https://steamcommunity.com/profiles/76561198039764534",
       "appId": 2868840,
-      "playtimeMinutes": 12695,
-      "playtimeHours": 211.58,
+      "playtimeMinutes": 12704,
+      "playtimeHours": 211.73,
       "lastPlayedAt": null,
       "source": "steam-web-api"
     },
@@ -132408,7 +132408,7 @@
   ],
   "source": "steam-web-api",
   "stats": {
-    "durationSeconds": 5.02,
+    "durationSeconds": 8.95,
     "targetProfiles": 23,
     "refreshedProfiles": 23,
     "errorProfiles": 0,
