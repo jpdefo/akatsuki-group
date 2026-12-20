@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T11:07:27.458714+00:00",
+  "updatedAt": "2026-12-20T14:35:19.242417+00:00",
   "apiEnabled": true,
   "refreshedScope": "all",
   "refreshedMonth": null,
@@ -28,7 +28,7 @@
       "steamId": "76561198106145311",
       "gamesVisible": true,
       "playtimeVisible": true,
-      "gameCount": 18480,
+      "gameCount": 18481,
       "error": null
     },
     {
@@ -82,7 +82,7 @@
       "steamId": "76561198043996154",
       "gamesVisible": true,
       "playtimeVisible": true,
-      "gameCount": 6590,
+      "gameCount": 6591,
       "error": null
     },
     {
@@ -91,7 +91,7 @@
       "steamId": "76561198065466175",
       "gamesVisible": true,
       "playtimeVisible": true,
-      "gameCount": 9027,
+      "gameCount": 9028,
       "error": null
     },
     {
@@ -25525,8 +25525,8 @@
       "username": "burntreynolds444",
       "steamProfile": "https://steamcommunity.com/profiles/76561198106145311",
       "appId": 1771300,
-      "playtimeMinutes": 3957,
-      "playtimeHours": 65.95,
+      "playtimeMinutes": 4040,
+      "playtimeHours": 67.33,
       "lastPlayedAt": null,
       "source": "steam-web-api"
     },
@@ -86374,8 +86374,8 @@
       "username": "leniu",
       "steamProfile": "https://steamcommunity.com/profiles/76561198092676316",
       "appId": 3280350,
-      "playtimeMinutes": 4238,
-      "playtimeHours": 70.63,
+      "playtimeMinutes": 4448,
+      "playtimeHours": 74.13,
       "lastPlayedAt": null,
       "source": "steam-web-api"
     },
@@ -113932,8 +113932,8 @@
       "username": "Wintermute101",
       "steamProfile": "https://steamcommunity.com/profiles/76561198039764534",
       "appId": 2868840,
-      "playtimeMinutes": 12820,
-      "playtimeHours": 213.67,
+      "playtimeMinutes": 12846,
+      "playtimeHours": 214.1,
       "lastPlayedAt": null,
       "source": "steam-web-api"
     },
@@ -132462,7 +132462,7 @@
   ],
   "source": "steam-web-api",
   "stats": {
-    "durationSeconds": 8.48,
+    "durationSeconds": 5.26,
     "targetProfiles": 23,
     "refreshedProfiles": 23,
     "errorProfiles": 0,

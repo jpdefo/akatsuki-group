@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T11:08:26.070227+00:00",
+  "updatedAt": "2026-12-20T14:36:18.800728+00:00",
   "progress": [
     {
       "username": "BojanNS987",
@@ -7626,7 +7626,7 @@
       "appId": 1771300,
       "title": "Kingdom Come: Deliverance II",
       "progressUrl": "https://steamcommunity.com/profiles/76561198106145311/stats/1771300/achievements/",
-      "playtimeHours": 65.95,
+      "playtimeHours": 67.33,
       "visible": true,
       "earnedAchievements": 8,
       "totalAchievements": 83,
@@ -7635,11 +7635,11 @@
       "playtimeVisible": true,
       "gamesVisible": true,
       "error": null,
-      "achievementsPlaytimeHours": 65.95,
+      "achievementsPlaytimeHours": 67.33,
       "firstAchievementUnlockAt": "2026-11-23T16:37:21+00:00",
       "lastAchievementUnlockAt": "2026-12-13T17:17:58+00:00",
       "unlockBurstCount": 0,
-      "lastPlaytimeChangeAt": "2026-12-13T19:08:30.210441+00:00",
+      "lastPlaytimeChangeAt": "2026-12-20T14:36:17.894155+00:00",
       "popThresholdMetAt": "2026-12-13T19:08:32.981463+00:00"
     },
     {
@@ -31791,21 +31791,21 @@
       "appId": 3280350,
       "title": "DEATH STRANDING 2: ON THE BEACH",
       "progressUrl": "https://steamcommunity.com/profiles/76561198092676316/stats/3280350/achievements/",
-      "playtimeHours": 70.63,
+      "playtimeHours": 74.13,
       "visible": true,
-      "earnedAchievements": 32,
+      "earnedAchievements": 35,
       "totalAchievements": 55,
-      "achievementPercent": 58,
+      "achievementPercent": 64,
       "playtimeSource": "steam-web-api",
       "playtimeVisible": true,
       "gamesVisible": true,
       "error": null,
-      "achievementsPlaytimeHours": 70.63,
+      "achievementsPlaytimeHours": 74.13,
       "popThresholdMetAt": "2026-11-13T13:30:51.155849+00:00",
       "firstAchievementUnlockAt": "2026-11-11T09:45:53+00:00",
-      "lastAchievementUnlockAt": "2026-12-12T14:08:54+00:00",
+      "lastAchievementUnlockAt": "2026-12-20T13:54:58+00:00",
       "unlockBurstCount": 2,
-      "lastPlaytimeChangeAt": "2026-12-14T21:19:14.508148+00:00"
+      "lastPlaytimeChangeAt": "2026-12-20T14:36:17.743784+00:00"
     },
     {
       "username": "leniu",
@@ -41608,7 +41608,7 @@
       "earnedAchievements": 0,
       "totalAchievements": 0,
       "achievementPercent": 0,
-      "playtimeHours": 213.67,
+      "playtimeHours": 214.1,
       "error": "HTTP Error 500: Internal Server Error",
       "playtimeSource": "steam-web-api",
       "playtimeVisible": true,
@@ -78329,9 +78329,9 @@
   "activeOnly": true,
   "refreshedMonth": null,
   "refreshedScope": "all",
-  "libraryUpdatedAt": "2026-12-20T11:07:27.458714+00:00",
+  "libraryUpdatedAt": "2026-12-20T14:35:19.242417+00:00",
   "libraryStats": {
-    "durationSeconds": 8.48,
+    "durationSeconds": 5.26,
     "targetProfiles": 23,
     "refreshedProfiles": 23,
     "errorProfiles": 0,
@@ -78340,16 +78340,16 @@
     "totalPlaytimeRows": 14694
   },
   "stats": {
-    "durationSeconds": 67.12,
+    "durationSeconds": 64.85,
     "targetWins": 2436,
     "uniqueProgressTargets": 2431,
     "libraryPlaytimeHits": 2422,
-    "cachedReuses": 2379,
-    "achievementSuccesses": 4,
+    "cachedReuses": 2377,
+    "achievementSuccesses": 6,
     "achievementErrors": 48,
     "cachedFallbacks": 48,
     "unlockBackfills": 0,
-    "activityEventsRecorded": 0,
+    "activityEventsRecorded": 3,
     "hltbTitlesRequested": 1310,
     "hltbResultsAvailable": 4071
   }
