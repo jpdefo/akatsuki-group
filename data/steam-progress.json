@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T14:36:18.800728+00:00",
+  "updatedAt": "2026-12-20T15:08:24.693961+00:00",
   "progress": [
     {
       "username": "BojanNS987",
@@ -31791,7 +31791,7 @@
       "appId": 3280350,
       "title": "DEATH STRANDING 2: ON THE BEACH",
       "progressUrl": "https://steamcommunity.com/profiles/76561198092676316/stats/3280350/achievements/",
-      "playtimeHours": 74.13,
+      "playtimeHours": 74.63,
       "visible": true,
       "earnedAchievements": 35,
       "totalAchievements": 55,
@@ -31800,12 +31800,12 @@
       "playtimeVisible": true,
       "gamesVisible": true,
       "error": null,
-      "achievementsPlaytimeHours": 74.13,
+      "achievementsPlaytimeHours": 74.63,
       "popThresholdMetAt": "2026-11-13T13:30:51.155849+00:00",
       "firstAchievementUnlockAt": "2026-11-11T09:45:53+00:00",
       "lastAchievementUnlockAt": "2026-12-20T13:54:58+00:00",
       "unlockBurstCount": 2,
-      "lastPlaytimeChangeAt": "2026-12-20T14:36:17.743784+00:00"
+      "lastPlaytimeChangeAt": "2026-12-20T15:08:23.663118+00:00"
     },
     {
       "username": "leniu",
@@ -32106,7 +32106,7 @@
       "appId": 1030300,
       "title": "Hollow Knight: Silksong",
       "progressUrl": "https://steamcommunity.com/profiles/76561198075996214/stats/1030300/achievements/",
-      "playtimeHours": 25.1,
+      "playtimeHours": 25.55,
       "visible": true,
       "earnedAchievements": 18,
       "totalAchievements": 56,
@@ -32115,8 +32115,8 @@
       "playtimeVisible": true,
       "gamesVisible": true,
       "error": null,
-      "achievementsPlaytimeHours": 25.1,
-      "lastPlaytimeChangeAt": "2026-12-19T23:08:27.881611+00:00",
+      "achievementsPlaytimeHours": 25.55,
+      "lastPlaytimeChangeAt": "2026-12-20T15:08:23.843379+00:00",
       "firstAchievementUnlockAt": "2026-12-12T10:01:17+00:00",
       "lastAchievementUnlockAt": "2026-12-19T18:29:35+00:00",
       "unlockBurstCount": 0,
@@ -41608,7 +41608,7 @@
       "earnedAchievements": 0,
       "totalAchievements": 0,
       "achievementPercent": 0,
-      "playtimeHours": 214.1,
+      "playtimeHours": 214.23,
       "error": "HTTP Error 500: Internal Server Error",
       "playtimeSource": "steam-web-api",
       "playtimeVisible": true,
@@ -78329,9 +78329,9 @@
   "activeOnly": true,
   "refreshedMonth": null,
   "refreshedScope": "all",
-  "libraryUpdatedAt": "2026-12-20T14:35:19.242417+00:00",
+  "libraryUpdatedAt": "2026-12-20T15:07:26.715240+00:00",
   "libraryStats": {
-    "durationSeconds": 5.26,
+    "durationSeconds": 4.46,
     "targetProfiles": 23,
     "refreshedProfiles": 23,
     "errorProfiles": 0,
@@ -78340,7 +78340,7 @@
     "totalPlaytimeRows": 14694
   },
   "stats": {
-    "durationSeconds": 64.85,
+    "durationSeconds": 62.47,
     "targetWins": 2436,
     "uniqueProgressTargets": 2431,
     "libraryPlaytimeHits": 2422,
