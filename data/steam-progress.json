@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T19:08:27.899250+00:00",
+  "updatedAt": "2026-12-20T20:09:36.436865+00:00",
   "progress": [
     {
       "username": "BojanNS987",
@@ -7626,7 +7626,7 @@
       "appId": 1771300,
       "title": "Kingdom Come: Deliverance II",
       "progressUrl": "https://steamcommunity.com/profiles/76561198106145311/stats/1771300/achievements/",
-      "playtimeHours": 67.83,
+      "playtimeHours": 68.57,
       "visible": true,
       "earnedAchievements": 8,
       "totalAchievements": 83,
@@ -7635,11 +7635,11 @@
       "playtimeVisible": true,
       "gamesVisible": true,
       "error": null,
-      "achievementsPlaytimeHours": 67.83,
+      "achievementsPlaytimeHours": 68.57,
       "firstAchievementUnlockAt": "2026-11-23T16:37:21+00:00",
       "lastAchievementUnlockAt": "2026-12-13T17:17:58+00:00",
       "unlockBurstCount": 0,
-      "lastPlaytimeChangeAt": "2026-12-20T19:08:26.710859+00:00",
+      "lastPlaytimeChangeAt": "2026-12-20T20:09:34.957063+00:00",
       "popThresholdMetAt": "2026-12-13T19:08:32.981463+00:00"
     },
     {
@@ -41608,7 +41608,7 @@
       "earnedAchievements": 0,
       "totalAchievements": 0,
       "achievementPercent": 0,
-      "playtimeHours": 214.7,
+      "playtimeHours": 215.17,
       "error": "HTTP Error 500: Internal Server Error",
       "playtimeSource": "steam-web-api",
       "playtimeVisible": true,
@@ -78329,9 +78329,9 @@
   "activeOnly": true,
   "refreshedMonth": null,
   "refreshedScope": "all",
-  "libraryUpdatedAt": "2026-12-20T19:07:28.073777+00:00",
+  "libraryUpdatedAt": "2026-12-20T20:08:32.982227+00:00",
   "libraryStats": {
-    "durationSeconds": 9.51,
+    "durationSeconds": 9.85,
     "targetProfiles": 23,
     "refreshedProfiles": 23,
     "errorProfiles": 0,
@@ -78340,16 +78340,16 @@
     "totalPlaytimeRows": 14694
   },
   "stats": {
-    "durationSeconds": 69.36,
+    "durationSeconds": 73.32,
     "targetWins": 2436,
     "uniqueProgressTargets": 2431,
     "libraryPlaytimeHits": 2422,
-    "cachedReuses": 2376,
-    "achievementSuccesses": 7,
+    "cachedReuses": 2378,
+    "achievementSuccesses": 5,
     "achievementErrors": 48,
     "cachedFallbacks": 48,
     "unlockBackfills": 0,
-    "activityEventsRecorded": 4,
+    "activityEventsRecorded": 2,
     "hltbTitlesRequested": 1310,
     "hltbResultsAvailable": 4071
   }
