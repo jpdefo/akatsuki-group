@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T19:08:29.634496+00:00",
+  "updatedAt": "2026-12-21T21:16:44.304930+00:00",
   "progress": [
     {
       "username": "BojanNS987",
@@ -32106,7 +32106,7 @@
       "appId": 1030300,
       "title": "Hollow Knight: Silksong",
       "progressUrl": "https://steamcommunity.com/profiles/76561198075996214/stats/1030300/achievements/",
-      "playtimeHours": 27.75,
+      "playtimeHours": 28.75,
       "visible": true,
       "earnedAchievements": 21,
       "totalAchievements": 56,
@@ -32115,8 +32115,8 @@
       "playtimeVisible": true,
       "gamesVisible": true,
       "error": null,
-      "achievementsPlaytimeHours": 27.75,
-      "lastPlaytimeChangeAt": "2026-12-21T19:08:28.114715+00:00",
+      "achievementsPlaytimeHours": 28.75,
+      "lastPlaytimeChangeAt": "2026-12-21T21:16:42.735627+00:00",
       "firstAchievementUnlockAt": "2026-12-12T10:01:17+00:00",
       "lastAchievementUnlockAt": "2026-12-21T18:53:07+00:00",
       "unlockBurstCount": 0,
@@ -41608,7 +41608,7 @@
       "earnedAchievements": 0,
       "totalAchievements": 0,
       "achievementPercent": 0,
-      "playtimeHours": 215.72,
+      "playtimeHours": 216.02,
       "error": "HTTP Error 500: Internal Server Error",
       "playtimeSource": "steam-web-api",
       "playtimeVisible": true,
@@ -78330,9 +78330,9 @@
   "activeOnly": true,
   "refreshedMonth": null,
   "refreshedScope": "all",
-  "libraryUpdatedAt": "2026-12-21T19:07:28.578160+00:00",
+  "libraryUpdatedAt": "2026-12-21T21:15:38.751731+00:00",
   "libraryStats": {
-    "durationSeconds": 8.12,
+    "durationSeconds": 7.06,
     "targetProfiles": 23,
     "refreshedProfiles": 23,
     "errorProfiles": 0,
@@ -78341,16 +78341,16 @@
     "totalPlaytimeRows": 14695
   },
   "stats": {
-    "durationSeconds": 69.2,
+    "durationSeconds": 72.63,
     "targetWins": 2436,
     "uniqueProgressTargets": 2431,
     "libraryPlaytimeHits": 2422,
-    "cachedReuses": 2377,
-    "achievementSuccesses": 6,
+    "cachedReuses": 2378,
+    "achievementSuccesses": 5,
     "achievementErrors": 48,
     "cachedFallbacks": 48,
     "unlockBackfills": 0,
-    "activityEventsRecorded": 7,
+    "activityEventsRecorded": 2,
     "hltbTitlesRequested": 1310,
     "hltbResultsAvailable": 4071
   }
