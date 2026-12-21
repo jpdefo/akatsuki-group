@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T07:07:24.850313+00:00",
+  "updatedAt": "2026-12-21T11:07:28.169510+00:00",
   "apiEnabled": true,
   "refreshedScope": "all",
   "refreshedMonth": null,
@@ -107101,8 +107101,8 @@
       "username": "Skull18",
       "steamProfile": "https://steamcommunity.com/profiles/76561198107454289",
       "appId": 1941540,
-      "playtimeMinutes": 438,
-      "playtimeHours": 7.3,
+      "playtimeMinutes": 524,
+      "playtimeHours": 8.73,
       "lastPlayedAt": null,
       "source": "steam-web-api"
     },
@@ -132462,7 +132462,7 @@
   ],
   "source": "steam-web-api",
   "stats": {
-    "durationSeconds": 5.26,
+    "durationSeconds": 8.48,
     "targetProfiles": 23,
     "refreshedProfiles": 23,
     "errorProfiles": 0,
