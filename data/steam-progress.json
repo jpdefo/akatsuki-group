@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T15:08:26.317693+00:00",
+  "updatedAt": "2026-12-22T15:55:22.473949+00:00",
   "progress": [
     {
       "username": "BojanNS987",
@@ -78330,9 +78330,9 @@
   "activeOnly": true,
   "refreshedMonth": null,
   "refreshedScope": "all",
-  "libraryUpdatedAt": "2026-12-22T15:07:28.565803+00:00",
+  "libraryUpdatedAt": "2026-12-22T15:54:20.353997+00:00",
   "libraryStats": {
-    "durationSeconds": 7.55,
+    "durationSeconds": 9.05,
     "targetProfiles": 23,
     "refreshedProfiles": 23,
     "errorProfiles": 0,
@@ -78341,7 +78341,7 @@
     "totalPlaytimeRows": 14695
   },
   "stats": {
-    "durationSeconds": 65.32,
+    "durationSeconds": 71.19,
     "targetWins": 2436,
     "uniqueProgressTargets": 2431,
     "libraryPlaytimeHits": 2422,
@@ -78350,7 +78350,7 @@
     "achievementErrors": 48,
     "cachedFallbacks": 48,
     "unlockBackfills": 0,
-    "activityEventsRecorded": 1,
+    "activityEventsRecorded": 0,
     "hltbTitlesRequested": 1310,
     "hltbResultsAvailable": 4071
   }
