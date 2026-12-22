@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T21:33:04.221231+00:00",
+  "updatedAt": "2026-12-22T23:08:31.607779+00:00",
   "progress": [
     {
       "username": "BojanNS987",
@@ -32106,19 +32106,19 @@
       "appId": 1030300,
       "title": "Hollow Knight: Silksong",
       "progressUrl": "https://steamcommunity.com/profiles/76561198075996214/stats/1030300/achievements/",
-      "playtimeHours": 30.77,
+      "playtimeHours": 31.55,
       "visible": true,
-      "earnedAchievements": 22,
+      "earnedAchievements": 23,
       "totalAchievements": 56,
-      "achievementPercent": 39,
+      "achievementPercent": 41,
       "playtimeSource": "steam-web-api",
       "playtimeVisible": true,
       "gamesVisible": true,
       "error": null,
-      "achievementsPlaytimeHours": 30.77,
-      "lastPlaytimeChangeAt": "2026-12-22T21:33:02.357391+00:00",
+      "achievementsPlaytimeHours": 31.55,
+      "lastPlaytimeChangeAt": "2026-12-22T23:08:30.051940+00:00",
       "firstAchievementUnlockAt": "2026-12-12T10:01:17+00:00",
-      "lastAchievementUnlockAt": "2026-12-21T22:10:47+00:00",
+      "lastAchievementUnlockAt": "2026-12-22T21:55:44+00:00",
       "unlockBurstCount": 0,
       "popThresholdMetAt": "2026-12-13T19:19:58.447881+00:00"
     },
@@ -78330,9 +78330,9 @@
   "activeOnly": true,
   "refreshedMonth": null,
   "refreshedScope": "all",
-  "libraryUpdatedAt": "2026-12-22T21:32:01.124860+00:00",
+  "libraryUpdatedAt": "2026-12-22T23:07:27.390013+00:00",
   "libraryStats": {
-    "durationSeconds": 6.56,
+    "durationSeconds": 8.28,
     "targetProfiles": 23,
     "refreshedProfiles": 23,
     "errorProfiles": 0,
@@ -78341,16 +78341,16 @@
     "totalPlaytimeRows": 14695
   },
   "stats": {
-    "durationSeconds": 69.68,
+    "durationSeconds": 72.52,
     "targetWins": 2436,
     "uniqueProgressTargets": 2431,
     "libraryPlaytimeHits": 2422,
-    "cachedReuses": 2377,
-    "achievementSuccesses": 6,
+    "cachedReuses": 2378,
+    "achievementSuccesses": 5,
     "achievementErrors": 48,
     "cachedFallbacks": 48,
     "unlockBackfills": 0,
-    "activityEventsRecorded": 2,
+    "activityEventsRecorded": 1,
     "hltbTitlesRequested": 1310,
     "hltbResultsAvailable": 4071
   }
