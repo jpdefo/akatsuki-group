@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T19:16:03.723735+00:00",
+  "updatedAt": "2026-12-23T21:24:00.044128+00:00",
   "progress": [
     {
       "username": "BojanNS987",
@@ -31548,7 +31548,7 @@
       "appId": 2638890,
       "title": "Onimusha: Way of the Sword",
       "progressUrl": "https://steamcommunity.com/profiles/76561198092676316/stats/2638890/achievements/",
-      "playtimeHours": 0.0,
+      "playtimeHours": 0.25,
       "visible": true,
       "earnedAchievements": 0,
       "totalAchievements": 52,
@@ -31557,7 +31557,11 @@
       "playtimeVisible": true,
       "gamesVisible": true,
       "error": null,
-      "achievementsPlaytimeHours": 0.0
+      "achievementsPlaytimeHours": 0.25,
+      "lastPlaytimeChangeAt": "2026-12-23T21:23:59.025900+00:00",
+      "firstAchievementUnlockAt": null,
+      "lastAchievementUnlockAt": null,
+      "unlockBurstCount": 0
     },
     {
       "username": "leniu",
@@ -32106,19 +32110,19 @@
       "appId": 1030300,
       "title": "Hollow Knight: Silksong",
       "progressUrl": "https://steamcommunity.com/profiles/76561198075996214/stats/1030300/achievements/",
-      "playtimeHours": 32.55,
+      "playtimeHours": 33.12,
       "visible": true,
-      "earnedAchievements": 24,
+      "earnedAchievements": 25,
       "totalAchievements": 56,
-      "achievementPercent": 43,
+      "achievementPercent": 45,
       "playtimeSource": "steam-web-api",
       "playtimeVisible": true,
       "gamesVisible": true,
       "error": null,
-      "achievementsPlaytimeHours": 32.55,
-      "lastPlaytimeChangeAt": "2026-12-23T19:08:36.480350+00:00",
+      "achievementsPlaytimeHours": 33.12,
+      "lastPlaytimeChangeAt": "2026-12-23T21:23:58.279063+00:00",
       "firstAchievementUnlockAt": "2026-12-12T10:01:17+00:00",
-      "lastAchievementUnlockAt": "2026-12-23T17:58:14+00:00",
+      "lastAchievementUnlockAt": "2026-12-23T19:23:15+00:00",
       "unlockBurstCount": 0,
       "popThresholdMetAt": "2026-12-13T19:19:58.447881+00:00"
     },
@@ -41608,7 +41612,7 @@
       "earnedAchievements": 0,
       "totalAchievements": 0,
       "achievementPercent": 0,
-      "playtimeHours": 217.93,
+      "playtimeHours": 219.02,
       "error": "HTTP Error 500: Internal Server Error",
       "playtimeSource": "steam-web-api",
       "playtimeVisible": true,
@@ -78330,27 +78334,27 @@
   "activeOnly": true,
   "refreshedMonth": null,
   "refreshedScope": "all",
-  "libraryUpdatedAt": "2026-12-23T19:14:57.863930+00:00",
+  "libraryUpdatedAt": "2026-12-23T21:22:57.133647+00:00",
   "libraryStats": {
-    "durationSeconds": 10.34,
+    "durationSeconds": 8.44,
     "targetProfiles": 23,
     "refreshedProfiles": 23,
     "errorProfiles": 0,
     "missingApiProfiles": 0,
     "totalProfiles": 23,
-    "totalPlaytimeRows": 14697
+    "totalPlaytimeRows": 14698
   },
   "stats": {
-    "durationSeconds": 76.22,
+    "durationSeconds": 71.37,
     "targetWins": 2436,
     "uniqueProgressTargets": 2431,
     "libraryPlaytimeHits": 2422,
-    "cachedReuses": 2379,
-    "achievementSuccesses": 4,
+    "cachedReuses": 2377,
+    "achievementSuccesses": 6,
     "achievementErrors": 48,
     "cachedFallbacks": 48,
     "unlockBackfills": 0,
-    "activityEventsRecorded": 0,
+    "activityEventsRecorded": 3,
     "hltbTitlesRequested": 1310,
     "hltbResultsAvailable": 4071
   }
