@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T07:07:29.878369+00:00",
+  "updatedAt": "2026-12-23T11:07:29.319853+00:00",
   "apiEnabled": true,
   "refreshedScope": "all",
   "refreshedMonth": null,
@@ -37,7 +37,7 @@
       "steamId": "76561197994366772",
       "gamesVisible": true,
       "playtimeVisible": true,
-      "gameCount": 6694,
+      "gameCount": 6705,
       "error": null
     },
     {
@@ -100,7 +100,7 @@
       "steamId": "76561198010348380",
       "gamesVisible": true,
       "playtimeVisible": true,
-      "gameCount": 3182,
+      "gameCount": 3183,
       "error": null
     },
     {
@@ -37596,6 +37596,15 @@
       "appId": 2719750,
       "playtimeMinutes": 243,
       "playtimeHours": 4.05,
+      "lastPlayedAt": null,
+      "source": "steam-web-api"
+    },
+    {
+      "username": "chOOkity",
+      "steamProfile": "https://steamcommunity.com/profiles/76561197994366772",
+      "appId": 2742830,
+      "playtimeMinutes": 0,
+      "playtimeHours": 0.0,
       "lastPlayedAt": null,
       "source": "steam-web-api"
     },
@@ -132480,12 +132489,12 @@
   ],
   "source": "steam-web-api",
   "stats": {
-    "durationSeconds": 8.61,
+    "durationSeconds": 8.38,
     "targetProfiles": 23,
     "refreshedProfiles": 23,
     "errorProfiles": 0,
     "missingApiProfiles": 0,
     "totalProfiles": 23,
-    "totalPlaytimeRows": 14696
+    "totalPlaytimeRows": 14697
   }
 }
