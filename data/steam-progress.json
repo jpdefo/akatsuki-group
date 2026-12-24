@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T23:08:44.975314+00:00",
+  "updatedAt": "2026-12-24T00:32:53.017428+00:00",
   "progress": [
     {
       "username": "BojanNS987",
@@ -32110,7 +32110,7 @@
       "appId": 1030300,
       "title": "Hollow Knight: Silksong",
       "progressUrl": "https://steamcommunity.com/profiles/76561198075996214/stats/1030300/achievements/",
-      "playtimeHours": 33.62,
+      "playtimeHours": 34.18,
       "visible": true,
       "earnedAchievements": 26,
       "totalAchievements": 56,
@@ -32119,8 +32119,8 @@
       "playtimeVisible": true,
       "gamesVisible": true,
       "error": null,
-      "achievementsPlaytimeHours": 33.62,
-      "lastPlaytimeChangeAt": "2026-12-23T23:08:42.946476+00:00",
+      "achievementsPlaytimeHours": 34.18,
+      "lastPlaytimeChangeAt": "2026-12-24T00:32:51.790295+00:00",
       "firstAchievementUnlockAt": "2026-12-12T10:01:17+00:00",
       "lastAchievementUnlockAt": "2026-12-23T23:00:10+00:00",
       "unlockBurstCount": 0,
@@ -78334,9 +78334,9 @@
   "activeOnly": true,
   "refreshedMonth": null,
   "refreshedScope": "all",
-  "libraryUpdatedAt": "2026-12-23T23:07:31.336859+00:00",
+  "libraryUpdatedAt": "2026-12-24T00:31:51.568433+00:00",
   "libraryStats": {
-    "durationSeconds": 10.57,
+    "durationSeconds": 7.65,
     "targetProfiles": 23,
     "refreshedProfiles": 23,
     "errorProfiles": 0,
@@ -78345,7 +78345,7 @@
     "totalPlaytimeRows": 14698
   },
   "stats": {
-    "durationSeconds": 84.24,
+    "durationSeconds": 69.13,
     "targetWins": 2436,
     "uniqueProgressTargets": 2431,
     "libraryPlaytimeHits": 2422,
@@ -78354,7 +78354,7 @@
     "achievementErrors": 48,
     "cachedFallbacks": 48,
     "unlockBackfills": 0,
-    "activityEventsRecorded": 2,
+    "activityEventsRecorded": 1,
     "hltbTitlesRequested": 1310,
     "hltbResultsAvailable": 4071
   }
