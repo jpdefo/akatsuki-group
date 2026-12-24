@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T11:47:06.003683+00:00",
+  "updatedAt": "2026-12-24T15:08:40.753881+00:00",
   "progress": [
     {
       "username": "BojanNS987",
@@ -23277,17 +23277,18 @@
       "earnedAchievements": 27,
       "totalAchievements": 34,
       "achievementPercent": 79,
-      "playtimeHours": 68.82,
+      "playtimeHours": 69.25,
       "error": null,
       "playtimeSource": "steam-web-api",
       "playtimeVisible": true,
       "gamesVisible": true,
-      "achievementsPlaytimeHours": 68.82,
+      "achievementsPlaytimeHours": 69.25,
       "popThresholdMetAt": "2026-06-26T07:11:08.799381+00:00",
-      "lastPlayedAt": "2026-10-26T03:21:08+00:00",
+      "lastPlayedAt": "2026-12-24T14:30:19+00:00",
       "firstAchievementUnlockAt": "2022-01-18T18:43:53+00:00",
       "lastAchievementUnlockAt": "2026-10-21T04:28:27+00:00",
-      "unlockBurstCount": 2
+      "unlockBurstCount": 2,
+      "lastPlaytimeChangeAt": "2026-12-24T15:08:34.849769+00:00"
     },
     {
       "username": "Koalala",
@@ -41612,7 +41613,7 @@
       "earnedAchievements": 0,
       "totalAchievements": 0,
       "achievementPercent": 0,
-      "playtimeHours": 221.0,
+      "playtimeHours": 222.07,
       "error": "HTTP Error 500: Internal Server Error",
       "playtimeSource": "steam-web-api",
       "playtimeVisible": true,
@@ -78334,27 +78335,27 @@
   "activeOnly": true,
   "refreshedMonth": null,
   "refreshedScope": "all",
-  "libraryUpdatedAt": "2026-12-24T11:46:03.856662+00:00",
+  "libraryUpdatedAt": "2026-12-24T15:07:32.269800+00:00",
   "libraryStats": {
-    "durationSeconds": 8.52,
+    "durationSeconds": 9.45,
     "targetProfiles": 23,
     "refreshedProfiles": 23,
     "errorProfiles": 0,
     "missingApiProfiles": 0,
     "totalProfiles": 23,
-    "totalPlaytimeRows": 14700
+    "totalPlaytimeRows": 14702
   },
   "stats": {
-    "durationSeconds": 70.68,
+    "durationSeconds": 77.96,
     "targetWins": 2436,
     "uniqueProgressTargets": 2431,
     "libraryPlaytimeHits": 2422,
-    "cachedReuses": 2379,
-    "achievementSuccesses": 4,
+    "cachedReuses": 2378,
+    "achievementSuccesses": 5,
     "achievementErrors": 48,
     "cachedFallbacks": 48,
     "unlockBackfills": 0,
-    "activityEventsRecorded": 1,
+    "activityEventsRecorded": 3,
     "hltbTitlesRequested": 1310,
     "hltbResultsAvailable": 4071
   }

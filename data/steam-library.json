@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T11:46:03.856662+00:00",
+  "updatedAt": "2026-12-24T15:07:32.269800+00:00",
   "apiEnabled": true,
   "refreshedScope": "all",
   "refreshedMonth": null,
@@ -19,7 +19,7 @@
       "steamId": "76561198073410742",
       "gamesVisible": true,
       "playtimeVisible": true,
-      "gameCount": 10615,
+      "gameCount": 10616,
       "error": null
     },
     {
@@ -28,7 +28,7 @@
       "steamId": "76561198106145311",
       "gamesVisible": true,
       "playtimeVisible": true,
-      "gameCount": 18509,
+      "gameCount": 18510,
       "error": null
     },
     {
@@ -64,7 +64,7 @@
       "steamId": "76561197978644420",
       "gamesVisible": true,
       "playtimeVisible": true,
-      "gameCount": 1359,
+      "gameCount": 1362,
       "error": null
     },
     {
@@ -145,7 +145,7 @@
       "steamId": "76561198110002845",
       "gamesVisible": true,
       "playtimeVisible": true,
-      "gameCount": 375,
+      "gameCount": 374,
       "error": null
     },
     {
@@ -41599,8 +41599,8 @@
       "username": "Drain",
       "steamProfile": "https://steamcommunity.com/profiles/76561197970556600",
       "appId": 1808500,
-      "playtimeMinutes": 33077,
-      "playtimeHours": 551.28,
+      "playtimeMinutes": 33126,
+      "playtimeHours": 552.1,
       "lastPlayedAt": null,
       "source": "steam-web-api"
     },
@@ -49752,6 +49752,15 @@
     {
       "username": "Ernesttico",
       "steamProfile": "https://steamcommunity.com/profiles/76561197978644420",
+      "appId": 2582320,
+      "playtimeMinutes": 0,
+      "playtimeHours": 0.0,
+      "lastPlayedAt": null,
+      "source": "steam-web-api"
+    },
+    {
+      "username": "Ernesttico",
+      "steamProfile": "https://steamcommunity.com/profiles/76561197978644420",
       "appId": 2592160,
       "playtimeMinutes": 0,
       "playtimeHours": 0.0,
@@ -49960,6 +49969,15 @@
       "username": "Ernesttico",
       "steamProfile": "https://steamcommunity.com/profiles/76561197978644420",
       "appId": 3768760,
+      "playtimeMinutes": 0,
+      "playtimeHours": 0.0,
+      "lastPlayedAt": null,
+      "source": "steam-web-api"
+    },
+    {
+      "username": "Ernesttico",
+      "steamProfile": "https://steamcommunity.com/profiles/76561197978644420",
+      "appId": 3812600,
       "playtimeMinutes": 0,
       "playtimeHours": 0.0,
       "lastPlayedAt": null,
@@ -68005,9 +68023,9 @@
       "username": "Koalala",
       "steamProfile": "https://steamcommunity.com/profiles/76561198065466175",
       "appId": 638970,
-      "playtimeMinutes": 0,
-      "playtimeHours": 0.0,
-      "lastPlayedAt": "2026-11-10T14:19:44+00:00",
+      "playtimeMinutes": 30,
+      "playtimeHours": 0.5,
+      "lastPlayedAt": "2026-12-24T15:07:16+00:00",
       "source": "steam-web-api"
     },
     {
@@ -68887,9 +68905,9 @@
       "username": "Koalala",
       "steamProfile": "https://steamcommunity.com/profiles/76561198065466175",
       "appId": 814380,
-      "playtimeMinutes": 4129,
-      "playtimeHours": 68.82,
-      "lastPlayedAt": "2026-10-26T03:21:08+00:00",
+      "playtimeMinutes": 4155,
+      "playtimeHours": 69.25,
+      "lastPlayedAt": "2026-12-24T14:30:19+00:00",
       "source": "steam-web-api"
     },
     {
@@ -84673,8 +84691,8 @@
       "username": "leniu",
       "steamProfile": "https://steamcommunity.com/profiles/76561198092676316",
       "appId": 1323470,
-      "playtimeMinutes": 452,
-      "playtimeHours": 7.53,
+      "playtimeMinutes": 511,
+      "playtimeHours": 8.52,
       "lastPlayedAt": null,
       "source": "steam-web-api"
     },
@@ -113986,8 +114004,8 @@
       "username": "Wintermute101",
       "steamProfile": "https://steamcommunity.com/profiles/76561198039764534",
       "appId": 2868840,
-      "playtimeMinutes": 13260,
-      "playtimeHours": 221.0,
+      "playtimeMinutes": 13324,
+      "playtimeHours": 222.07,
       "lastPlayedAt": null,
       "source": "steam-web-api"
     },
@@ -132516,12 +132534,12 @@
   ],
   "source": "steam-web-api",
   "stats": {
-    "durationSeconds": 8.52,
+    "durationSeconds": 9.45,
     "targetProfiles": 23,
     "refreshedProfiles": 23,
     "errorProfiles": 0,
     "missingApiProfiles": 0,
     "totalProfiles": 23,
-    "totalPlaytimeRows": 14700
+    "totalPlaytimeRows": 14702
   }
 }
