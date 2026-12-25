@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T15:08:25.519749+00:00",
+  "updatedAt": "2026-12-25T15:46:18.497252+00:00",
   "progress": [
     {
       "username": "BojanNS987",
@@ -7627,7 +7627,7 @@
       "appId": 1771300,
       "title": "Kingdom Come: Deliverance II",
       "progressUrl": "https://steamcommunity.com/profiles/76561198106145311/stats/1771300/achievements/",
-      "playtimeHours": 73.68,
+      "playtimeHours": 74.18,
       "visible": true,
       "earnedAchievements": 8,
       "totalAchievements": 83,
@@ -7636,11 +7636,11 @@
       "playtimeVisible": true,
       "gamesVisible": true,
       "error": null,
-      "achievementsPlaytimeHours": 73.68,
+      "achievementsPlaytimeHours": 74.18,
       "firstAchievementUnlockAt": "2026-11-23T16:37:21+00:00",
       "lastAchievementUnlockAt": "2026-12-13T17:17:58+00:00",
       "unlockBurstCount": 0,
-      "lastPlaytimeChangeAt": "2026-12-25T15:08:24.322341+00:00",
+      "lastPlaytimeChangeAt": "2026-12-25T15:46:17.333250+00:00",
       "popThresholdMetAt": "2026-12-13T19:08:32.981463+00:00"
     },
     {
@@ -78337,9 +78337,9 @@
   "activeOnly": true,
   "refreshedMonth": null,
   "refreshedScope": "all",
-  "libraryUpdatedAt": "2026-12-25T15:07:25.210002+00:00",
+  "libraryUpdatedAt": "2026-12-25T15:45:18.257947+00:00",
   "libraryStats": {
-    "durationSeconds": 5.68,
+    "durationSeconds": 6.1,
     "targetProfiles": 23,
     "refreshedProfiles": 23,
     "errorProfiles": 0,
@@ -78348,16 +78348,16 @@
     "totalPlaytimeRows": 14729
   },
   "stats": {
-    "durationSeconds": 66.02,
+    "durationSeconds": 66.37,
     "targetWins": 2436,
     "uniqueProgressTargets": 2431,
     "libraryPlaytimeHits": 2422,
-    "cachedReuses": 2375,
-    "achievementSuccesses": 8,
+    "cachedReuses": 2377,
+    "achievementSuccesses": 6,
     "achievementErrors": 48,
     "cachedFallbacks": 48,
     "unlockBackfills": 0,
-    "activityEventsRecorded": 5,
+    "activityEventsRecorded": 1,
     "hltbTitlesRequested": 1310,
     "hltbResultsAvailable": 4071
   }
