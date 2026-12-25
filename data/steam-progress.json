@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T11:08:38.730713+00:00",
+  "updatedAt": "2026-12-25T11:41:56.611264+00:00",
   "progress": [
     {
       "username": "BojanNS987",
@@ -3224,7 +3224,7 @@
       "appId": 2677660,
       "title": "Indiana Jones and the Great Circle",
       "progressUrl": "https://steamcommunity.com/profiles/76561198295302795/stats/2677660/achievements/",
-      "playtimeHours": 14.53,
+      "playtimeHours": 15.03,
       "visible": true,
       "earnedAchievements": 20,
       "totalAchievements": 55,
@@ -3233,11 +3233,12 @@
       "playtimeVisible": true,
       "gamesVisible": true,
       "error": null,
-      "achievementsPlaytimeHours": 14.53,
+      "achievementsPlaytimeHours": 15.03,
       "popThresholdMetAt": "2026-10-22T10:44:44.559716+00:00",
       "firstAchievementUnlockAt": "2026-10-18T18:26:39+00:00",
       "lastAchievementUnlockAt": "2026-11-06T20:29:51+00:00",
-      "unlockBurstCount": 2
+      "unlockBurstCount": 2,
+      "lastPlaytimeChangeAt": "2026-12-25T11:41:54.938805+00:00"
     },
     {
       "username": "BojanNS987",
@@ -7626,7 +7627,7 @@
       "appId": 1771300,
       "title": "Kingdom Come: Deliverance II",
       "progressUrl": "https://steamcommunity.com/profiles/76561198106145311/stats/1771300/achievements/",
-      "playtimeHours": 69.68,
+      "playtimeHours": 70.18,
       "visible": true,
       "earnedAchievements": 8,
       "totalAchievements": 83,
@@ -7635,11 +7636,11 @@
       "playtimeVisible": true,
       "gamesVisible": true,
       "error": null,
-      "achievementsPlaytimeHours": 69.68,
+      "achievementsPlaytimeHours": 70.18,
       "firstAchievementUnlockAt": "2026-11-23T16:37:21+00:00",
       "lastAchievementUnlockAt": "2026-12-13T17:17:58+00:00",
       "unlockBurstCount": 0,
-      "lastPlaytimeChangeAt": "2026-12-25T11:08:37.136393+00:00",
+      "lastPlaytimeChangeAt": "2026-12-25T11:41:55.254133+00:00",
       "popThresholdMetAt": "2026-12-13T19:08:32.981463+00:00"
     },
     {
@@ -31759,7 +31760,7 @@
       "appId": 3110760,
       "title": "Alabaster Dawn",
       "progressUrl": "https://steamcommunity.com/profiles/76561198092676316/stats/3110760/achievements/",
-      "playtimeHours": 1.83,
+      "playtimeHours": 2.33,
       "visible": false,
       "earnedAchievements": 0,
       "totalAchievements": 0,
@@ -32112,7 +32113,7 @@
       "appId": 1030300,
       "title": "Hollow Knight: Silksong",
       "progressUrl": "https://steamcommunity.com/profiles/76561198075996214/stats/1030300/achievements/",
-      "playtimeHours": 35.62,
+      "playtimeHours": 36.12,
       "visible": true,
       "earnedAchievements": 27,
       "totalAchievements": 56,
@@ -32121,8 +32122,8 @@
       "playtimeVisible": true,
       "gamesVisible": true,
       "error": null,
-      "achievementsPlaytimeHours": 35.62,
-      "lastPlaytimeChangeAt": "2026-12-24T19:08:39.453221+00:00",
+      "achievementsPlaytimeHours": 36.12,
+      "lastPlaytimeChangeAt": "2026-12-25T11:41:55.103373+00:00",
       "firstAchievementUnlockAt": "2026-12-12T10:01:17+00:00",
       "lastAchievementUnlockAt": "2026-12-24T17:29:04+00:00",
       "unlockBurstCount": 0,
@@ -78336,27 +78337,27 @@
   "activeOnly": true,
   "refreshedMonth": null,
   "refreshedScope": "all",
-  "libraryUpdatedAt": "2026-12-25T11:07:38.198490+00:00",
+  "libraryUpdatedAt": "2026-12-25T11:40:53.741931+00:00",
   "libraryStats": {
-    "durationSeconds": 6.06,
+    "durationSeconds": 9.24,
     "targetProfiles": 23,
     "refreshedProfiles": 23,
     "errorProfiles": 0,
     "missingApiProfiles": 0,
     "totalProfiles": 23,
-    "totalPlaytimeRows": 14718
+    "totalPlaytimeRows": 14722
   },
   "stats": {
-    "durationSeconds": 66.62,
+    "durationSeconds": 72.14,
     "targetWins": 2436,
     "uniqueProgressTargets": 2431,
     "libraryPlaytimeHits": 2422,
-    "cachedReuses": 2376,
-    "achievementSuccesses": 7,
+    "cachedReuses": 2374,
+    "achievementSuccesses": 9,
     "achievementErrors": 48,
     "cachedFallbacks": 48,
     "unlockBackfills": 0,
-    "activityEventsRecorded": 1,
+    "activityEventsRecorded": 4,
     "hltbTitlesRequested": 1310,
     "hltbResultsAvailable": 4071
   }
