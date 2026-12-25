@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T21:22:31.330575+00:00",
+  "updatedAt": "2026-12-25T23:08:34.220566+00:00",
   "progress": [
     {
       "username": "BojanNS987",
@@ -7627,20 +7627,20 @@
       "appId": 1771300,
       "title": "Kingdom Come: Deliverance II",
       "progressUrl": "https://steamcommunity.com/profiles/76561198106145311/stats/1771300/achievements/",
-      "playtimeHours": 77.1,
+      "playtimeHours": 78.03,
       "visible": true,
-      "earnedAchievements": 9,
+      "earnedAchievements": 10,
       "totalAchievements": 83,
-      "achievementPercent": 11,
+      "achievementPercent": 12,
       "playtimeSource": "steam-web-api",
       "playtimeVisible": true,
       "gamesVisible": true,
       "error": null,
-      "achievementsPlaytimeHours": 77.1,
+      "achievementsPlaytimeHours": 78.03,
       "firstAchievementUnlockAt": "2026-11-23T16:37:21+00:00",
-      "lastAchievementUnlockAt": "2026-12-25T16:00:52+00:00",
+      "lastAchievementUnlockAt": "2026-12-25T21:32:40+00:00",
       "unlockBurstCount": 0,
-      "lastPlaytimeChangeAt": "2026-12-25T21:22:29.708841+00:00",
+      "lastPlaytimeChangeAt": "2026-12-25T23:08:32.689955+00:00",
       "popThresholdMetAt": "2026-12-13T19:08:32.981463+00:00"
     },
     {
@@ -78337,23 +78337,23 @@
   "activeOnly": true,
   "refreshedMonth": null,
   "refreshedScope": "all",
-  "libraryUpdatedAt": "2026-12-25T21:21:26.722255+00:00",
+  "libraryUpdatedAt": "2026-12-25T23:07:31.390025+00:00",
   "libraryStats": {
-    "durationSeconds": 9.23,
+    "durationSeconds": 6.56,
     "targetProfiles": 23,
     "refreshedProfiles": 23,
     "errorProfiles": 0,
     "missingApiProfiles": 0,
     "totalProfiles": 23,
-    "totalPlaytimeRows": 14732
+    "totalPlaytimeRows": 14745
   },
   "stats": {
-    "durationSeconds": 73.87,
+    "durationSeconds": 69.42,
     "targetWins": 2436,
     "uniqueProgressTargets": 2431,
     "libraryPlaytimeHits": 2422,
-    "cachedReuses": 2377,
-    "achievementSuccesses": 6,
+    "cachedReuses": 2378,
+    "achievementSuccesses": 5,
     "achievementErrors": 48,
     "cachedFallbacks": 48,
     "unlockBackfills": 0,
