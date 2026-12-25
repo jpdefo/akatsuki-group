@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T23:08:29.886205+00:00",
+  "updatedAt": "2026-12-25T00:25:38.416036+00:00",
   "progress": [
     {
       "username": "BojanNS987",
@@ -23397,7 +23397,7 @@
       "appId": 1145350,
       "title": "Hades II",
       "progressUrl": "https://steamcommunity.com/profiles/76561198065466175/stats/1145350/achievements/",
-      "playtimeHours": 16.07,
+      "playtimeHours": 16.23,
       "visible": true,
       "earnedAchievements": 13,
       "totalAchievements": 50,
@@ -23406,12 +23406,13 @@
       "playtimeVisible": true,
       "gamesVisible": true,
       "error": null,
-      "achievementsPlaytimeHours": 16.07,
+      "achievementsPlaytimeHours": 16.23,
       "popThresholdMetAt": "2026-11-03T13:06:39.027409+00:00",
-      "lastPlayedAt": "2026-12-24T22:51:42+00:00",
+      "lastPlayedAt": "2026-12-24T23:02:28+00:00",
       "firstAchievementUnlockAt": "2026-11-02T16:59:30+00:00",
       "lastAchievementUnlockAt": "2026-11-05T05:39:44+00:00",
-      "unlockBurstCount": 0
+      "unlockBurstCount": 0,
+      "lastPlaytimeChangeAt": "2026-12-25T00:25:37.775900+00:00"
     },
     {
       "username": "Koalala",
@@ -78335,9 +78336,9 @@
   "activeOnly": true,
   "refreshedMonth": null,
   "refreshedScope": "all",
-  "libraryUpdatedAt": "2026-12-24T23:07:25.319087+00:00",
+  "libraryUpdatedAt": "2026-12-25T00:24:43.504599+00:00",
   "libraryStats": {
-    "durationSeconds": 8.38,
+    "durationSeconds": 4.46,
     "targetProfiles": 23,
     "refreshedProfiles": 23,
     "errorProfiles": 0,
@@ -78346,7 +78347,7 @@
     "totalPlaytimeRows": 14709
   },
   "stats": {
-    "durationSeconds": 72.97,
+    "durationSeconds": 59.4,
     "targetWins": 2436,
     "uniqueProgressTargets": 2431,
     "libraryPlaytimeHits": 2422,
@@ -78355,7 +78356,7 @@
     "achievementErrors": 48,
     "cachedFallbacks": 48,
     "unlockBackfills": 0,
-    "activityEventsRecorded": 3,
+    "activityEventsRecorded": 1,
     "hltbTitlesRequested": 1310,
     "hltbResultsAvailable": 4071
   }

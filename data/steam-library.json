@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T23:07:25.319087+00:00",
+  "updatedAt": "2026-12-25T00:24:43.504599+00:00",
   "apiEnabled": true,
   "refreshedScope": "all",
   "refreshedMonth": null,
@@ -41599,8 +41599,8 @@
       "username": "Drain",
       "steamProfile": "https://steamcommunity.com/profiles/76561197970556600",
       "appId": 1808500,
-      "playtimeMinutes": 33246,
-      "playtimeHours": 554.1,
+      "playtimeMinutes": 33302,
+      "playtimeHours": 555.03,
       "lastPlayedAt": null,
       "source": "steam-web-api"
     },
@@ -70102,9 +70102,9 @@
       "username": "Koalala",
       "steamProfile": "https://steamcommunity.com/profiles/76561198065466175",
       "appId": 1145350,
-      "playtimeMinutes": 964,
-      "playtimeHours": 16.07,
-      "lastPlayedAt": "2026-12-24T22:51:42+00:00",
+      "playtimeMinutes": 974,
+      "playtimeHours": 16.23,
+      "lastPlayedAt": "2026-12-24T23:02:28+00:00",
       "source": "steam-web-api"
     },
     {
@@ -84700,8 +84700,8 @@
       "username": "leniu",
       "steamProfile": "https://steamcommunity.com/profiles/76561198092676316",
       "appId": 1299690,
-      "playtimeMinutes": 185,
-      "playtimeHours": 3.08,
+      "playtimeMinutes": 206,
+      "playtimeHours": 3.43,
       "lastPlayedAt": null,
       "source": "steam-web-api"
     },
@@ -114004,8 +114004,8 @@
       "username": "Wintermute101",
       "steamProfile": "https://steamcommunity.com/profiles/76561198039764534",
       "appId": 2651280,
-      "playtimeMinutes": 33,
-      "playtimeHours": 0.55,
+      "playtimeMinutes": 123,
+      "playtimeHours": 2.05,
       "lastPlayedAt": null,
       "source": "steam-web-api"
     },
@@ -132597,7 +132597,7 @@
   ],
   "source": "steam-web-api",
   "stats": {
-    "durationSeconds": 8.38,
+    "durationSeconds": 4.46,
     "targetProfiles": 23,
     "refreshedProfiles": 23,
     "errorProfiles": 0,
