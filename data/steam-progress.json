@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T07:08:25.693448+00:00",
+  "updatedAt": "2026-12-25T11:08:38.730713+00:00",
   "progress": [
     {
       "username": "BojanNS987",
@@ -7626,7 +7626,7 @@
       "appId": 1771300,
       "title": "Kingdom Come: Deliverance II",
       "progressUrl": "https://steamcommunity.com/profiles/76561198106145311/stats/1771300/achievements/",
-      "playtimeHours": 69.18,
+      "playtimeHours": 69.68,
       "visible": true,
       "earnedAchievements": 8,
       "totalAchievements": 83,
@@ -7635,11 +7635,11 @@
       "playtimeVisible": true,
       "gamesVisible": true,
       "error": null,
-      "achievementsPlaytimeHours": 69.18,
+      "achievementsPlaytimeHours": 69.68,
       "firstAchievementUnlockAt": "2026-11-23T16:37:21+00:00",
       "lastAchievementUnlockAt": "2026-12-13T17:17:58+00:00",
       "unlockBurstCount": 0,
-      "lastPlaytimeChangeAt": "2026-12-20T23:08:30.427881+00:00",
+      "lastPlaytimeChangeAt": "2026-12-25T11:08:37.136393+00:00",
       "popThresholdMetAt": "2026-12-13T19:08:32.981463+00:00"
     },
     {
@@ -78336,27 +78336,27 @@
   "activeOnly": true,
   "refreshedMonth": null,
   "refreshedScope": "all",
-  "libraryUpdatedAt": "2026-12-25T07:07:24.243421+00:00",
+  "libraryUpdatedAt": "2026-12-25T11:07:38.198490+00:00",
   "libraryStats": {
-    "durationSeconds": 6.69,
+    "durationSeconds": 6.06,
     "targetProfiles": 23,
     "refreshedProfiles": 23,
     "errorProfiles": 0,
     "missingApiProfiles": 0,
     "totalProfiles": 23,
-    "totalPlaytimeRows": 14712
+    "totalPlaytimeRows": 14718
   },
   "stats": {
-    "durationSeconds": 68.17,
+    "durationSeconds": 66.62,
     "targetWins": 2436,
     "uniqueProgressTargets": 2431,
     "libraryPlaytimeHits": 2422,
-    "cachedReuses": 2377,
-    "achievementSuccesses": 6,
+    "cachedReuses": 2376,
+    "achievementSuccesses": 7,
     "achievementErrors": 48,
     "cachedFallbacks": 48,
     "unlockBackfills": 0,
-    "activityEventsRecorded": 0,
+    "activityEventsRecorded": 1,
     "hltbTitlesRequested": 1310,
     "hltbResultsAvailable": 4071
   }
