@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T20:10:31.125960+00:00",
+  "updatedAt": "2026-12-26T23:07:27.770673+00:00",
   "apiEnabled": true,
   "refreshedScope": "all",
   "refreshedMonth": null,
@@ -145,7 +145,7 @@
       "steamId": "76561198110002845",
       "gamesVisible": true,
       "playtimeVisible": true,
-      "gameCount": 374,
+      "gameCount": 375,
       "error": null
     },
     {
@@ -37630,8 +37630,8 @@
       "username": "chOOkity",
       "steamProfile": "https://steamcommunity.com/profiles/76561197994366772",
       "appId": 2651280,
-      "playtimeMinutes": 2173,
-      "playtimeHours": 36.22,
+      "playtimeMinutes": 2194,
+      "playtimeHours": 36.57,
       "lastPlayedAt": null,
       "source": "steam-web-api"
     },
@@ -72496,9 +72496,9 @@
       "username": "Koalala",
       "steamProfile": "https://steamcommunity.com/profiles/76561198065466175",
       "appId": 2638890,
-      "playtimeMinutes": 328,
-      "playtimeHours": 5.47,
-      "lastPlayedAt": "2026-12-26T19:54:39+00:00",
+      "playtimeMinutes": 393,
+      "playtimeHours": 6.55,
+      "lastPlayedAt": "2026-12-26T21:48:54+00:00",
       "source": "steam-web-api"
     },
     {
@@ -114337,8 +114337,8 @@
       "username": "Wintermute101",
       "steamProfile": "https://steamcommunity.com/profiles/76561198039764534",
       "appId": 4231820,
-      "playtimeMinutes": 425,
-      "playtimeHours": 7.08,
+      "playtimeMinutes": 500,
+      "playtimeHours": 8.33,
       "lastPlayedAt": null,
       "source": "steam-web-api"
     },
@@ -118486,8 +118486,8 @@
       "username": "xMisiu",
       "steamProfile": "https://steamcommunity.com/profiles/76561198082091554",
       "appId": 3768760,
-      "playtimeMinutes": 566,
-      "playtimeHours": 9.43,
+      "playtimeMinutes": 598,
+      "playtimeHours": 9.97,
       "lastPlayedAt": null,
       "source": "steam-web-api"
     },
@@ -132930,7 +132930,7 @@
   ],
   "source": "steam-web-api",
   "stats": {
-    "durationSeconds": 11.66,
+    "durationSeconds": 7.97,
     "targetProfiles": 23,
     "refreshedProfiles": 23,
     "errorProfiles": 0,

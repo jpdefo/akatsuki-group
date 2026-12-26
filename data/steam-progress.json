@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T20:11:38.400924+00:00",
+  "updatedAt": "2026-12-26T23:08:30.124725+00:00",
   "progress": [
     {
       "username": "BojanNS987",
@@ -43785,7 +43785,7 @@
       "appId": 3768760,
       "title": "007 First Light",
       "progressUrl": "https://steamcommunity.com/profiles/76561198082091554/stats/3768760/achievements/",
-      "playtimeHours": 9.43,
+      "playtimeHours": 9.97,
       "visible": true,
       "earnedAchievements": 14,
       "totalAchievements": 37,
@@ -43794,12 +43794,12 @@
       "playtimeVisible": true,
       "gamesVisible": true,
       "error": null,
-      "achievementsPlaytimeHours": 9.43,
+      "achievementsPlaytimeHours": 9.97,
       "popThresholdMetAt": "2026-10-01T11:55:41.638499+00:00",
       "firstAchievementUnlockAt": "2026-09-30T01:27:19+00:00",
       "lastAchievementUnlockAt": "2026-12-26T19:34:45+00:00",
       "unlockBurstCount": 0,
-      "lastPlaytimeChangeAt": "2026-12-26T20:11:15.536714+00:00"
+      "lastPlaytimeChangeAt": "2026-12-26T23:08:10.872106+00:00"
     },
     {
       "username": "Youdontknow",
@@ -78353,9 +78353,9 @@
   "activeOnly": true,
   "refreshedMonth": null,
   "refreshedScope": "all",
-  "libraryUpdatedAt": "2026-12-26T20:10:31.125960+00:00",
+  "libraryUpdatedAt": "2026-12-26T23:07:27.770673+00:00",
   "libraryStats": {
-    "durationSeconds": 11.66,
+    "durationSeconds": 7.97,
     "targetProfiles": 23,
     "refreshedProfiles": 23,
     "errorProfiles": 0,
@@ -78364,7 +78364,7 @@
     "totalPlaytimeRows": 14746
   },
   "stats": {
-    "durationSeconds": 78.96,
+    "durationSeconds": 70.36,
     "targetWins": 2437,
     "uniqueProgressTargets": 2432,
     "libraryPlaytimeHits": 2423,
