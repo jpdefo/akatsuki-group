@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T14:56:31.564895+00:00",
+  "updatedAt": "2026-12-26T15:08:35.581823+00:00",
   "progress": [
     {
       "username": "BojanNS987",
@@ -7627,7 +7627,7 @@
       "appId": 1771300,
       "title": "Kingdom Come: Deliverance II",
       "progressUrl": "https://steamcommunity.com/profiles/76561198106145311/stats/1771300/achievements/",
-      "playtimeHours": 79.53,
+      "playtimeHours": 80.03,
       "visible": true,
       "earnedAchievements": 10,
       "totalAchievements": 83,
@@ -7636,11 +7636,11 @@
       "playtimeVisible": true,
       "gamesVisible": true,
       "error": null,
-      "achievementsPlaytimeHours": 79.53,
+      "achievementsPlaytimeHours": 80.03,
       "firstAchievementUnlockAt": "2026-11-23T16:37:21+00:00",
       "lastAchievementUnlockAt": "2026-12-25T21:32:40+00:00",
       "unlockBurstCount": 0,
-      "lastPlaytimeChangeAt": "2026-12-26T14:56:30.753700+00:00",
+      "lastPlaytimeChangeAt": "2026-12-26T15:08:34.168223+00:00",
       "popThresholdMetAt": "2026-12-13T19:08:32.981463+00:00"
     },
     {
@@ -32113,7 +32113,7 @@
       "appId": 1030300,
       "title": "Hollow Knight: Silksong",
       "progressUrl": "https://steamcommunity.com/profiles/76561198075996214/stats/1030300/achievements/",
-      "playtimeHours": 40.18,
+      "playtimeHours": 40.68,
       "visible": true,
       "earnedAchievements": 29,
       "totalAchievements": 56,
@@ -32122,8 +32122,8 @@
       "playtimeVisible": true,
       "gamesVisible": true,
       "error": null,
-      "achievementsPlaytimeHours": 40.18,
-      "lastPlaytimeChangeAt": "2026-12-26T14:56:30.620702+00:00",
+      "achievementsPlaytimeHours": 40.68,
+      "lastPlaytimeChangeAt": "2026-12-26T15:08:33.861943+00:00",
       "firstAchievementUnlockAt": "2026-12-12T10:01:17+00:00",
       "lastAchievementUnlockAt": "2026-12-26T11:57:31+00:00",
       "unlockBurstCount": 0,
@@ -78337,9 +78337,9 @@
   "activeOnly": true,
   "refreshedMonth": null,
   "refreshedScope": "all",
-  "libraryUpdatedAt": "2026-12-26T14:55:33.653378+00:00",
+  "libraryUpdatedAt": "2026-12-26T15:07:33.806889+00:00",
   "libraryStats": {
-    "durationSeconds": 5.49,
+    "durationSeconds": 7.78,
     "targetProfiles": 23,
     "refreshedProfiles": 23,
     "errorProfiles": 0,
@@ -78348,7 +78348,7 @@
     "totalPlaytimeRows": 14746
   },
   "stats": {
-    "durationSeconds": 63.43,
+    "durationSeconds": 69.58,
     "targetWins": 2436,
     "uniqueProgressTargets": 2431,
     "libraryPlaytimeHits": 2422,
