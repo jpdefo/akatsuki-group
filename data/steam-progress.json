@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T06:00:25.190730+00:00",
+  "updatedAt": "2026-12-26T07:08:21.982188+00:00",
   "progress": [
     {
       "username": "BojanNS987",
@@ -2873,7 +2873,7 @@
       "appId": 2333000,
       "title": "Silver Pines",
       "progressUrl": "https://steamcommunity.com/profiles/76561198295302795/stats/2333000/achievements/",
-      "playtimeHours": 3.77,
+      "playtimeHours": 3.95,
       "visible": true,
       "earnedAchievements": 3,
       "totalAchievements": 23,
@@ -2882,8 +2882,8 @@
       "playtimeVisible": true,
       "gamesVisible": true,
       "error": null,
-      "achievementsPlaytimeHours": 3.77,
-      "lastPlaytimeChangeAt": "2026-12-24T21:21:28.034488+00:00",
+      "achievementsPlaytimeHours": 3.95,
+      "lastPlaytimeChangeAt": "2026-12-26T07:08:21.340726+00:00",
       "firstAchievementUnlockAt": "2026-12-15T13:41:58+00:00",
       "lastAchievementUnlockAt": "2026-12-15T16:45:47+00:00",
       "unlockBurstCount": 2
@@ -78337,9 +78337,9 @@
   "activeOnly": true,
   "refreshedMonth": null,
   "refreshedScope": "all",
-  "libraryUpdatedAt": "2026-12-26T05:59:19.994862+00:00",
+  "libraryUpdatedAt": "2026-12-26T07:07:27.819940+00:00",
   "libraryStats": {
-    "durationSeconds": 7.91,
+    "durationSeconds": 4.68,
     "targetProfiles": 23,
     "refreshedProfiles": 23,
     "errorProfiles": 0,
@@ -78348,16 +78348,16 @@
     "totalPlaytimeRows": 14746
   },
   "stats": {
-    "durationSeconds": 73.13,
+    "durationSeconds": 58.87,
     "targetWins": 2436,
     "uniqueProgressTargets": 2431,
     "libraryPlaytimeHits": 2422,
-    "cachedReuses": 2379,
-    "achievementSuccesses": 4,
+    "cachedReuses": 2378,
+    "achievementSuccesses": 5,
     "achievementErrors": 48,
     "cachedFallbacks": 48,
     "unlockBackfills": 0,
-    "activityEventsRecorded": 0,
+    "activityEventsRecorded": 1,
     "hltbTitlesRequested": 1310,
     "hltbResultsAvailable": 4071
   }
