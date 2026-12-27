@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T20:44:35.985153+00:00",
+  "updatedAt": "2026-12-27T23:08:24.648325+00:00",
   "progress": [
     {
       "username": "BojanNS987",
@@ -43786,7 +43786,7 @@
       "appId": 3768760,
       "title": "007 First Light",
       "progressUrl": "https://steamcommunity.com/profiles/76561198082091554/stats/3768760/achievements/",
-      "playtimeHours": 12.8,
+      "playtimeHours": 13.3,
       "visible": true,
       "earnedAchievements": 17,
       "totalAchievements": 37,
@@ -43795,12 +43795,12 @@
       "playtimeVisible": true,
       "gamesVisible": true,
       "error": null,
-      "achievementsPlaytimeHours": 12.8,
+      "achievementsPlaytimeHours": 13.3,
       "popThresholdMetAt": "2026-10-01T11:55:41.638499+00:00",
       "firstAchievementUnlockAt": "2026-09-30T01:27:19+00:00",
       "lastAchievementUnlockAt": "2026-12-27T19:54:30+00:00",
       "unlockBurstCount": 0,
-      "lastPlaytimeChangeAt": "2026-12-27T20:44:11.658079+00:00"
+      "lastPlaytimeChangeAt": "2026-12-27T23:08:07.664226+00:00"
     },
     {
       "username": "Youdontknow",
@@ -78354,9 +78354,9 @@
   "activeOnly": true,
   "refreshedMonth": null,
   "refreshedScope": "all",
-  "libraryUpdatedAt": "2026-12-27T20:43:26.920480+00:00",
+  "libraryUpdatedAt": "2026-12-27T23:07:26.897426+00:00",
   "libraryStats": {
-    "durationSeconds": 10.2,
+    "durationSeconds": 4.88,
     "targetProfiles": 23,
     "refreshedProfiles": 23,
     "errorProfiles": 0,
@@ -78365,16 +78365,16 @@
     "totalPlaytimeRows": 14749
   },
   "stats": {
-    "durationSeconds": 79.3,
+    "durationSeconds": 62.66,
     "targetWins": 2437,
     "uniqueProgressTargets": 2432,
     "libraryPlaytimeHits": 2423,
-    "cachedReuses": 2376,
-    "achievementSuccesses": 7,
+    "cachedReuses": 2378,
+    "achievementSuccesses": 5,
     "achievementErrors": 49,
     "cachedFallbacks": 49,
     "unlockBackfills": 0,
-    "activityEventsRecorded": 3,
+    "activityEventsRecorded": 1,
     "hltbTitlesRequested": 1310,
     "hltbResultsAvailable": 4071
   }
