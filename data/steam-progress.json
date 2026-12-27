@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T11:19:05.966306+00:00",
+  "updatedAt": "2026-12-27T15:08:33.901290+00:00",
   "progress": [
     {
       "username": "BojanNS987",
@@ -1986,7 +1986,7 @@
       "appId": 1636440,
       "title": "SILENT HILL: Townfall",
       "progressUrl": "https://steamcommunity.com/profiles/76561198295302795/stats/1636440/achievements/",
-      "playtimeHours": 0.0,
+      "playtimeHours": 0.22,
       "visible": true,
       "earnedAchievements": 0,
       "totalAchievements": 36,
@@ -1998,7 +1998,8 @@
       "firstAchievementUnlockAt": null,
       "lastAchievementUnlockAt": null,
       "unlockBurstCount": 0,
-      "achievementsPlaytimeHours": 0.0
+      "achievementsPlaytimeHours": 0.22,
+      "lastPlaytimeChangeAt": "2026-12-27T15:08:32.603965+00:00"
     },
     {
       "username": "BojanNS987",
@@ -2873,7 +2874,7 @@
       "appId": 2333000,
       "title": "Silver Pines",
       "progressUrl": "https://steamcommunity.com/profiles/76561198295302795/stats/2333000/achievements/",
-      "playtimeHours": 3.95,
+      "playtimeHours": 3.97,
       "visible": true,
       "earnedAchievements": 3,
       "totalAchievements": 23,
@@ -2882,8 +2883,8 @@
       "playtimeVisible": true,
       "gamesVisible": true,
       "error": null,
-      "achievementsPlaytimeHours": 3.95,
-      "lastPlaytimeChangeAt": "2026-12-26T07:08:21.340726+00:00",
+      "achievementsPlaytimeHours": 3.97,
+      "lastPlaytimeChangeAt": "2026-12-27T15:08:32.230995+00:00",
       "firstAchievementUnlockAt": "2026-12-15T13:41:58+00:00",
       "lastAchievementUnlockAt": "2026-12-15T16:45:47+00:00",
       "unlockBurstCount": 2
@@ -32129,19 +32130,19 @@
       "appId": 1030300,
       "title": "Hollow Knight: Silksong",
       "progressUrl": "https://steamcommunity.com/profiles/76561198075996214/stats/1030300/achievements/",
-      "playtimeHours": 41.6,
+      "playtimeHours": 43.9,
       "visible": true,
-      "earnedAchievements": 30,
+      "earnedAchievements": 33,
       "totalAchievements": 56,
-      "achievementPercent": 54,
+      "achievementPercent": 59,
       "playtimeSource": "steam-web-api",
       "playtimeVisible": true,
       "gamesVisible": true,
       "error": null,
-      "achievementsPlaytimeHours": 41.6,
-      "lastPlaytimeChangeAt": "2026-12-27T11:08:45.347024+00:00",
+      "achievementsPlaytimeHours": 43.9,
+      "lastPlaytimeChangeAt": "2026-12-27T15:08:31.577558+00:00",
       "firstAchievementUnlockAt": "2026-12-12T10:01:17+00:00",
-      "lastAchievementUnlockAt": "2026-12-26T15:11:51+00:00",
+      "lastAchievementUnlockAt": "2026-12-27T12:17:22+00:00",
       "unlockBurstCount": 0,
       "popThresholdMetAt": "2026-12-13T19:19:58.447881+00:00"
     },
@@ -78353,27 +78354,27 @@
   "activeOnly": true,
   "refreshedMonth": null,
   "refreshedScope": "all",
-  "libraryUpdatedAt": "2026-12-27T11:18:03.897448+00:00",
+  "libraryUpdatedAt": "2026-12-27T15:07:27.603194+00:00",
   "libraryStats": {
-    "durationSeconds": 9.25,
+    "durationSeconds": 8.36,
     "targetProfiles": 23,
     "refreshedProfiles": 23,
     "errorProfiles": 0,
     "missingApiProfiles": 0,
     "totalProfiles": 23,
-    "totalPlaytimeRows": 14746
+    "totalPlaytimeRows": 14749
   },
   "stats": {
-    "durationSeconds": 71.34,
+    "durationSeconds": 74.69,
     "targetWins": 2437,
     "uniqueProgressTargets": 2432,
     "libraryPlaytimeHits": 2423,
-    "cachedReuses": 2379,
-    "achievementSuccesses": 4,
+    "cachedReuses": 2376,
+    "achievementSuccesses": 7,
     "achievementErrors": 49,
     "cachedFallbacks": 49,
     "unlockBackfills": 0,
-    "activityEventsRecorded": 0,
+    "activityEventsRecorded": 3,
     "hltbTitlesRequested": 1310,
     "hltbResultsAvailable": 4071
   }
