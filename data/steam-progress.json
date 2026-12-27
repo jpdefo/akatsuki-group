@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T03:08:38.448806+00:00",
+  "updatedAt": "2026-12-27T05:52:47.912056+00:00",
   "progress": [
     {
       "username": "BojanNS987",
@@ -43785,21 +43785,21 @@
       "appId": 3768760,
       "title": "007 First Light",
       "progressUrl": "https://steamcommunity.com/profiles/76561198082091554/stats/3768760/achievements/",
-      "playtimeHours": 9.97,
+      "playtimeHours": 12.03,
       "visible": true,
-      "earnedAchievements": 14,
+      "earnedAchievements": 16,
       "totalAchievements": 37,
-      "achievementPercent": 38,
+      "achievementPercent": 43,
       "playtimeSource": "steam-web-api",
       "playtimeVisible": true,
       "gamesVisible": true,
       "error": null,
-      "achievementsPlaytimeHours": 9.97,
+      "achievementsPlaytimeHours": 12.03,
       "popThresholdMetAt": "2026-10-01T11:55:41.638499+00:00",
       "firstAchievementUnlockAt": "2026-09-30T01:27:19+00:00",
-      "lastAchievementUnlockAt": "2026-12-26T19:34:45+00:00",
+      "lastAchievementUnlockAt": "2026-12-27T04:35:01+00:00",
       "unlockBurstCount": 0,
-      "lastPlaytimeChangeAt": "2026-12-26T23:08:10.872106+00:00"
+      "lastPlaytimeChangeAt": "2026-12-27T05:52:29.159672+00:00"
     },
     {
       "username": "Youdontknow",
@@ -78353,9 +78353,9 @@
   "activeOnly": true,
   "refreshedMonth": null,
   "refreshedScope": "all",
-  "libraryUpdatedAt": "2026-12-27T03:07:27.925195+00:00",
+  "libraryUpdatedAt": "2026-12-27T05:51:45.901867+00:00",
   "libraryStats": {
-    "durationSeconds": 11.11,
+    "durationSeconds": 6.54,
     "targetProfiles": 23,
     "refreshedProfiles": 23,
     "errorProfiles": 0,
@@ -78364,16 +78364,16 @@
     "totalPlaytimeRows": 14746
   },
   "stats": {
-    "durationSeconds": 81.66,
+    "durationSeconds": 68.57,
     "targetWins": 2437,
     "uniqueProgressTargets": 2432,
     "libraryPlaytimeHits": 2423,
-    "cachedReuses": 2379,
-    "achievementSuccesses": 4,
+    "cachedReuses": 2378,
+    "achievementSuccesses": 5,
     "achievementErrors": 49,
     "cachedFallbacks": 49,
     "unlockBackfills": 0,
-    "activityEventsRecorded": 0,
+    "activityEventsRecorded": 1,
     "hltbTitlesRequested": 1310,
     "hltbResultsAvailable": 4071
   }
