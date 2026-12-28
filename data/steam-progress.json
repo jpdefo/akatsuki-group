@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T07:08:30.654523+00:00",
+  "updatedAt": "2026-12-28T11:08:29.034658+00:00",
   "progress": [
     {
       "username": "BojanNS987",
@@ -2874,19 +2874,19 @@
       "appId": 2333000,
       "title": "Silver Pines",
       "progressUrl": "https://steamcommunity.com/profiles/76561198295302795/stats/2333000/achievements/",
-      "playtimeHours": 3.97,
+      "playtimeHours": 4.92,
       "visible": true,
-      "earnedAchievements": 3,
+      "earnedAchievements": 4,
       "totalAchievements": 23,
-      "achievementPercent": 13,
+      "achievementPercent": 17,
       "playtimeSource": "steam-web-api",
       "playtimeVisible": true,
       "gamesVisible": true,
       "error": null,
-      "achievementsPlaytimeHours": 3.97,
-      "lastPlaytimeChangeAt": "2026-12-27T15:08:32.230995+00:00",
+      "achievementsPlaytimeHours": 4.92,
+      "lastPlaytimeChangeAt": "2026-12-28T11:08:28.078361+00:00",
       "firstAchievementUnlockAt": "2026-12-15T13:41:58+00:00",
-      "lastAchievementUnlockAt": "2026-12-15T16:45:47+00:00",
+      "lastAchievementUnlockAt": "2026-12-28T10:25:50+00:00",
       "unlockBurstCount": 2
     },
     {
@@ -78354,27 +78354,27 @@
   "activeOnly": true,
   "refreshedMonth": null,
   "refreshedScope": "all",
-  "libraryUpdatedAt": "2026-12-28T07:07:26.793427+00:00",
+  "libraryUpdatedAt": "2026-12-28T11:07:28.300204+00:00",
   "libraryStats": {
-    "durationSeconds": 10.12,
+    "durationSeconds": 8.17,
     "targetProfiles": 23,
     "refreshedProfiles": 23,
     "errorProfiles": 0,
     "missingApiProfiles": 0,
     "totalProfiles": 23,
-    "totalPlaytimeRows": 14749
+    "totalPlaytimeRows": 14750
   },
   "stats": {
-    "durationSeconds": 74.0,
+    "durationSeconds": 68.92,
     "targetWins": 2437,
     "uniqueProgressTargets": 2432,
     "libraryPlaytimeHits": 2423,
-    "cachedReuses": 2379,
-    "achievementSuccesses": 4,
+    "cachedReuses": 2378,
+    "achievementSuccesses": 5,
     "achievementErrors": 49,
     "cachedFallbacks": 49,
     "unlockBackfills": 0,
-    "activityEventsRecorded": 0,
+    "activityEventsRecorded": 1,
     "hltbTitlesRequested": 1310,
     "hltbResultsAvailable": 4071
   }
