@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T00:05:12.354346+00:00",
+  "updatedAt": "2026-12-28T03:08:47.825450+00:00",
   "progress": [
     {
       "username": "BojanNS987",
@@ -38890,7 +38890,7 @@
       "appId": 1774580,
       "title": "STAR WARS Jedi: Survivor",
       "progressUrl": "https://steamcommunity.com/profiles/76561198011705129/stats/1774580/achievements/",
-      "playtimeHours": 13.43,
+      "playtimeHours": 15.1,
       "visible": true,
       "earnedAchievements": 11,
       "totalAchievements": 53,
@@ -38899,12 +38899,12 @@
       "playtimeVisible": true,
       "gamesVisible": true,
       "error": null,
-      "achievementsPlaytimeHours": 13.43,
+      "achievementsPlaytimeHours": 15.1,
       "popThresholdMetAt": "2026-10-22T10:44:44.560412+00:00",
       "firstAchievementUnlockAt": "2026-08-04T01:00:24+00:00",
       "lastAchievementUnlockAt": "2026-12-19T23:58:20+00:00",
       "unlockBurstCount": 3,
-      "lastPlaytimeChangeAt": "2026-12-28T00:05:10.445750+00:00"
+      "lastPlaytimeChangeAt": "2026-12-28T03:08:46.388197+00:00"
     },
     {
       "username": "Thedogma",
@@ -43786,7 +43786,7 @@
       "appId": 3768760,
       "title": "007 First Light",
       "progressUrl": "https://steamcommunity.com/profiles/76561198082091554/stats/3768760/achievements/",
-      "playtimeHours": 14.3,
+      "playtimeHours": 15.3,
       "visible": true,
       "earnedAchievements": 18,
       "totalAchievements": 37,
@@ -43795,12 +43795,12 @@
       "playtimeVisible": true,
       "gamesVisible": true,
       "error": null,
-      "achievementsPlaytimeHours": 14.3,
+      "achievementsPlaytimeHours": 15.3,
       "popThresholdMetAt": "2026-10-01T11:55:41.638499+00:00",
       "firstAchievementUnlockAt": "2026-09-30T01:27:19+00:00",
       "lastAchievementUnlockAt": "2026-12-27T23:26:53+00:00",
       "unlockBurstCount": 0,
-      "lastPlaytimeChangeAt": "2026-12-28T00:04:49.544277+00:00"
+      "lastPlaytimeChangeAt": "2026-12-28T03:08:28.473493+00:00"
     },
     {
       "username": "Youdontknow",
@@ -78354,9 +78354,9 @@
   "activeOnly": true,
   "refreshedMonth": null,
   "refreshedScope": "all",
-  "libraryUpdatedAt": "2026-12-28T00:04:04.756271+00:00",
+  "libraryUpdatedAt": "2026-12-28T03:07:46.305818+00:00",
   "libraryStats": {
-    "durationSeconds": 11.0,
+    "durationSeconds": 7.75,
     "targetProfiles": 23,
     "refreshedProfiles": 23,
     "errorProfiles": 0,
@@ -78365,7 +78365,7 @@
     "totalPlaytimeRows": 14749
   },
   "stats": {
-    "durationSeconds": 78.61,
+    "durationSeconds": 69.29,
     "targetWins": 2437,
     "uniqueProgressTargets": 2432,
     "libraryPlaytimeHits": 2423,
