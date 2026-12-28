@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T19:09:00.212286+00:00",
+  "updatedAt": "2026-12-28T22:54:14.778316+00:00",
   "progress": [
     {
       "username": "BojanNS987",
@@ -2874,7 +2874,7 @@
       "appId": 2333000,
       "title": "Silver Pines",
       "progressUrl": "https://steamcommunity.com/profiles/76561198295302795/stats/2333000/achievements/",
-      "playtimeHours": 8.6,
+      "playtimeHours": 8.87,
       "visible": true,
       "earnedAchievements": 8,
       "totalAchievements": 23,
@@ -2883,8 +2883,8 @@
       "playtimeVisible": true,
       "gamesVisible": true,
       "error": null,
-      "achievementsPlaytimeHours": 8.6,
-      "lastPlaytimeChangeAt": "2026-12-28T19:05:59.740272+00:00",
+      "achievementsPlaytimeHours": 8.87,
+      "lastPlaytimeChangeAt": "2026-12-28T22:54:13.591463+00:00",
       "firstAchievementUnlockAt": "2026-12-15T13:41:58+00:00",
       "lastAchievementUnlockAt": "2026-12-28T17:26:22+00:00",
       "unlockBurstCount": 2
@@ -38890,21 +38890,21 @@
       "appId": 1774580,
       "title": "STAR WARS Jedi: Survivor",
       "progressUrl": "https://steamcommunity.com/profiles/76561198011705129/stats/1774580/achievements/",
-      "playtimeHours": 15.1,
+      "playtimeHours": 16.48,
       "visible": true,
-      "earnedAchievements": 11,
+      "earnedAchievements": 15,
       "totalAchievements": 53,
-      "achievementPercent": 21,
+      "achievementPercent": 28,
       "playtimeSource": "steam-web-api",
       "playtimeVisible": true,
       "gamesVisible": true,
       "error": null,
-      "achievementsPlaytimeHours": 15.1,
+      "achievementsPlaytimeHours": 16.48,
       "popThresholdMetAt": "2026-10-22T10:44:44.560412+00:00",
       "firstAchievementUnlockAt": "2026-08-04T01:00:24+00:00",
-      "lastAchievementUnlockAt": "2026-12-19T23:58:20+00:00",
+      "lastAchievementUnlockAt": "2026-12-28T20:32:20+00:00",
       "unlockBurstCount": 3,
-      "lastPlaytimeChangeAt": "2026-12-28T03:08:46.388197+00:00"
+      "lastPlaytimeChangeAt": "2026-12-28T22:54:13.148041+00:00"
     },
     {
       "username": "Thedogma",
@@ -78354,9 +78354,9 @@
   "activeOnly": true,
   "refreshedMonth": null,
   "refreshedScope": "all",
-  "libraryUpdatedAt": "2026-12-28T19:07:50.043807+00:00",
+  "libraryUpdatedAt": "2026-12-28T22:53:11.877444+00:00",
   "libraryStats": {
-    "durationSeconds": 10.96,
+    "durationSeconds": 8.85,
     "targetProfiles": 23,
     "refreshedProfiles": 23,
     "errorProfiles": 0,
@@ -78365,16 +78365,16 @@
     "totalPlaytimeRows": 14754
   },
   "stats": {
-    "durationSeconds": 81.15,
+    "durationSeconds": 71.78,
     "targetWins": 2437,
     "uniqueProgressTargets": 2432,
     "libraryPlaytimeHits": 2423,
-    "cachedReuses": 2379,
-    "achievementSuccesses": 4,
+    "cachedReuses": 2377,
+    "achievementSuccesses": 6,
     "achievementErrors": 49,
     "cachedFallbacks": 49,
     "unlockBackfills": 0,
-    "activityEventsRecorded": 0,
+    "activityEventsRecorded": 2,
     "hltbTitlesRequested": 1310,
     "hltbResultsAvailable": 4071
   }
