@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T15:08:25.949638+00:00",
+  "updatedAt": "2026-12-29T16:35:19.130457+00:00",
   "progress": [
     {
       "username": "BojanNS987",
@@ -2874,7 +2874,7 @@
       "appId": 2333000,
       "title": "Silver Pines",
       "progressUrl": "https://steamcommunity.com/profiles/76561198295302795/stats/2333000/achievements/",
-      "playtimeHours": 11.02,
+      "playtimeHours": 11.32,
       "visible": true,
       "earnedAchievements": 11,
       "totalAchievements": 23,
@@ -2883,8 +2883,8 @@
       "playtimeVisible": true,
       "gamesVisible": true,
       "error": null,
-      "achievementsPlaytimeHours": 11.02,
-      "lastPlaytimeChangeAt": "2026-12-29T15:08:25.142340+00:00",
+      "achievementsPlaytimeHours": 11.32,
+      "lastPlaytimeChangeAt": "2026-12-29T16:35:17.591606+00:00",
       "firstAchievementUnlockAt": "2026-12-15T13:41:58+00:00",
       "lastAchievementUnlockAt": "2026-12-29T13:54:42+00:00",
       "unlockBurstCount": 2
@@ -78354,9 +78354,9 @@
   "activeOnly": true,
   "refreshedMonth": null,
   "refreshedScope": "all",
-  "libraryUpdatedAt": "2026-12-29T15:07:29.267701+00:00",
+  "libraryUpdatedAt": "2026-12-29T16:34:11.507101+00:00",
   "libraryStats": {
-    "durationSeconds": 5.7,
+    "durationSeconds": 9.45,
     "targetProfiles": 23,
     "refreshedProfiles": 23,
     "errorProfiles": 0,
@@ -78365,7 +78365,7 @@
     "totalPlaytimeRows": 14761
   },
   "stats": {
-    "durationSeconds": 62.41,
+    "durationSeconds": 77.1,
     "targetWins": 2437,
     "uniqueProgressTargets": 2432,
     "libraryPlaytimeHits": 2423,
