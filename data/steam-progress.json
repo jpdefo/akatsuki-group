@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T11:08:43.081830+00:00",
+  "updatedAt": "2026-12-29T12:53:48.046902+00:00",
   "progress": [
     {
       "username": "BojanNS987",
@@ -7628,7 +7628,7 @@
       "appId": 1771300,
       "title": "Kingdom Come: Deliverance II",
       "progressUrl": "https://steamcommunity.com/profiles/76561198106145311/stats/1771300/achievements/",
-      "playtimeHours": 87.67,
+      "playtimeHours": 88.45,
       "visible": true,
       "earnedAchievements": 11,
       "totalAchievements": 83,
@@ -7637,11 +7637,11 @@
       "playtimeVisible": true,
       "gamesVisible": true,
       "error": null,
-      "achievementsPlaytimeHours": 87.67,
+      "achievementsPlaytimeHours": 88.45,
       "firstAchievementUnlockAt": "2026-11-23T16:37:21+00:00",
       "lastAchievementUnlockAt": "2026-12-29T10:08:32+00:00",
       "unlockBurstCount": 0,
-      "lastPlaytimeChangeAt": "2026-12-29T11:08:41.627554+00:00",
+      "lastPlaytimeChangeAt": "2026-12-29T12:53:46.484311+00:00",
       "popThresholdMetAt": "2026-12-13T19:08:32.981463+00:00"
     },
     {
@@ -78354,9 +78354,9 @@
   "activeOnly": true,
   "refreshedMonth": null,
   "refreshedScope": "all",
-  "libraryUpdatedAt": "2026-12-29T11:07:41.878333+00:00",
+  "libraryUpdatedAt": "2026-12-29T12:52:44.955594+00:00",
   "libraryStats": {
-    "durationSeconds": 6.05,
+    "durationSeconds": 7.02,
     "targetProfiles": 23,
     "refreshedProfiles": 23,
     "errorProfiles": 0,
@@ -78365,16 +78365,16 @@
     "totalPlaytimeRows": 14754
   },
   "stats": {
-    "durationSeconds": 67.28,
+    "durationSeconds": 70.14,
     "targetWins": 2437,
     "uniqueProgressTargets": 2432,
     "libraryPlaytimeHits": 2423,
-    "cachedReuses": 2377,
-    "achievementSuccesses": 6,
+    "cachedReuses": 2378,
+    "achievementSuccesses": 5,
     "achievementErrors": 49,
     "cachedFallbacks": 49,
     "unlockBackfills": 0,
-    "activityEventsRecorded": 2,
+    "activityEventsRecorded": 1,
     "hltbTitlesRequested": 1310,
     "hltbResultsAvailable": 4071
   }
