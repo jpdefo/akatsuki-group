@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T22:15:25.734367+00:00",
+  "updatedAt": "2026-12-29T23:07:26.360496+00:00",
   "apiEnabled": true,
   "refreshedScope": "all",
   "refreshedMonth": null,
@@ -127720,8 +127720,8 @@
       "username": "zettaivanugen",
       "steamProfile": "https://steamcommunity.com/profiles/76561197975039366",
       "appId": 391540,
-      "playtimeMinutes": 197,
-      "playtimeHours": 3.28,
+      "playtimeMinutes": 227,
+      "playtimeHours": 3.78,
       "lastPlayedAt": null,
       "source": "steam-web-api"
     },
@@ -133065,7 +133065,7 @@
   ],
   "source": "steam-web-api",
   "stats": {
-    "durationSeconds": 10.98,
+    "durationSeconds": 8.16,
     "targetProfiles": 23,
     "refreshedProfiles": 23,
     "errorProfiles": 0,
