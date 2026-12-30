@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T12:03:13.616717+00:00",
+  "updatedAt": "2026-12-30T15:07:42.309182+00:00",
   "apiEnabled": true,
   "refreshedScope": "all",
   "refreshedMonth": null,
@@ -73,7 +73,7 @@
       "steamId": "76561197971221929",
       "gamesVisible": true,
       "playtimeVisible": true,
-      "gameCount": 4092,
+      "gameCount": 4094,
       "error": null
     },
     {
@@ -4744,8 +4744,8 @@
       "username": "BojanNS987",
       "steamProfile": "https://steamcommunity.com/profiles/76561198295302795",
       "appId": 2417610,
-      "playtimeMinutes": 201,
-      "playtimeHours": 3.35,
+      "playtimeMinutes": 207,
+      "playtimeHours": 3.45,
       "lastPlayedAt": null,
       "source": "steam-web-api"
     },
@@ -34381,8 +34381,8 @@
       "username": "chOOkity",
       "steamProfile": "https://steamcommunity.com/profiles/76561197994366772",
       "appId": 1097150,
-      "playtimeMinutes": 10550,
-      "playtimeHours": 175.83,
+      "playtimeMinutes": 10580,
+      "playtimeHours": 176.33,
       "lastPlayedAt": null,
       "source": "steam-web-api"
     },
@@ -78265,8 +78265,8 @@
       "username": "Krlesnik",
       "steamProfile": "https://steamcommunity.com/profiles/76561198010348380",
       "appId": 2072450,
-      "playtimeMinutes": 925,
-      "playtimeHours": 15.42,
+      "playtimeMinutes": 1039,
+      "playtimeHours": 17.32,
       "lastPlayedAt": null,
       "source": "steam-web-api"
     },
@@ -88867,8 +88867,8 @@
       "username": "Millsshogun",
       "steamProfile": "https://steamcommunity.com/profiles/76561198075996214",
       "appId": 1030300,
-      "playtimeMinutes": 2889,
-      "playtimeHours": 48.15,
+      "playtimeMinutes": 3062,
+      "playtimeHours": 51.03,
       "lastPlayedAt": null,
       "source": "steam-web-api"
     },
@@ -114346,8 +114346,8 @@
       "username": "Wintermute101",
       "steamProfile": "https://steamcommunity.com/profiles/76561198039764534",
       "appId": 2868840,
-      "playtimeMinutes": 13358,
-      "playtimeHours": 222.63,
+      "playtimeMinutes": 13396,
+      "playtimeHours": 223.27,
       "lastPlayedAt": null,
       "source": "steam-web-api"
     },
@@ -133065,7 +133065,7 @@
   ],
   "source": "steam-web-api",
   "stats": {
-    "durationSeconds": 10.35,
+    "durationSeconds": 7.36,
     "targetProfiles": 23,
     "refreshedProfiles": 23,
     "errorProfiles": 0,
