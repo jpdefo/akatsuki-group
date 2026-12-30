@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T06:37:28.340459+00:00",
+  "updatedAt": "2026-12-30T07:07:26.491351+00:00",
   "apiEnabled": true,
   "refreshedScope": "all",
   "refreshedMonth": null,
@@ -133065,7 +133065,7 @@
   ],
   "source": "steam-web-api",
   "stats": {
-    "durationSeconds": 6.83,
+    "durationSeconds": 8.37,
     "targetProfiles": 23,
     "refreshedProfiles": 23,
     "errorProfiles": 0,
