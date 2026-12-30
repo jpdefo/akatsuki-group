@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T15:08:43.047669+00:00",
+  "updatedAt": "2026-12-30T16:10:13.946384+00:00",
   "progress": [
     {
       "username": "BojanNS987",
@@ -9001,14 +9001,14 @@
       "earnedAchievements": 32,
       "totalAchievements": 34,
       "achievementPercent": 94,
-      "playtimeHours": 176.33,
+      "playtimeHours": 177.2,
       "error": null,
       "playtimeSource": "steam-web-api",
       "playtimeVisible": true,
       "gamesVisible": true,
-      "achievementsPlaytimeHours": 176.33,
+      "achievementsPlaytimeHours": 177.2,
       "popThresholdMetAt": "2026-06-26T07:11:08.797952+00:00",
-      "lastPlaytimeChangeAt": "2026-12-30T15:08:38.616295+00:00",
+      "lastPlaytimeChangeAt": "2026-12-30T16:10:09.742972+00:00",
       "firstAchievementUnlockAt": "2021-07-07T16:47:46+00:00",
       "lastAchievementUnlockAt": "2024-04-04T15:01:29+00:00",
       "unlockBurstCount": 2
@@ -78355,9 +78355,9 @@
   "activeOnly": true,
   "refreshedMonth": null,
   "refreshedScope": "all",
-  "libraryUpdatedAt": "2026-12-30T15:07:42.309182+00:00",
+  "libraryUpdatedAt": "2026-12-30T16:09:12.758325+00:00",
   "libraryStats": {
-    "durationSeconds": 7.36,
+    "durationSeconds": 6.48,
     "targetProfiles": 23,
     "refreshedProfiles": 23,
     "errorProfiles": 0,
@@ -78366,16 +78366,16 @@
     "totalPlaytimeRows": 14761
   },
   "stats": {
-    "durationSeconds": 68.12,
+    "durationSeconds": 67.68,
     "targetWins": 2437,
     "uniqueProgressTargets": 2432,
     "libraryPlaytimeHits": 2423,
-    "cachedReuses": 2376,
-    "achievementSuccesses": 7,
+    "cachedReuses": 2378,
+    "achievementSuccesses": 5,
     "achievementErrors": 49,
     "cachedFallbacks": 49,
     "unlockBackfills": 0,
-    "activityEventsRecorded": 4,
+    "activityEventsRecorded": 1,
     "hltbTitlesRequested": 1310,
     "hltbResultsAvailable": 4071
   }
