@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T03:07:25.162769+00:00",
+  "updatedAt": "2026-12-30T06:37:28.340459+00:00",
   "apiEnabled": true,
   "refreshedScope": "all",
   "refreshedMonth": null,
@@ -109612,8 +109612,8 @@
       "username": "Thedogma",
       "steamProfile": "https://steamcommunity.com/profiles/76561198011705129",
       "appId": 2552430,
-      "playtimeMinutes": 4905,
-      "playtimeHours": 81.75,
+      "playtimeMinutes": 4938,
+      "playtimeHours": 82.3,
       "lastPlayedAt": null,
       "source": "steam-web-api"
     },
@@ -133065,7 +133065,7 @@
   ],
   "source": "steam-web-api",
   "stats": {
-    "durationSeconds": 5.98,
+    "durationSeconds": 6.83,
     "targetProfiles": 23,
     "refreshedProfiles": 23,
     "errorProfiles": 0,
