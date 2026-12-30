@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T19:51:54.460610+00:00",
+  "updatedAt": "2026-12-30T22:12:55.243377+00:00",
   "progress": [
     {
       "username": "BojanNS987",
@@ -32131,19 +32131,19 @@
       "appId": 1030300,
       "title": "Hollow Knight: Silksong",
       "progressUrl": "https://steamcommunity.com/profiles/76561198075996214/stats/1030300/achievements/",
-      "playtimeHours": 52.43,
+      "playtimeHours": 53.62,
       "visible": true,
-      "earnedAchievements": 43,
+      "earnedAchievements": 45,
       "totalAchievements": 56,
-      "achievementPercent": 77,
+      "achievementPercent": 80,
       "playtimeSource": "steam-web-api",
       "playtimeVisible": true,
       "gamesVisible": true,
       "error": null,
-      "achievementsPlaytimeHours": 52.43,
-      "lastPlaytimeChangeAt": "2026-12-30T19:51:51.889418+00:00",
+      "achievementsPlaytimeHours": 53.62,
+      "lastPlaytimeChangeAt": "2026-12-30T22:12:53.624639+00:00",
       "firstAchievementUnlockAt": "2026-12-12T10:01:17+00:00",
-      "lastAchievementUnlockAt": "2026-12-30T19:44:05+00:00",
+      "lastAchievementUnlockAt": "2026-12-30T22:08:25+00:00",
       "unlockBurstCount": 0,
       "popThresholdMetAt": "2026-12-13T19:19:58.447881+00:00"
     },
@@ -41633,7 +41633,7 @@
       "earnedAchievements": 0,
       "totalAchievements": 0,
       "achievementPercent": 0,
-      "playtimeHours": 223.93,
+      "playtimeHours": 224.32,
       "error": "HTTP Error 500: Internal Server Error",
       "playtimeSource": "steam-web-api",
       "playtimeVisible": true,
@@ -78355,9 +78355,9 @@
   "activeOnly": true,
   "refreshedMonth": null,
   "refreshedScope": "all",
-  "libraryUpdatedAt": "2026-12-30T19:50:42.769770+00:00",
+  "libraryUpdatedAt": "2026-12-30T22:11:50.121635+00:00",
   "libraryStats": {
-    "durationSeconds": 12.5,
+    "durationSeconds": 9.24,
     "targetProfiles": 23,
     "refreshedProfiles": 23,
     "errorProfiles": 0,
@@ -78366,7 +78366,7 @@
     "totalPlaytimeRows": 14762
   },
   "stats": {
-    "durationSeconds": 84.21,
+    "durationSeconds": 74.38,
     "targetWins": 2437,
     "uniqueProgressTargets": 2432,
     "libraryPlaytimeHits": 2423,
