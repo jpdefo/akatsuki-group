@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T11:08:27.308877+00:00",
+  "updatedAt": "2026-12-30T12:04:22.777193+00:00",
   "progress": [
     {
       "username": "BojanNS987",
@@ -2978,20 +2978,21 @@
       "appId": 2417610,
       "title": "METAL GEAR SOLID Δ: SNAKE EATER",
       "progressUrl": "https://steamcommunity.com/profiles/76561198295302795/stats/2417610/achievements/",
-      "playtimeHours": 2.5,
+      "playtimeHours": 3.35,
       "visible": true,
-      "earnedAchievements": 5,
+      "earnedAchievements": 7,
       "totalAchievements": 45,
-      "achievementPercent": 11,
+      "achievementPercent": 16,
       "playtimeSource": "steam-web-api",
       "playtimeVisible": true,
       "gamesVisible": true,
       "error": null,
-      "achievementsPlaytimeHours": 2.5,
-      "lastPlaytimeChangeAt": "2026-12-30T11:08:25.991135+00:00",
+      "achievementsPlaytimeHours": 3.35,
+      "lastPlaytimeChangeAt": "2026-12-30T12:04:21.341503+00:00",
       "firstAchievementUnlockAt": "2026-12-15T16:58:25+00:00",
-      "lastAchievementUnlockAt": "2026-12-30T09:53:34+00:00",
-      "unlockBurstCount": 0
+      "lastAchievementUnlockAt": "2026-12-30T11:52:31+00:00",
+      "unlockBurstCount": 0,
+      "popThresholdMetAt": "2026-12-30T12:04:22.776278+00:00"
     },
     {
       "username": "BojanNS987",
@@ -32130,7 +32131,7 @@
       "appId": 1030300,
       "title": "Hollow Knight: Silksong",
       "progressUrl": "https://steamcommunity.com/profiles/76561198075996214/stats/1030300/achievements/",
-      "playtimeHours": 47.15,
+      "playtimeHours": 48.15,
       "visible": true,
       "earnedAchievements": 37,
       "totalAchievements": 56,
@@ -32139,8 +32140,8 @@
       "playtimeVisible": true,
       "gamesVisible": true,
       "error": null,
-      "achievementsPlaytimeHours": 47.15,
-      "lastPlaytimeChangeAt": "2026-12-30T11:08:25.657213+00:00",
+      "achievementsPlaytimeHours": 48.15,
+      "lastPlaytimeChangeAt": "2026-12-30T12:04:21.021488+00:00",
       "firstAchievementUnlockAt": "2026-12-12T10:01:17+00:00",
       "lastAchievementUnlockAt": "2026-12-30T11:05:13+00:00",
       "unlockBurstCount": 0,
@@ -78354,9 +78355,9 @@
   "activeOnly": true,
   "refreshedMonth": null,
   "refreshedScope": "all",
-  "libraryUpdatedAt": "2026-12-30T11:07:25.011938+00:00",
+  "libraryUpdatedAt": "2026-12-30T12:03:13.616717+00:00",
   "libraryStats": {
-    "durationSeconds": 8.08,
+    "durationSeconds": 10.35,
     "targetProfiles": 23,
     "refreshedProfiles": 23,
     "errorProfiles": 0,
@@ -78365,7 +78366,7 @@
     "totalPlaytimeRows": 14761
   },
   "stats": {
-    "durationSeconds": 70.4,
+    "durationSeconds": 79.54,
     "targetWins": 2437,
     "uniqueProgressTargets": 2432,
     "libraryPlaytimeHits": 2423,
