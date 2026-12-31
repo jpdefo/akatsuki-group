@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T12:32:53.423695+00:00",
+  "updatedAt": "2026-12-31T15:07:25.350865+00:00",
   "apiEnabled": true,
   "refreshedScope": "all",
   "refreshedMonth": null,
@@ -10,7 +10,7 @@
       "steamId": "76561198295302795",
       "gamesVisible": true,
       "playtimeVisible": true,
-      "gameCount": 903,
+      "gameCount": 909,
       "error": null
     },
     {
@@ -28,7 +28,7 @@
       "steamId": "76561198106145311",
       "gamesVisible": true,
       "playtimeVisible": true,
-      "gameCount": 18585,
+      "gameCount": 18586,
       "error": null
     },
     {
@@ -1884,6 +1884,15 @@
       "appId": 683320,
       "playtimeMinutes": 208,
       "playtimeHours": 3.47,
+      "lastPlayedAt": null,
+      "source": "steam-web-api"
+    },
+    {
+      "username": "BojanNS987",
+      "steamProfile": "https://steamcommunity.com/profiles/76561198295302795",
+      "appId": 686060,
+      "playtimeMinutes": 0,
+      "playtimeHours": 0.0,
       "lastPlayedAt": null,
       "source": "steam-web-api"
     },
@@ -4293,6 +4302,15 @@
     {
       "username": "BojanNS987",
       "steamProfile": "https://steamcommunity.com/profiles/76561198295302795",
+      "appId": 1875580,
+      "playtimeMinutes": 0,
+      "playtimeHours": 0.0,
+      "lastPlayedAt": null,
+      "source": "steam-web-api"
+    },
+    {
+      "username": "BojanNS987",
+      "steamProfile": "https://steamcommunity.com/profiles/76561198295302795",
       "appId": 1887840,
       "playtimeMinutes": 196,
       "playtimeHours": 3.27,
@@ -4476,6 +4494,15 @@
       "appId": 2054970,
       "playtimeMinutes": 686,
       "playtimeHours": 11.43,
+      "lastPlayedAt": null,
+      "source": "steam-web-api"
+    },
+    {
+      "username": "BojanNS987",
+      "steamProfile": "https://steamcommunity.com/profiles/76561198295302795",
+      "appId": 2057760,
+      "playtimeMinutes": 0,
+      "playtimeHours": 0.0,
       "lastPlayedAt": null,
       "source": "steam-web-api"
     },
@@ -4744,8 +4771,8 @@
       "username": "BojanNS987",
       "steamProfile": "https://steamcommunity.com/profiles/76561198295302795",
       "appId": 2417610,
-      "playtimeMinutes": 407,
-      "playtimeHours": 6.78,
+      "playtimeMinutes": 439,
+      "playtimeHours": 7.32,
       "lastPlayedAt": null,
       "source": "steam-web-api"
     },
@@ -4989,6 +5016,15 @@
       "appId": 2821610,
       "playtimeMinutes": 284,
       "playtimeHours": 4.73,
+      "lastPlayedAt": null,
+      "source": "steam-web-api"
+    },
+    {
+      "username": "BojanNS987",
+      "steamProfile": "https://steamcommunity.com/profiles/76561198295302795",
+      "appId": 2828710,
+      "playtimeMinutes": 0,
+      "playtimeHours": 0.0,
       "lastPlayedAt": null,
       "source": "steam-web-api"
     },
@@ -72534,7 +72570,7 @@
       "appId": 2638890,
       "playtimeMinutes": 1397,
       "playtimeHours": 23.28,
-      "lastPlayedAt": "2026-12-31T03:38:05+00:00",
+      "lastPlayedAt": "2026-12-31T14:57:08+00:00",
       "source": "steam-web-api"
     },
     {
@@ -78274,8 +78310,8 @@
       "username": "Krlesnik",
       "steamProfile": "https://steamcommunity.com/profiles/76561198010348380",
       "appId": 2072450,
-      "playtimeMinutes": 1620,
-      "playtimeHours": 27.0,
+      "playtimeMinutes": 1740,
+      "playtimeHours": 29.0,
       "lastPlayedAt": null,
       "source": "steam-web-api"
     },
@@ -133057,8 +133093,8 @@
       "username": "zettaivanugen",
       "steamProfile": "https://steamcommunity.com/profiles/76561197975039366",
       "appId": 4115450,
-      "playtimeMinutes": 19,
-      "playtimeHours": 0.32,
+      "playtimeMinutes": 45,
+      "playtimeHours": 0.75,
       "lastPlayedAt": null,
       "source": "steam-web-api"
     },
@@ -133074,12 +133110,12 @@
   ],
   "source": "steam-web-api",
   "stats": {
-    "durationSeconds": 6.28,
+    "durationSeconds": 6.76,
     "targetProfiles": 23,
     "refreshedProfiles": 23,
     "errorProfiles": 0,
     "missingApiProfiles": 0,
     "totalProfiles": 23,
-    "totalPlaytimeRows": 14762
+    "totalPlaytimeRows": 14766
   }
 }

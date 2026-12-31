@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T12:33:52.759813+00:00",
+  "updatedAt": "2026-12-31T15:08:29.593369+00:00",
   "progress": [
     {
       "username": "BojanNS987",
@@ -2978,19 +2978,19 @@
       "appId": 2417610,
       "title": "METAL GEAR SOLID Δ: SNAKE EATER",
       "progressUrl": "https://steamcommunity.com/profiles/76561198295302795/stats/2417610/achievements/",
-      "playtimeHours": 6.78,
+      "playtimeHours": 7.32,
       "visible": true,
-      "earnedAchievements": 12,
+      "earnedAchievements": 13,
       "totalAchievements": 45,
-      "achievementPercent": 27,
+      "achievementPercent": 29,
       "playtimeSource": "steam-web-api",
       "playtimeVisible": true,
       "gamesVisible": true,
       "error": null,
-      "achievementsPlaytimeHours": 6.78,
-      "lastPlaytimeChangeAt": "2026-12-31T11:08:28.147444+00:00",
+      "achievementsPlaytimeHours": 7.32,
+      "lastPlaytimeChangeAt": "2026-12-31T15:08:27.993786+00:00",
       "firstAchievementUnlockAt": "2026-12-15T16:58:25+00:00",
-      "lastAchievementUnlockAt": "2026-12-31T08:21:18+00:00",
+      "lastAchievementUnlockAt": "2026-12-31T12:56:11+00:00",
       "unlockBurstCount": 0,
       "popThresholdMetAt": "2026-12-30T12:04:22.776278+00:00"
     },
@@ -78355,27 +78355,27 @@
   "activeOnly": true,
   "refreshedMonth": null,
   "refreshedScope": "all",
-  "libraryUpdatedAt": "2026-12-31T12:32:53.423695+00:00",
+  "libraryUpdatedAt": "2026-12-31T15:07:25.350865+00:00",
   "libraryStats": {
-    "durationSeconds": 6.28,
+    "durationSeconds": 6.76,
     "targetProfiles": 23,
     "refreshedProfiles": 23,
     "errorProfiles": 0,
     "missingApiProfiles": 0,
     "totalProfiles": 23,
-    "totalPlaytimeRows": 14762
+    "totalPlaytimeRows": 14766
   },
   "stats": {
-    "durationSeconds": 65.64,
+    "durationSeconds": 71.03,
     "targetWins": 2437,
     "uniqueProgressTargets": 2432,
     "libraryPlaytimeHits": 2423,
-    "cachedReuses": 2379,
-    "achievementSuccesses": 4,
+    "cachedReuses": 2378,
+    "achievementSuccesses": 5,
     "achievementErrors": 49,
     "cachedFallbacks": 49,
     "unlockBackfills": 0,
-    "activityEventsRecorded": 0,
+    "activityEventsRecorded": 1,
     "hltbTitlesRequested": 1310,
     "hltbResultsAvailable": 4071
   }
