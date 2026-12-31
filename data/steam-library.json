@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T15:07:25.350865+00:00",
+  "updatedAt": "2026-12-31T16:26:50.012689+00:00",
   "apiEnabled": true,
   "refreshedScope": "all",
   "refreshedMonth": null,
@@ -1504,8 +1504,8 @@
       "username": "BojanNS987",
       "steamProfile": "https://steamcommunity.com/profiles/76561198295302795",
       "appId": 553420,
-      "playtimeMinutes": 50,
-      "playtimeHours": 0.83,
+      "playtimeMinutes": 62,
+      "playtimeHours": 1.03,
       "lastPlayedAt": null,
       "source": "steam-web-api"
     },
@@ -5023,8 +5023,8 @@
       "username": "BojanNS987",
       "steamProfile": "https://steamcommunity.com/profiles/76561198295302795",
       "appId": 2828710,
-      "playtimeMinutes": 0,
-      "playtimeHours": 0.0,
+      "playtimeMinutes": 3,
+      "playtimeHours": 0.05,
       "lastPlayedAt": null,
       "source": "steam-web-api"
     },
@@ -37675,8 +37675,8 @@
       "username": "chOOkity",
       "steamProfile": "https://steamcommunity.com/profiles/76561197994366772",
       "appId": 2651280,
-      "playtimeMinutes": 2580,
-      "playtimeHours": 43.0,
+      "playtimeMinutes": 2640,
+      "playtimeHours": 44.0,
       "lastPlayedAt": null,
       "source": "steam-web-api"
     },
@@ -72568,9 +72568,9 @@
       "username": "Koalala",
       "steamProfile": "https://steamcommunity.com/profiles/76561198065466175",
       "appId": 2638890,
-      "playtimeMinutes": 1397,
-      "playtimeHours": 23.28,
-      "lastPlayedAt": "2026-12-31T14:57:08+00:00",
+      "playtimeMinutes": 1471,
+      "playtimeHours": 24.52,
+      "lastPlayedAt": "2026-12-31T16:11:21+00:00",
       "source": "steam-web-api"
     },
     {
@@ -78310,8 +78310,8 @@
       "username": "Krlesnik",
       "steamProfile": "https://steamcommunity.com/profiles/76561198010348380",
       "appId": 2072450,
-      "playtimeMinutes": 1740,
-      "playtimeHours": 29.0,
+      "playtimeMinutes": 1795,
+      "playtimeHours": 29.92,
       "lastPlayedAt": null,
       "source": "steam-web-api"
     },
@@ -88912,8 +88912,8 @@
       "username": "Millsshogun",
       "steamProfile": "https://steamcommunity.com/profiles/76561198075996214",
       "appId": 1030300,
-      "playtimeMinutes": 3280,
-      "playtimeHours": 54.67,
+      "playtimeMinutes": 3310,
+      "playtimeHours": 55.17,
       "lastPlayedAt": null,
       "source": "steam-web-api"
     },
@@ -133110,7 +133110,7 @@
   ],
   "source": "steam-web-api",
   "stats": {
-    "durationSeconds": 6.76,
+    "durationSeconds": 6.85,
     "targetProfiles": 23,
     "refreshedProfiles": 23,
     "errorProfiles": 0,
