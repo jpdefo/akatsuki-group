@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T15:08:38.447036+00:00",
+  "updatedAt": "2027-01-01T16:44:47.484011+00:00",
   "progress": [
     {
       "username": "BojanNS987",
@@ -31342,19 +31342,19 @@
       "appId": 2358720,
       "title": "Black Myth: Wukong",
       "progressUrl": "https://steamcommunity.com/profiles/76561198092676316/stats/2358720/achievements/",
-      "playtimeHours": 10.07,
+      "playtimeHours": 10.57,
       "visible": true,
-      "earnedAchievements": 4,
+      "earnedAchievements": 5,
       "totalAchievements": 81,
-      "achievementPercent": 5,
+      "achievementPercent": 6,
       "playtimeSource": "steam-web-api",
       "playtimeVisible": true,
       "gamesVisible": true,
       "error": null,
-      "achievementsPlaytimeHours": 10.07,
-      "lastPlaytimeChangeAt": "2027-01-01T13:01:06.819439+00:00",
+      "achievementsPlaytimeHours": 10.57,
+      "lastPlaytimeChangeAt": "2027-01-01T16:44:46.129115+00:00",
       "firstAchievementUnlockAt": "2027-01-01T10:23:24+00:00",
-      "lastAchievementUnlockAt": "2027-01-01T12:21:54+00:00",
+      "lastAchievementUnlockAt": "2027-01-01T16:38:58+00:00",
       "unlockBurstCount": 0
     },
     {
@@ -41633,7 +41633,7 @@
       "earnedAchievements": 0,
       "totalAchievements": 0,
       "achievementPercent": 0,
-      "playtimeHours": 225.12,
+      "playtimeHours": 225.13,
       "error": "HTTP Error 500: Internal Server Error",
       "playtimeSource": "steam-web-api",
       "playtimeVisible": true,
@@ -43787,7 +43787,7 @@
       "appId": 3768760,
       "title": "007 First Light",
       "progressUrl": "https://steamcommunity.com/profiles/76561198082091554/stats/3768760/achievements/",
-      "playtimeHours": 15.3,
+      "playtimeHours": 15.35,
       "visible": true,
       "earnedAchievements": 18,
       "totalAchievements": 37,
@@ -43796,12 +43796,12 @@
       "playtimeVisible": true,
       "gamesVisible": true,
       "error": null,
-      "achievementsPlaytimeHours": 15.3,
+      "achievementsPlaytimeHours": 15.35,
       "popThresholdMetAt": "2026-10-01T11:55:41.638499+00:00",
       "firstAchievementUnlockAt": "2026-09-30T01:27:19+00:00",
       "lastAchievementUnlockAt": "2026-12-27T23:26:53+00:00",
       "unlockBurstCount": 0,
-      "lastPlaytimeChangeAt": "2026-12-28T03:08:28.473493+00:00"
+      "lastPlaytimeChangeAt": "2027-01-01T16:44:26.327555+00:00"
     },
     {
       "username": "Youdontknow",
@@ -78355,9 +78355,9 @@
   "activeOnly": true,
   "refreshedMonth": null,
   "refreshedScope": "all",
-  "libraryUpdatedAt": "2027-01-01T15:07:42.574188+00:00",
+  "libraryUpdatedAt": "2027-01-01T16:43:42.123106+00:00",
   "libraryStats": {
-    "durationSeconds": 4.83,
+    "durationSeconds": 9.27,
     "targetProfiles": 23,
     "refreshedProfiles": 23,
     "errorProfiles": 0,
@@ -78366,16 +78366,16 @@
     "totalPlaytimeRows": 14766
   },
   "stats": {
-    "durationSeconds": 60.73,
+    "durationSeconds": 74.65,
     "targetWins": 2437,
     "uniqueProgressTargets": 2432,
     "libraryPlaytimeHits": 2423,
-    "cachedReuses": 2379,
-    "achievementSuccesses": 4,
+    "cachedReuses": 2377,
+    "achievementSuccesses": 6,
     "achievementErrors": 49,
     "cachedFallbacks": 49,
     "unlockBackfills": 0,
-    "activityEventsRecorded": 0,
+    "activityEventsRecorded": 2,
     "hltbTitlesRequested": 1310,
     "hltbResultsAvailable": 4071
   }
