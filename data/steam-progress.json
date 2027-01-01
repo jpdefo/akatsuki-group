@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T20:19:52.338670+00:00",
+  "updatedAt": "2027-01-01T22:20:59.022876+00:00",
   "progress": [
     {
       "username": "BojanNS987",
@@ -9058,19 +9058,20 @@
       "title": "Chorus",
       "progressUrl": "https://steamcommunity.com/profiles/76561197994366772/stats/1153640/achievements/",
       "visible": true,
-      "earnedAchievements": 41,
+      "earnedAchievements": 42,
       "totalAchievements": 42,
-      "achievementPercent": 98,
-      "playtimeHours": 112.48,
+      "achievementPercent": 100,
+      "playtimeHours": 113.0,
       "error": null,
       "playtimeSource": "steam-web-api",
       "playtimeVisible": true,
       "gamesVisible": true,
-      "achievementsPlaytimeHours": 112.48,
+      "achievementsPlaytimeHours": 113.0,
       "popThresholdMetAt": "2026-06-26T07:11:08.797958+00:00",
       "firstAchievementUnlockAt": "2022-04-11T18:54:01+00:00",
-      "lastAchievementUnlockAt": "2022-05-10T19:01:59+00:00",
-      "unlockBurstCount": 2
+      "lastAchievementUnlockAt": "2027-01-01T21:03:23+00:00",
+      "unlockBurstCount": 2,
+      "lastPlaytimeChangeAt": "2027-01-01T22:20:55.289219+00:00"
     },
     {
       "username": "chOOkity",
@@ -10634,16 +10635,17 @@
       "earnedAchievements": 27,
       "totalAchievements": 29,
       "achievementPercent": 93,
-      "playtimeHours": 38.4,
+      "playtimeHours": 38.87,
       "error": null,
       "playtimeSource": "steam-web-api",
       "playtimeVisible": true,
       "gamesVisible": true,
-      "achievementsPlaytimeHours": 38.4,
+      "achievementsPlaytimeHours": 38.87,
       "popThresholdMetAt": "2026-06-26T07:11:08.798142+00:00",
       "firstAchievementUnlockAt": "2025-11-03T18:20:27+00:00",
       "lastAchievementUnlockAt": "2026-06-22T21:00:53+00:00",
-      "unlockBurstCount": 2
+      "unlockBurstCount": 2,
+      "lastPlaytimeChangeAt": "2027-01-01T22:20:41.564112+00:00"
     },
     {
       "username": "chOOkity",
@@ -32132,20 +32134,20 @@
       "appId": 1030300,
       "title": "Hollow Knight: Silksong",
       "progressUrl": "https://steamcommunity.com/profiles/76561198075996214/stats/1030300/achievements/",
-      "playtimeHours": 58.43,
+      "playtimeHours": 59.23,
       "visible": true,
-      "earnedAchievements": 49,
+      "earnedAchievements": 52,
       "totalAchievements": 56,
-      "achievementPercent": 88,
+      "achievementPercent": 93,
       "playtimeSource": "steam-web-api",
       "playtimeVisible": true,
       "gamesVisible": true,
       "error": null,
-      "achievementsPlaytimeHours": 58.43,
-      "lastPlaytimeChangeAt": "2027-01-01T20:19:49.902824+00:00",
+      "achievementsPlaytimeHours": 59.23,
+      "lastPlaytimeChangeAt": "2027-01-01T22:20:57.913752+00:00",
       "firstAchievementUnlockAt": "2026-12-12T10:01:17+00:00",
-      "lastAchievementUnlockAt": "2027-01-01T19:19:42+00:00",
-      "unlockBurstCount": 0,
+      "lastAchievementUnlockAt": "2027-01-01T20:50:56+00:00",
+      "unlockBurstCount": 2,
       "popThresholdMetAt": "2026-12-13T19:19:58.447881+00:00"
     },
     {
@@ -78350,15 +78352,22 @@
       "hltbHours": null,
       "matchedTitle": "",
       "url": ""
+    },
+    {
+      "title": "REPLACED",
+      "appId": 1663850,
+      "hltbHours": 10.8,
+      "matchedTitle": "Replaced",
+      "url": "https://howlongtobeat.com/game/93944"
     }
   ],
   "steamApiEnabled": true,
   "activeOnly": true,
   "refreshedMonth": null,
   "refreshedScope": "all",
-  "libraryUpdatedAt": "2027-01-01T20:18:41.445851+00:00",
+  "libraryUpdatedAt": "2027-01-01T22:20:03.056163+00:00",
   "libraryStats": {
-    "durationSeconds": 9.36,
+    "durationSeconds": 87.53,
     "targetProfiles": 23,
     "refreshedProfiles": 23,
     "errorProfiles": 0,
@@ -78367,17 +78376,17 @@
     "totalPlaytimeRows": 14766
   },
   "stats": {
-    "durationSeconds": 80.27,
+    "durationSeconds": 143.52,
     "targetWins": 2437,
     "uniqueProgressTargets": 2432,
     "libraryPlaytimeHits": 2423,
-    "cachedReuses": 2377,
-    "achievementSuccesses": 6,
+    "cachedReuses": 2376,
+    "achievementSuccesses": 7,
     "achievementErrors": 49,
     "cachedFallbacks": 49,
     "unlockBackfills": 0,
-    "activityEventsRecorded": 2,
+    "activityEventsRecorded": 3,
     "hltbTitlesRequested": 1310,
-    "hltbResultsAvailable": 4071
+    "hltbResultsAvailable": 4072
   }
 }
