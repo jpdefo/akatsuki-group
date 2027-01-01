@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T07:08:17.728461+00:00",
+  "updatedAt": "2027-01-01T11:08:16.357467+00:00",
   "progress": [
     {
       "username": "BojanNS987",
@@ -31342,19 +31342,19 @@
       "appId": 2358720,
       "title": "Black Myth: Wukong",
       "progressUrl": "https://steamcommunity.com/profiles/76561198092676316/stats/2358720/achievements/",
-      "playtimeHours": 7.63,
+      "playtimeHours": 8.63,
       "visible": true,
-      "earnedAchievements": 0,
+      "earnedAchievements": 1,
       "totalAchievements": 81,
-      "achievementPercent": 0,
+      "achievementPercent": 1,
       "playtimeSource": "steam-web-api",
       "playtimeVisible": true,
       "gamesVisible": true,
       "error": null,
-      "achievementsPlaytimeHours": 7.63,
-      "lastPlaytimeChangeAt": "2026-12-19T03:08:39.297958+00:00",
-      "firstAchievementUnlockAt": null,
-      "lastAchievementUnlockAt": null,
+      "achievementsPlaytimeHours": 8.63,
+      "lastPlaytimeChangeAt": "2027-01-01T11:08:15.477626+00:00",
+      "firstAchievementUnlockAt": "2027-01-01T10:23:24+00:00",
+      "lastAchievementUnlockAt": "2027-01-01T10:23:24+00:00",
       "unlockBurstCount": 0
     },
     {
@@ -78355,9 +78355,9 @@
   "activeOnly": true,
   "refreshedMonth": null,
   "refreshedScope": "all",
-  "libraryUpdatedAt": "2027-01-01T07:07:17.830197+00:00",
+  "libraryUpdatedAt": "2027-01-01T11:07:18.961081+00:00",
   "libraryStats": {
-    "durationSeconds": 5.91,
+    "durationSeconds": 4.89,
     "targetProfiles": 23,
     "refreshedProfiles": 23,
     "errorProfiles": 0,
@@ -78366,16 +78366,16 @@
     "totalPlaytimeRows": 14766
   },
   "stats": {
-    "durationSeconds": 65.83,
+    "durationSeconds": 62.31,
     "targetWins": 2437,
     "uniqueProgressTargets": 2432,
     "libraryPlaytimeHits": 2423,
-    "cachedReuses": 2379,
-    "achievementSuccesses": 4,
+    "cachedReuses": 2378,
+    "achievementSuccesses": 5,
     "achievementErrors": 49,
     "cachedFallbacks": 49,
     "unlockBackfills": 0,
-    "activityEventsRecorded": 0,
+    "activityEventsRecorded": 1,
     "hltbTitlesRequested": 1310,
     "hltbResultsAvailable": 4071
   }
