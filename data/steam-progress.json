@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T16:44:47.484011+00:00",
+  "updatedAt": "2027-01-01T19:08:48.829094+00:00",
   "progress": [
     {
       "username": "BojanNS987",
@@ -31342,20 +31342,21 @@
       "appId": 2358720,
       "title": "Black Myth: Wukong",
       "progressUrl": "https://steamcommunity.com/profiles/76561198092676316/stats/2358720/achievements/",
-      "playtimeHours": 10.57,
+      "playtimeHours": 13.07,
       "visible": true,
-      "earnedAchievements": 5,
+      "earnedAchievements": 9,
       "totalAchievements": 81,
-      "achievementPercent": 6,
+      "achievementPercent": 11,
       "playtimeSource": "steam-web-api",
       "playtimeVisible": true,
       "gamesVisible": true,
       "error": null,
-      "achievementsPlaytimeHours": 10.57,
-      "lastPlaytimeChangeAt": "2027-01-01T16:44:46.129115+00:00",
+      "achievementsPlaytimeHours": 13.07,
+      "lastPlaytimeChangeAt": "2027-01-01T19:08:47.082483+00:00",
       "firstAchievementUnlockAt": "2027-01-01T10:23:24+00:00",
-      "lastAchievementUnlockAt": "2027-01-01T16:38:58+00:00",
-      "unlockBurstCount": 0
+      "lastAchievementUnlockAt": "2027-01-01T17:44:33+00:00",
+      "unlockBurstCount": 0,
+      "popThresholdMetAt": "2027-01-01T19:08:48.828666+00:00"
     },
     {
       "username": "leniu",
@@ -32131,7 +32132,7 @@
       "appId": 1030300,
       "title": "Hollow Knight: Silksong",
       "progressUrl": "https://steamcommunity.com/profiles/76561198075996214/stats/1030300/achievements/",
-      "playtimeHours": 55.77,
+      "playtimeHours": 58.15,
       "visible": true,
       "earnedAchievements": 48,
       "totalAchievements": 56,
@@ -32140,8 +32141,8 @@
       "playtimeVisible": true,
       "gamesVisible": true,
       "error": null,
-      "achievementsPlaytimeHours": 55.77,
-      "lastPlaytimeChangeAt": "2026-12-31T19:08:28.265828+00:00",
+      "achievementsPlaytimeHours": 58.15,
+      "lastPlaytimeChangeAt": "2027-01-01T19:08:46.622257+00:00",
       "firstAchievementUnlockAt": "2026-12-12T10:01:17+00:00",
       "lastAchievementUnlockAt": "2026-12-31T15:59:57+00:00",
       "unlockBurstCount": 0,
@@ -41633,7 +41634,7 @@
       "earnedAchievements": 0,
       "totalAchievements": 0,
       "achievementPercent": 0,
-      "playtimeHours": 225.13,
+      "playtimeHours": 225.48,
       "error": "HTTP Error 500: Internal Server Error",
       "playtimeSource": "steam-web-api",
       "playtimeVisible": true,
@@ -78355,9 +78356,9 @@
   "activeOnly": true,
   "refreshedMonth": null,
   "refreshedScope": "all",
-  "libraryUpdatedAt": "2027-01-01T16:43:42.123106+00:00",
+  "libraryUpdatedAt": "2027-01-01T19:07:45.892948+00:00",
   "libraryStats": {
-    "durationSeconds": 9.27,
+    "durationSeconds": 9.52,
     "targetProfiles": 23,
     "refreshedProfiles": 23,
     "errorProfiles": 0,
@@ -78366,7 +78367,7 @@
     "totalPlaytimeRows": 14766
   },
   "stats": {
-    "durationSeconds": 74.65,
+    "durationSeconds": 72.48,
     "targetWins": 2437,
     "uniqueProgressTargets": 2432,
     "libraryPlaytimeHits": 2423,
@@ -78375,7 +78376,7 @@
     "achievementErrors": 49,
     "cachedFallbacks": 49,
     "unlockBackfills": 0,
-    "activityEventsRecorded": 2,
+    "activityEventsRecorded": 3,
     "hltbTitlesRequested": 1310,
     "hltbResultsAvailable": 4071
   }

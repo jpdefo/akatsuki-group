@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T16:43:42.123106+00:00",
+  "updatedAt": "2027-01-01T19:07:45.892948+00:00",
   "apiEnabled": true,
   "refreshedScope": "all",
   "refreshedMonth": null,
@@ -5158,8 +5158,8 @@
       "username": "BojanNS987",
       "steamProfile": "https://steamcommunity.com/profiles/76561198295302795",
       "appId": 3357650,
-      "playtimeMinutes": 65,
-      "playtimeHours": 1.08,
+      "playtimeMinutes": 95,
+      "playtimeHours": 1.58,
       "lastPlayedAt": null,
       "source": "steam-web-api"
     },
@@ -78310,8 +78310,8 @@
       "username": "Krlesnik",
       "steamProfile": "https://steamcommunity.com/profiles/76561198010348380",
       "appId": 2072450,
-      "playtimeMinutes": 2543,
-      "playtimeHours": 42.38,
+      "playtimeMinutes": 2693,
+      "playtimeHours": 44.88,
       "lastPlayedAt": null,
       "source": "steam-web-api"
     },
@@ -86374,8 +86374,8 @@
       "username": "leniu",
       "steamProfile": "https://steamcommunity.com/profiles/76561198092676316",
       "appId": 2358720,
-      "playtimeMinutes": 634,
-      "playtimeHours": 10.57,
+      "playtimeMinutes": 784,
+      "playtimeHours": 13.07,
       "lastPlayedAt": null,
       "source": "steam-web-api"
     },
@@ -88912,8 +88912,8 @@
       "username": "Millsshogun",
       "steamProfile": "https://steamcommunity.com/profiles/76561198075996214",
       "appId": 1030300,
-      "playtimeMinutes": 3346,
-      "playtimeHours": 55.77,
+      "playtimeMinutes": 3489,
+      "playtimeHours": 58.15,
       "lastPlayedAt": null,
       "source": "steam-web-api"
     },
@@ -114391,8 +114391,8 @@
       "username": "Wintermute101",
       "steamProfile": "https://steamcommunity.com/profiles/76561198039764534",
       "appId": 2868840,
-      "playtimeMinutes": 13508,
-      "playtimeHours": 225.13,
+      "playtimeMinutes": 13529,
+      "playtimeHours": 225.48,
       "lastPlayedAt": null,
       "source": "steam-web-api"
     },
@@ -133110,7 +133110,7 @@
   ],
   "source": "steam-web-api",
   "stats": {
-    "durationSeconds": 9.27,
+    "durationSeconds": 9.52,
     "targetProfiles": 23,
     "refreshedProfiles": 23,
     "errorProfiles": 0,
